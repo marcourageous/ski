@@ -91,7 +91,7 @@ body{background:radial-gradient(1200px 600px at 50% -10%,#1b3a6b 0%,#0a1120 55%,
 
 /* === SVG 流動感：光暈、飄帶、雪花粒子、能量連線 === */
 #gate{background:radial-gradient(900px 600px at 50% 0%,#16305c,#050a14 70%)}
-#gate:before,#gate:after{content:"";position:absolute;inset:-20%;pointer-events:none;filter:blur(50px);opacity:.55}
+#gate:before,#gate:after{content:"";position:absolute;inset:-20%;pointer-events:none;filter:blur(24px);opacity:.35}
 #gate:before{background:radial-gradient(420px 300px at 22% 30%,rgba(87,199,255,.5),transparent 70%),radial-gradient(380px 280px at 78% 22%,rgba(177,140,255,.42),transparent 70%);animation:auraDrift 14s ease-in-out infinite alternate}
 #gate:after{background:radial-gradient(360px 260px at 60% 78%,rgba(255,122,89,.3),transparent 70%),radial-gradient(320px 240px at 30% 85%,rgba(232,179,75,.3),transparent 70%);animation:auraDrift 18s ease-in-out infinite alternate-reverse}
 @keyframes auraDrift{from{transform:translate3d(-3%,-2%,0) scale(1)}to{transform:translate3d(3%,3%,0) scale(1.12)}}
@@ -427,8 +427,8 @@ body{max-width:560px;margin:0 auto;padding:14px 12px 80px}
 /* 飄帶內容填滿：星芒與英文名釘底，對聯置中，不再尾端一大段空白 */
 .banner .bstar{margin-top:auto}
 .banner .brow{align-items:center}
-.banner{height:min(452px,58vh);min-height:min(452px,58vh)}
-@media (max-width:380px){.banner{height:min(420px,56vh);min-height:min(420px,56vh)}}
+.banner{height:min(452px,48vh);min-height:min(452px,48vh)}
+@media (max-width:380px){.banner{height:min(420px,46vh);min-height:min(420px,46vh)}}
 /* 入口流派卡改兩欄，入口不再又長又重複 */
 #gate .fcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px;margin:0 auto}
 #gate .fcard{margin:0;padding:14px 12px}
@@ -447,6 +447,22 @@ body{max-width:560px;margin:0 auto;padding:14px 12px 80px}
 #bgmBtn{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:65;width:52px;height:52px;border-radius:99px;border:2px solid #c9a227;background:rgba(8,15,30,.88);color:#e8c766;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.55);-webkit-tap-highlight-color:transparent}
 #bgmBtn.on{background:linear-gradient(160deg,#8a6a14,#c9a227);color:#081426}
 #bgmBtn:active{transform:scale(.94)}
+
+/* === 2026-12-27 統一 Muse 版手機排版＋防閃爍（GitHub 版照 Muse 版） === */
+#gate{padding:18px 14px 34px}
+#gate h2{font-size:36px}
+#gate .gsub{margin-bottom:8px}
+.banners{padding-top:42px}
+.gatehint{margin:10px 0 12px}
+.hero h1{height:auto;overflow:visible;white-space:normal}
+.guardian{margin-left:auto;margin-right:auto}
+@media (min-width:700px){.banners{max-width:520px;gap:18px}.banner{flex-basis:84px;width:84px;height:min(520px,62vh);min-height:min(520px,62vh)}}
+/* 防閃爍：音樂播放時停裝飾動畫與粒子，動畫舞台固定比例不塌陷重繪 */
+body.bgmOn #snowLayer{display:none}
+body.bgmOn .banner,body.bgmOn .banner:after,body.bgmOn #gate:before,body.bgmOn #gate:after,body.bgmOn .hero:before,body.bgmOn #mind path,body.bgmOn .banner .bflake{animation:none!important}
+#animStage{aspect-ratio:320/190;background:#0d1b33;border-radius:12px;overflow:hidden;contain:paint}
+#animStage svg{width:100%;height:100%;display:block}
+#bgmBtn{transform:translateZ(0);will-change:auto}
 </style></head><body>
 <div class="hero" id="heroBox"><span class="ribbon">雪武止境</span>
 <h1>🏂 Ground Tricks 1001</h1>
@@ -738,8 +754,9 @@ function animFrame(ts){if(!ANIM.playing)return;
  if(!ANIM.last)ANIM.last=ts;
  ANIM.t+=((ts-ANIM.last)/ANIM_DUR)*(ANIM.slow?.35:1);ANIM.last=ts;
  if(ANIM.t>=1)ANIM.t-=1;
- const el=document.getElementById("animStage");
- if(el&&ANIM.node)el.innerHTML=animSVG(ANIM.node,animPose(ANIM.node.anim,ANIM.t));
+ if(!ANIM.lastDraw||ts-ANIM.lastDraw>=33){ANIM.lastDraw=ts;
+  const el=document.getElementById("animStage");
+  if(el&&ANIM.node)el.innerHTML=animSVG(ANIM.node,animPose(ANIM.node.anim,ANIM.t));}
  ANIM.raf=requestAnimationFrame(animFrame)}
 function animPlay(){ANIM.playing=true;ANIM.last=0;cancelAnimationFrame(ANIM.raf);ANIM.raf=requestAnimationFrame(animFrame);animBtns()}
 function animPause(){ANIM.playing=false;cancelAnimationFrame(ANIM.raf);animBtns()}
@@ -899,7 +916,7 @@ function applyFaction(f){
  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
  const layer=document.getElementById("snowLayer");if(!layer)return;
  const glyphs=["❄","❅","✦","·"];let html="";
- for(let i=0;i<36;i++){
+ for(let i=0;i<18;i++){
   const size=8+Math.random()*14,dur=9+Math.random()*11,delay=-Math.random()*dur;
   const drift=(Math.random()*10-5).toFixed(1);
   html+=`<i style="left:${(Math.random()*100).toFixed(1)}%;font-size:${size.toFixed(0)}px;animation-duration:${dur.toFixed(1)}s;animation-delay:${delay.toFixed(1)}s;--drift:${drift}vw">${glyphs[i%glyphs.length]}</i>`;
@@ -974,7 +991,7 @@ document.querySelectorAll(".banner,.fcard").forEach(function(b){
   if(bar%4===2)bell(t0+BEAT,BELLS[Math.floor(bar/4)%4]);
  }
  function tick(){
-  while(nextBar<AC.currentTime+0.35){
+  while(nextBar<AC.currentTime+0.6){
    scheduleBar(barIdx%16,nextBar);
    barIdx++;nextBar+=BAR;
   }
@@ -982,29 +999,29 @@ document.querySelectorAll(".banner,.fcard").forEach(function(b){
  function setBtn(){
   btn.classList.toggle("on",playing);
   btn.setAttribute("aria-pressed",playing?"true":"false");
-  btn.textContent=playing?"♫":"♪";
+  btn.textContent=playing?"♫":"♪";document.body.classList.toggle("bgmOn",playing);
   var label=(typeof U==="function"&&U().bgm)||"音樂";
   btn.title=label;btn.setAttribute("aria-label",label);
  }
  window.__bgmRefresh=setBtn;
- btn.addEventListener("click",function(){
+ btn.addEventListener("click",function(){if(btn.dataset.busy)return;btn.dataset.busy="1";setTimeout(function(){delete btn.dataset.busy},350);
+  if(playing){playing=false;clearInterval(timer);timer=null;setBtn();if(AC)AC.suspend();return}
+  /* iOS Safari 解鎖：點擊手勢內建立/喚醒 AudioContext，播無聲 buffer，
+     等 state=running 才排音，否則 suspended 時排的音落在過去沒聲音 */
   if(!AC){
    var Ctx=window.AudioContext||window.webkitAudioContext;
    if(!Ctx)return;
    AC=new Ctx();
-   master=AC.createGain();master.gain.value=0.5;
+   master=AC.createGain();master.gain.value=0.9;
    var comp=AC.createDynamicsCompressor();
-   master.connect(comp);comp.connect(AC.destination);
+   var analyser=AC.createAnalyser();analyser.fftSize=256;
+   master.connect(comp);comp.connect(analyser);analyser.connect(AC.destination);
+   window.__bgmAnalyser=analyser;window.__bgmCtx=AC;
   }
-  if(playing){
-   playing=false;clearInterval(timer);timer=null;
-   AC.suspend();
-  }else{
-   AC.resume();
-   playing=true;barIdx=0;nextBar=AC.currentTime+0.08;
-   tick();timer=setInterval(tick,120);
-  }
-  setBtn();
+  try{var unlock=AC.createBufferSource();unlock.buffer=AC.createBuffer(1,1,22050);unlock.connect(AC.destination);unlock.start(0)}catch(e){}
+  var start=function(){if(playing)return;playing=true;barIdx=0;nextBar=AC.currentTime+0.12;tick();timer=setInterval(tick,250);setBtn()};
+  if(AC.state==="running")start();
+  else{var pr=AC.resume();if(pr&&pr.then)pr.then(start).catch(start);else start()}
  });
  setBtn();
 }if(document.getElementById("bgmBtn"))init();else document.addEventListener("DOMContentLoaded",init);})();
