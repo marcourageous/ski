@@ -929,7 +929,7 @@
  "17g68wa": "Oficial: {0}/{1} teleféricos abertos, todos os superiores fechados, apenas a parte baixa da montanha",
  "12t44r3": "Oficial: {0}/{1} teleféricos abertos, {2} deles superiores{3}",
  "1e4nvlb": "Vermelho, {0} ou mais: provavelmente fechado. Laranja, {1} ou mais: os teleféricos superiores podem parar.",
- "11y0hke": "Calculado a partir de {0}, para 9:00 a 16:00. As rajadas são previsões do Open-Meteo, {1}; o cume pode ter vento mais forte. Só os itens marcados como \"Oficial\" mostram o status real dos teleféricos do dia, visível hoje após as 8:30. Para os demais, a abertura não está confirmada; consulte a página oficial. Os tempos de trajeto são estimativas e aumentam com neve intensa. {2}",
+ "seh38n": "Calculado a partir de {0}, para {1}:00 a {2}:00. As rajadas são previsões do Open-Meteo, {3}; o cume pode ter vento mais forte. Só os itens marcados como \"Oficial\" mostram o status real dos teleféricos do dia, visível hoje após as 8:30. Para os demais, a abertura não está confirmada; consulte a página oficial. Os tempos de trajeto são estimativas e aumentam com neve intensa. {4}",
  "tsrai8": "Nível de neve fofa {0} de 5",
  "100epie": "Ventos fortes provavelmente mantiveram os teleféricos fechados no dia anterior, então pode restar neve intocada nas alturas mais altas",
  "j0i9te": "{0}: quase nada de neve fofa",

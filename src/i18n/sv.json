@@ -446,7 +446,7 @@
  "enll97": "inte inläst ännu",
  "b9ba9o": "Vägnätet kunde inte läsas in, restiderna är uppskattade från luftlinjeavstånd.",
  "qc15ze": "Tryck på ett för att välja destination",
- "11y0hke": "Beräknat från {0}, för kl. 9:00–16:00. Vindbyarna är Open-Meteo-progoser, {1}; på toppen kan det vara ännu mer blåsigt. Enda objekt som märkts \"Official\" är den faktiska liftstatusen idag, visas först efter kl. 8:30. För övriga är öppningen inte bekräftad; kontrollera den officiella sidan. Restider är uppskattningar och blir längre vid kraftig snö. {2}",
+ "seh38n": "Beräknat från {0}, för kl. {1}:00–{2}:00. Vindbyarna är Open-Meteo-progoser, {3}; på toppen kan det vara ännu mer blåsigt. Enda objekt som märkts \"Official\" är den faktiska liftstatusen idag, visas först efter kl. 8:30. För övriga är öppningen inte bekräftad; kontrollera den officiella sidan. Restider är uppskattningar och blir längre vid kraftig snö. {4}",
  "hqjehe": "Kontrollerar vinden i {0}…",
  "tsrai8": "Powder snow-status {0} av 5",
  "1wrcj06": "Det stiger över 0 °C och snön blir blöt och tung",

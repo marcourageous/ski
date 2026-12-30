@@ -453,7 +453,7 @@ vmpkwt|<small>experts only</small>
 enll97|not loaded yet
 b9ba9o|The road network could not be read this time, so driving times are estimated from straight-line distance.
 qc15ze|Tap one to set it as your destination
-11y0hke|Calculated from {0}, for 9:00 to 16:00. Gusts are Open-Meteo forecasts, {1}; the summit may be windier. Only items marked "Official" are the actual lift status of the day, shown today after 8:30. For the others, opening is not confirmed; check the official page. Driving times are estimates and get longer in heavy snow. {2}
+seh38n|Calculated from {0}, for {1}:00 to {2}:00. Gusts are Open-Meteo forecasts, {3}; the summit may be windier. Only items marked "Official" are the actual lift status of the day, shown today after 8:30. For the others, opening is not confirmed; check the official page. Driving times are estimates and get longer in heavy snow. {4}
 1sma7ki|Checking wind at each resort…
 hqjehe|Checking wind in {0}…
 tsrai8|Powder level {0} of 5

@@ -168,6 +168,18 @@ async function reviewTests(){
   const rule=source.match(/body:has\(#more\[open\]\) \.lost\{([^}]+)\}/);
   return rule&&rule[1].includes("z-index:5")&&rule[1].includes("bottom:auto")&&rule[1].includes("top:");
  });
+ t("首頁：第一次讀官網還沒回來時寫讀取中，讀不到才寫沒有即時狀態",()=>{
+  const run=x=>vm.runInContext(x,box),nav=box.navigator,ok=run("pollLifts.ok");
+  try{box.navigator={onLine:true};run("pollLifts.ok=undefined");const wait=run("statusSummary()");run("pollLifts.ok=false");const fail=run("statusSummary()");
+   return wait.includes("讀取中")&&!wait.includes("沒有即時狀態")&&fail.includes("沒有即時狀態")&&!fail.includes("讀取中")
+  }finally{box.navigator=nav;box.__ok=ok;run("pollLifts.ok=__ok")}
+ });
+ t("手機首頁：各種手機寬度都寫出四個雪場的名字，不被右邊按鈕蓋住，Welcome Center 放大才寫名字",()=>{
+  const run=x=>vm.runInContext(x,box),w0=box.innerWidth;
+  try{return [320,360,375,390,412,430].every(w=>{box.innerWidth=w;run("size();st.route=null;st.sel=null;fit(ALL,{now:1,r:0,m:6,up:1});paint()");
+   const h=run('hits.filter(h=>h.t==="resort").map(h=>h.k+":"+(h.x+h.w))');return new Set(h.map(x=>x[0])).size===4&&h.every(x=>+x.slice(2)<=w-46)&&run('!D.poi.find(p=>p.id==="wcenter")._l')})
+  }finally{box.innerWidth=w0;run("size()")}
+ });
  t("首頁依日本時間跨年，狀態和官網入口在收合區",()=>{
   try{FD.t=Date.parse("2026-12-31T15:03:00Z");a.home();const h=html().split("</section>")[0];
    return h.includes("2027-01-01")&&h.includes("00:03")&&h.includes("JST")&&h.includes("niseko-lift-status/")&&h.includes("沒有即時狀態")&&!h.includes("現在開")
@@ -403,6 +415,12 @@ async function reviewTests(){
  });
  t("去哪滑：每個雪場都寫日場和夜滑到幾點",()=>{
   a.gShow();const h=html();return (h.match(/class="hrs"/g)||[]).length>=a.gR().length&&h.includes("夜滑到")&&h.includes("最後一班纜車");
+ });
+ t("去哪滑：白天說明寫 9 點到 16 點，晚上改成現在到最後一班夜滑",()=>{
+  const g=st.g.r,h0=a.GO.h,t0=FD.t,note=()=>(a.gShow(),html().match(/看 (\d+) 點到 (\d+) 點/)||[]).slice(1).join();
+  try{a.OS.r={};a.GO.h={};st.g.r="sapporo";st.g.d=0;FD.t=Date.parse(today+"T10:00:00+09:00");const day=note();FD.t=Date.parse(today+"T18:45:00+09:00");const night=note().split(",").map(Number);
+   return day==="9,16"&&night[0]===18&&night[1]>=20&&night[1]<=23
+  }finally{FD.t=t0;st.g.r=g;a.GO.h=h0;a.OS.r={}}
  });
  t("單條纜車：有一列看不懂就整份不用，外來文字不會變成網頁碼",()=>{
   lift([["A","R","9:00","15:00",""],["B","?","","",""]]);const bad=!a.gBoard("te");

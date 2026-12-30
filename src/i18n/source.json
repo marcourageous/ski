@@ -210,6 +210,18 @@
 "t": "ui"
 },
 {
+"id": "1ct73zw",
+"zh": "讀取中…",
+"en": "Reading…",
+"t": "ui"
+},
+{
+"id": "1ceni0t",
+"zh": "上層纜車",
+"en": "Upper lifts",
+"t": "ui"
+},
+{
 "id": "rxaihk",
 "zh": "<b>現在開 {0}／{1} 條纜車</b>",
 "en": "<b>{0} of {1} lifts running now</b>",
@@ -3024,12 +3036,6 @@
 "t": "ui"
 },
 {
-"id": "1ceni0t",
-"zh": "上層纜車",
-"en": "Upper lifts",
-"t": "ui"
-},
-{
 "id": "528j2i",
 "zh": "未運行",
 "en": "Not running",
@@ -3216,9 +3222,9 @@
 "t": "ui"
 },
 {
-"id": "11y0hke",
-"zh": "以{0}出發算，看 9 點到 16 點。陣風是 Open-Meteo 預報，{1}，山頂可能更大。寫「官方」的才是當天纜車狀態，只有今天 8:30 後看得到；其他沒確認有沒有營業，請點官方頁。開車時間是估的，大雪會更久。{2}",
-"en": "Calculated from {0}, for 9:00 to 16:00. Gusts are Open-Meteo forecasts, {1}; the summit may be windier. Only items marked \"Official\" are the actual lift status of the day, shown today after 8:30. For the others, opening is not confirmed; check the official page. Driving times are estimates and get longer in heavy snow. {2}",
+"id": "seh38n",
+"zh": "以{0}出發算，看 {1} 點到 {2} 點。陣風是 Open-Meteo 預報，{3}，山頂可能更大。寫「官方」的才是當天纜車狀態，只有今天 8:30 後看得到；其他沒確認有沒有營業，請點官方頁。開車時間是估的，大雪會更久。{4}",
+"en": "Calculated from {0}, for {1}:00 to {2}:00. Gusts are Open-Meteo forecasts, {3}; the summit may be windier. Only items marked \"Official\" are the actual lift status of the day, shown today after 8:30. For the others, opening is not confirmed; check the official page. Driving times are estimates and get longer in heavy snow. {4}",
 "t": "ui"
 },
 {
@@ -3255,12 +3261,6 @@
 "id": "16g8fa0",
 "zh": "官方：開 {0}／{1} 條",
 "en": "Official: {0}/{1} lifts open",
-"t": "ui"
-},
-{
-"id": "1ct73zw",
-"zh": "讀取中…",
-"en": "Reading…",
 "t": "ui"
 },
 {

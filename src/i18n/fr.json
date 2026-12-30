@@ -453,7 +453,7 @@
  "enll97": "pas encore chargé",
  "b9ba9o": "Le réseau routier n'a pas pu être lu, les temps de trajet sont estimés à la distance à vol d'oiseau.",
  "qc15ze": "Touchez-en un pour le définir comme destination",
- "11y0hke": "Calculé depuis {0}, de 9h à 16h. Les rafales proviennent des prévisions Open-Meteo, {1} ; le sommet peut être plus venté. Seuls les éléments marqués « Officiel » correspondent au statut réel des remontées mécaniques du jour, affiché après 8h30. Pour les autres, l'ouverture n'est pas confirmée ; consultez la page officielle. Les temps de trajet sont des estimations et s'allongent en cas de forte neige. {2}",
+ "seh38n": "Calculé depuis {0}, de {1}h à {2}h. Les rafales proviennent des prévisions Open-Meteo, {3} ; le sommet peut être plus venté. Seuls les éléments marqués « Officiel » correspondent au statut réel des remontées mécaniques du jour, affiché après 8h30. Pour les autres, l'ouverture n'est pas confirmée ; consultez la page officielle. Les temps de trajet sont des estimations et s'allongent en cas de forte neige. {4}",
  "1sma7ki": "Vérification du vent dans chaque station…",
  "hqjehe": "Vérification du vent à {0}…",
  "tsrai8": "Powder snow : niveau {0} sur 5",

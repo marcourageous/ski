@@ -467,7 +467,7 @@
  "enll97": "jeszcze nie wczytano",
  "b9ba9o": "Nie udało się odczytać sieci dróg, więc czas jazdy został oszacowany na podstawie odległości w linii prostej.",
  "qc15ze": "Dotknij, aby ustawić jako cel podróży",
- "11y0hke": "Obliczono z {0}, dla godzin 9:00–16:00. Porywy wiatru to prognozy Open-Meteo, {1}; na szczycie wiatr może być silniejszy. Tylko pozycje oznaczone jako „Oficjalne” to rzeczywisty status wyciągów na dziś, widoczny po 8:30. W pozostałych przypadkach otwarcie nie jest potwierdzone; sprawdź oficjalną stronę. Czasy jazdy są szacunkowe i w czasie dużych opadów śniegu mogą być dłuższe. {2}",
+ "seh38n": "Obliczono z {0}, dla godzin {1}:00–{2}:00. Porywy wiatru to prognozy Open-Meteo, {3}; na szczycie wiatr może być silniejszy. Tylko pozycje oznaczone jako „Oficjalne” to rzeczywisty status wyciągów na dziś, widoczny po 8:30. W pozostałych przypadkach otwarcie nie jest potwierdzone; sprawdź oficjalną stronę. Czasy jazdy są szacunkowe i w czasie dużych opadów śniegu mogą być dłuższe. {4}",
  "1sma7ki": "Sprawdzanie wiatru w ośrodkach…",
  "hqjehe": "Sprawdzanie wiatru w {0}…",
  "1wrcj06": "Temperatura przekroczy 0°C, śnieg stanie się mokry i ciężki",

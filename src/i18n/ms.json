@@ -917,7 +917,7 @@
  "12t44r3": "Rasmi: {0}/{1} lif dibuka, {2} daripadanya lif atas{3}",
  "kro6t3": "{0}: hembusan angin maksimum setiap jam (km/j)",
  "1e4nvlb": "Merah, {0} atau lebih: mungkin ditutup. Oren, {1} atau lebih: lif atas mungkin dihentikan.",
- "11y0hke": "Dikira dari {0}, untuk 9:00 hingga 16:00. Hembusan angin adalah ramalan Open-Meteo, {1}; puncak mungkin lebih berangin. Hanya item bertanda \"Rasmi\" ialah status lif sebenar hari ini, dipaparkan hari ini selepas 8:30. Untuk yang lain, pembukaan belum disahkan; semak laman rasmi. Masa memandu adalah anggaran dan menjadi lebih lama ketika salji lebat. {2}",
+ "seh38n": "Dikira dari {0}, untuk {1}:00 hingga {2}:00. Hembusan angin adalah ramalan Open-Meteo, {3}; puncak mungkin lebih berangin. Hanya item bertanda \"Rasmi\" ialah status lif sebenar hari ini, dipaparkan hari ini selepas 8:30. Untuk yang lain, pembukaan belum disahkan; semak laman rasmi. Masa memandu adalah anggaran dan menjadi lebih lama ketika salji lebat. {4}",
  "tsrai8": "Tahap salji serbuk {0} daripada 5",
  "100epie": "Angin kuat mungkin menyebabkan lif ditutup pada hari sebelumnya, jadi salji yang belum di pijak mungkin masih ada di kawasan atas",
  "j0i9te": "{0}: hampir tiada salji serbuk",

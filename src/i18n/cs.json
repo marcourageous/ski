@@ -420,7 +420,7 @@
  "enll97": "zatím načteno nebylo",
  "b9ba9o": "Silniční síť se tentokrát nepodařilo načíst, doba jízdy je proto odhadnuta z přímé vzdálenosti.",
  "qc15ze": "Klepněte a nastavte jako cíl",
- "11y0hke": "Vypočteno z {0}, pro 9:00–16:00. Nárazy větru jsou předpověď Open-Meteo, {1}; na vrcholu může být větrno ještě více. Jen položky označené „Oficiální“ jsou skutečný stav lanovek dne, zobrazený dnes po 8:30. U ostatních provoz není potvrzen; ověřte na oficiálních stránkách. Doby jízdy jsou odhady a při velkém sněžení se prodlužují. {2}",
+ "seh38n": "Vypočteno z {0}, pro {1}:00–{2}:00. Nárazy větru jsou předpověď Open-Meteo, {3}; na vrcholu může být větrno ještě více. Jen položky označené „Oficiální“ jsou skutečný stav lanovek dne, zobrazený dnes po 8:30. U ostatních provoz není potvrzen; ověřte na oficiálních stránkách. Doby jízdy jsou odhady a při velkém sněžení se prodlužují. {4}",
  "1sma7ki": "Zjišťuji vítr v areálech…",
  "hqjehe": "Zjišťuji vítr v {0}…",
  "tsrai8": "Powder snow: úroveň {0} z 5",
