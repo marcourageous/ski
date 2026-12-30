@@ -1,6 +1,8 @@
 # Reads the lift status of 22 resorts every 5 minutes and stores it on the "status" branch as one commit.
 # Each run starts the next one. The "status-timer" environment holds it for 4 minutes without using a machine.
-# The schedule only restarts the chain, in the morning or after a failure.
+# At night the chain only waits: the "status-night" environment holds each run for 30 minutes and nothing is read.
+# So the morning does not depend on the schedule, which GitHub can run hours late or skip.
+# The schedule only restarts the chain after a failure, and in November.
 name: lift status
 on:
   workflow_dispatch:
@@ -22,24 +24,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      open: ${{ steps.p.outputs.open }}
+      mode: ${{ steps.p.outputs.mode }}
     steps:
       - id: p
         run: |
           gh workflow enable status.yml || true
-          hour=$((10#$(TZ=Asia/Tokyo date +%H))); month=$((10#$(TZ=Asia/Tokyo date +%m))); open=true
-          if [ "$hour" -lt 6 ] || [ "$hour" -ge 22 ]; then open=false; fi
-          if [ "$month" -ge 6 ] && [ "$month" -le 10 ]; then open=false; fi
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$open" = true ]; then
+          hour=$((10#$(TZ=Asia/Tokyo date +%H))); month=$((10#$(TZ=Asia/Tokyo date +%m))); mode=read
+          if [ "$hour" -lt 6 ] || [ "$hour" -ge 22 ]; then mode=night; fi
+          if [ "$month" -ge 6 ] && [ "$month" -le 10 ]; then mode=stop; fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$mode" != stop ]; then
             for s in waiting in_progress queued pending; do
               n=$(gh api "repos/$GH_REPO/actions/workflows/status.yml/runs?status=$s&per_page=20" --jq "[.workflow_runs[]|select(.id!=$GITHUB_RUN_ID)]|length")
-              if [ "$n" -gt 0 ]; then open=false; echo "The chain is already running."; fi
+              if [ "$n" -gt 0 ]; then mode=stop; echo "The chain is already running."; fi
             done
           fi
-          echo "open=$open" | tee -a "$GITHUB_OUTPUT"
+          echo "mode=$mode" | tee -a "$GITHUB_OUTPUT"
   read:
     needs: plan
-    if: needs.plan.outputs.open == 'true'
+    if: needs.plan.outputs.mode == 'read'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment: status-timer
@@ -69,3 +71,15 @@ jobs:
           # Without the timer this would loop with no pause, so stop. See CONTRIBUTING.md.
           n=$(gh api "repos/$GH_REPO/environments/status-timer" --jq '[.protection_rules[]?|select(.type=="wait_timer" and .wait_timer>0)]|length')
           if [ "$n" -gt 0 ]; then gh workflow run status.yml --ref "$GITHUB_REF_NAME"; else echo "::warning::Add a wait timer to the status-timer environment."; fi
+  night:
+    needs: plan
+    if: needs.plan.outputs.mode == 'night'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: status-night
+    concurrency: status-read
+    steps:
+      - name: Start the next run
+        run: |
+          n=$(gh api "repos/$GH_REPO/environments/status-night" --jq '[.protection_rules[]?|select(.type=="wait_timer" and .wait_timer>0)]|length')
+          if [ "$n" -gt 0 ]; then gh workflow run status.yml --ref "$GITHUB_REF_NAME"; else echo "::warning::Add a wait timer to the status-night environment."; fi

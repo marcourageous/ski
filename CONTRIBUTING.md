@@ -46,7 +46,7 @@
 ## 開自己的一份
 
 1. Settings → Pages → Source 選 **GitHub Actions**。
-2. Settings → Environments 新增 `status-timer`，**Wait timer 設 4 分鐘**。沒設的話，代讀只會照排程跑，不會每 5 分鐘接續。
+2. Settings → Environments 新增 `status-timer`，**Wait timer 設 4 分鐘**。再新增 `status-night`，**Wait timer 設 30 分鐘**。沒設的話，代讀只會照排程跑，不會自己接續，早上也可能晚幾小時才開始。
 3. Actions 頁啟用 workflow，手動執行一次 `lift status`。網頁會自動讀你自己那份狀態。
 4. `src/template.html` 裡的分享網址、原始碼連結改成你的。
 
