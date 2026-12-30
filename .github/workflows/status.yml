@@ -1,0 +1,31 @@
+# Backup reader for the lift status of Hokkaido resorts. The app only uses it when the main copy is old.
+name: lift status
+on:
+  workflow_dispatch:
+  schedule:
+    # 06:00-21:59 Japan time
+    - cron: "4,14,24,34,44,54 21-23 * * *"
+    - cron: "4,14,24,34,44,54 0-12 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: status
+  cancel-in-progress: true
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          mkdir out
+          curl -sf https://raw.githubusercontent.com/${{ github.repository }}/status/status.js -o out/status.js || true
+          node collector/collect.mjs out
+          cd out
+          git init -q -b status
+          git add status.js
+          git -c user.name=Jarvis -c user.email=jarvis@users.noreply.github.com commit -q -m "status"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" status
