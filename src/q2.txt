@@ -1,0 +1,11 @@
+[out:json][timeout:50];
+(way["building"](42.840,140.625,42.852,140.690);
+way["building"](42.852,140.690,42.872,140.708);
+way["building"](42.886,140.690,42.897,140.708);
+way["building"](42.852,140.640,42.880,140.690);)->.b;
+.b out geom tags;
+(way["natural"="wood"](42.82,140.62,42.91,140.74);way["landuse"="forest"](42.82,140.62,42.91,140.74);
+way["highway"~"service|footway|path|steps|pedestrian|track"](42.840,140.625,42.897,140.710););
+out geom tags;
+nwr["name"](42.838,140.625,42.897,140.710)["highway"!~"."]["piste:type"!~"."]["aerialway"!~"."];
+out center tags;

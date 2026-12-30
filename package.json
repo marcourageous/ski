@@ -1,0 +1,11 @@
+{
+  "name": "ski-map",
+  "version": "1.18.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "python src/build_html.py",
+    "test": "node src/test_all.mjs"
+  },
+  "dependencies": { "acorn": "^8" }
+}

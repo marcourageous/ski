@@ -1,0 +1,65 @@
+# 北海道滑雪地圖 Hokkaido Ski Map
+
+![cover](src/cover.png)
+
+**打開就能用 / Open the map: https://marcourageous.github.io/ski/**
+
+免費、不用登入、可以離線。24 種語言。Free, no login, works offline, 24 languages.
+
+## 它做什麼
+
+- **去哪滑**：今天哪個雪場開、日場和夜滑到幾點。陣風 50 km/h 以上不推薦，改列附近的替代雪場。
+- **纜車狀態**：23 個雪場的官方逐條狀態，顏色和斑馬紋跟官網一樣。旭之丘和 Canmore 的官網沒有逐條狀態。
+- **路線**：二世谷四區的滑行、步行和接駁車路線，寫出最晚幾點要出發。
+- **找平花、找粉雪、雪票、教練、美食、求助 SOS**。
+
+## English
+
+A single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and an SOS helper. It runs on GitHub alone. No server or home computer is involved.
+
+## 怎麼運作
+
+```
+各雪場官網 ──每 5 分鐘──▶ GitHub Actions ──▶ status 分支 ──▶ 手機
+原始碼 main ──合併後────▶ 建置、測試 ────────▶ GitHub Pages ──▶ 手機
+```
+
+- 二世谷四區、Kiroro、Sahoro、Mt. Racey、盤溪：手機也會直接讀官方看板。
+- 其他雪場的官網不允許別的網頁讀取，所以由 [`lift status`](.github/workflows/status.yml) 代讀。
+- 風和雪的預報是 Open-Meteo，不是實測。
+
+## 自己跑
+
+需要 Node 22、Python 3.13。
+
+```bash
+npm ci
+pip install -r requirements.txt
+npm run build        # 產生 dist/
+npm test             # 全部檢查；npm test -- all 測每一種語言
+python -m http.server -d dist 8000
+```
+
+Fork 之後要自己開 Pages 和狀態代讀，步驟在 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 一起改
+
+發現時間或狀態不對，[開一張 issue](https://github.com/marcourageous/ski/issues/new/choose)。要改程式，先看 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 隱私
+
+位置、住處、行程只留在手機裡。正式網站有匿名統計：開啟、功能、看了哪個雪場、語言、地區、版本、分享代號。可以在 App 裡關掉；瀏覽器要求不追蹤時預設不送。原始碼不含統計金鑰，fork 不會送出任何資料。
+
+## 安全
+
+這不是官方 App，也不是雪場或救難單位的產品。**山上一律以現場標誌和巡邏隊指示為準。** 禁區範圍、行走時間、坡度都是約略值。
+
+This is not an official app. On the mountain, always follow signs and ski patrol.
+
+## 授權
+
+- **程式**：[AGPL-3.0](LICENSE)。可以自由使用和修改；改過之後公開給人用，也要公開你的原始碼。
+- **地圖資料**：© OpenStreetMap 貢獻者，[ODbL](https://opendatacommons.org/licenses/odbl/)。包括 `src/maps/`、`src/roads.json` 和 `out/data.json` 裡的雪道、纜車、道路和地點。
+- **地形**：[AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，來源標示見[這裡](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。
+- **雪場的名稱、時間、票價和狀態**屬於各雪場，這裡只整理公開資訊並附上來源。
+- `ground-tricks/` 是另一個小工具「平花 1001」，隨同網站發佈。

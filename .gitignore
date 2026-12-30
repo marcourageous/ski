@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/
+locales.json
+__pycache__/

@@ -1,0 +1,8281 @@
+[
+{
+"id": "4emue3",
+"zh": "比羅夫",
+"en": "Hirafu",
+"t": "ui"
+},
+{
+"id": "1in26bu",
+"zh": "花園",
+"en": "Hanazono",
+"t": "ui"
+},
+{
+"id": "1yfh09r",
+"zh": "安努普利",
+"en": "Annupuri",
+"t": "ui"
+},
+{
+"id": "1io0dea",
+"zh": "全山",
+"en": "Whole mountain",
+"t": "ui"
+},
+{
+"id": "tc0vo6",
+"zh": "初級",
+"en": "Beginner",
+"t": "ui"
+},
+{
+"id": "1dzf3ie",
+"zh": "中級",
+"en": "Intermediate",
+"t": "ui"
+},
+{
+"id": "1hwpwuf",
+"zh": "高級",
+"en": "Advanced",
+"t": "ui"
+},
+{
+"id": "11i33dw",
+"zh": "廁所",
+"en": "Toilet",
+"t": "ui"
+},
+{
+"id": "ro2nec",
+"zh": "餐廳",
+"en": "Restaurant",
+"t": "ui"
+},
+{
+"id": "1cur2e0",
+"zh": "咖啡",
+"en": "Café",
+"t": "ui"
+},
+{
+"id": "1jk3s2j",
+"zh": "售票",
+"en": "Tickets",
+"t": "ui"
+},
+{
+"id": "1k54h44",
+"zh": "取票機",
+"en": "Pass pickup machine",
+"t": "ui"
+},
+{
+"id": "qxfm8z",
+"zh": "租借",
+"en": "Rental",
+"t": "ui"
+},
+{
+"id": "1n0lhcb",
+"zh": "教練櫃台",
+"en": "Ski school desk",
+"t": "ui"
+},
+{
+"id": "antwy9",
+"zh": "置物櫃",
+"en": "Lockers",
+"t": "ui"
+},
+{
+"id": "1gtgpyk",
+"zh": "更衣室",
+"en": "Changing room",
+"t": "ui"
+},
+{
+"id": "5drlw1",
+"zh": "詢問處",
+"en": "Information",
+"t": "ui"
+},
+{
+"id": "a8ibca",
+"zh": "商店",
+"en": "Shop",
+"t": "ui"
+},
+{
+"id": "1e7ndjt",
+"zh": "溫泉",
+"en": "Hot spring",
+"t": "ui"
+},
+{
+"id": "5si1ar",
+"zh": "住宿",
+"en": "Lodging",
+"t": "ui"
+},
+{
+"id": "onkux2",
+"zh": "接駁車站",
+"en": "Shuttle stop",
+"t": "ui"
+},
+{
+"id": "n8nv9k",
+"zh": "巡邏隊・急救",
+"en": "Ski patrol, first aid",
+"t": "ui"
+},
+{
+"id": "1wsag40",
+"zh": "兒童區",
+"en": "Kids area",
+"t": "ui"
+},
+{
+"id": "5uyf9k",
+"zh": "換錢",
+"en": "Currency exchange",
+"t": "ui"
+},
+{
+"id": "djd1tn",
+"zh": "{0} 公里",
+"en": "{0} km",
+"t": "ui"
+},
+{
+"id": "jc02l9",
+"zh": "{0} 公尺",
+"en": "{0} m",
+"t": "ui"
+},
+{
+"id": "1ux35me",
+"zh": "起",
+"en": "A",
+"t": "ui"
+},
+{
+"id": "esytnz",
+"zh": "到",
+"en": "B",
+"t": "ui"
+},
+{
+"id": "x68kjf",
+"zh": "接駁車",
+"en": "Shuttle bus",
+"t": "ui"
+},
+{
+"id": "grawg4",
+"zh": "步行",
+"en": "Walk",
+"t": "ui"
+},
+{
+"id": "wcxir8",
+"zh": "{0} {1}分",
+"en": "{0} {1} min",
+"t": "ui"
+},
+{
+"id": "wqgwae",
+"zh": "· 準備中",
+"en": "· Standby",
+"t": "ui"
+},
+{
+"id": "p00l9u",
+"zh": "・停",
+"en": " (closed)",
+"t": "ui"
+},
+{
+"id": "u9mavs",
+"zh": "羊蹄山 →",
+"en": "Mt. Yotei →",
+"t": "ui"
+},
+{
+"id": "ij8aj5",
+"zh": "官網讀取",
+"en": "Board read",
+"t": "ui"
+},
+{
+"id": "rxaihk",
+"zh": "<b>現在開 {0}／{1} 條纜車</b>",
+"en": "<b>{0} of {1} lifts running now</b>",
+"t": "ui"
+},
+{
+"id": "ufx264",
+"zh": "沒有即時狀態",
+"en": "No live status",
+"t": "ui"
+},
+{
+"id": "1510uk6",
+"zh": "最早更新",
+"en": "Oldest update",
+"t": "ui"
+},
+{
+"id": "y0zfw",
+"zh": "判讀時段",
+"en": "Status window",
+"t": "ui"
+},
+{
+"id": "130sot2",
+"zh": "關閉",
+"en": "Close",
+"t": "ui"
+},
+{
+"id": "9fde54",
+"zh": "大字模式：已開",
+"en": "Large text mode: On",
+"t": "ui"
+},
+{
+"id": "1x2xqod",
+"zh": "大字模式：已關",
+"en": "Large text mode: Off",
+"t": "ui"
+},
+{
+"id": "1jrf17n",
+"zh": "看不清楚、戴手套不好點",
+"en": "Hard to read or tap with gloves",
+"t": "ui"
+},
+{
+"id": "1yn7ahs",
+"zh": "打開大字模式，字和按鈕會變大，戴手套比較好按。設定只存在這支手機。",
+"en": "Turn on large text mode to enlarge text and buttons for easier tapping with gloves. Saved only on this phone.",
+"t": "ui"
+},
+{
+"id": "5myays",
+"zh": "已開大字模式",
+"en": "Large text mode turned on",
+"t": "ui"
+},
+{
+"id": "1nkm6z9",
+"zh": "已關大字模式",
+"en": "Large text mode turned off",
+"t": "ui"
+},
+{
+"id": "t8vtiq",
+"zh": "第一次滑雪，先看這裡",
+"en": "First time skiing? Start here",
+"t": "ui"
+},
+{
+"id": "1j38ohj",
+"zh": "不用先懂術語，照順序來就好",
+"en": "No need to learn jargon first—just follow the steps",
+"t": "ui"
+},
+{
+"id": "t343wx",
+"zh": "第一天怎麼安排",
+"en": "How to plan your first day",
+"t": "ui"
+},
+{
+"id": "1cgdeb3",
+"zh": "<b>先租裝備、穿好雪鞋。</b>雪鞋要合腳，腳趾能微微動就好，太鬆會控制不了板子。",
+"en": "<b>Rent gear and fit your boots first.</b> Boots should feel snug with just enough room to wiggle your toes; too loose and you lose control.",
+"t": "ui"
+},
+{
+"id": "udzun0",
+"zh": "<b>上教練課。</b>第一次自己摸索最容易受傷，也學得慢；半天課就差很多。",
+"en": "<b>Take a lesson.</b> Going solo the first time is slower and raises injury risk; even a half-day lesson makes a huge difference.",
+"t": "ui"
+},
+{
+"id": "1tjcqlp",
+"zh": "<b>只滑初級道。</b>地圖上淺藍色、官方綠線就是初級；藍色是中級，深藍色是高級，第一次不要進。",
+"en": "<b>Stick to beginner runs.</b> Light blue on this map (official green) means beginner; medium blue is intermediate and dark blue is advanced—skip those on day one.",
+"t": "ui"
+},
+{
+"id": "1d9biww",
+"zh": "<b>累了就休息。</b>冷、餓、腿抖都是該停的訊號，去山下餐廳坐一下再繼續。",
+"en": "<b>Rest when tired.</b> Cold, hunger, or shaky legs are signs to pause. Warm up at a base restaurant before heading back out.",
+"t": "ui"
+},
+{
+"id": "1fj8yfo",
+"zh": "找教練",
+"en": "Find a coach",
+"t": "ui"
+},
+{
+"id": "1a51r85",
+"zh": "看雪票多少錢",
+"en": "Check lift ticket prices",
+"t": "ui"
+},
+{
+"id": "i06fn6",
+"zh": "常聽到的話是什麼意思",
+"en": "What common ski terms mean",
+"t": "ui"
+},
+{
+"id": "12vckr",
+"zh": "<b>壓雪：</b>雪道被機器壓平，比較好滑，新手選有壓雪的。<br><b>粉雪：</b>剛下的鬆雪，很好玩但新手容易陷住、站不起來。<br><b>夜滑：</b>晚上開燈滑，通常到晚上 7 點左右，人比較少。<br><b>平花：</b>在平緩雪道上做旋轉跳躍的玩法，是進階玩家的，不用管它。<br><b>車廂纜車和吊椅：</b>車廂可以坐進去避風，吊椅是露天的、腳懸空；怕冷或帶小孩先搭車廂。",
+"en": "<b>Groomed:</b> Packed flat by machines and easier to ride—beginners should pick groomed runs.<br><b>Powder:</b> Fresh, loose snow; fun, though beginners easily sink and struggle to get up.<br><b>Night skiing:</b> Runs lit up at night, usually until around 7 PM, with fewer crowds.<br><b>Ground trick:</b> Spins and pops on gentle slopes—for advanced riders, no need to worry about it.<br><b>Gondola vs. chairlift:</b> Gondolas are enclosed against wind; chairlifts are open-air with dangling feet. Pick gondolas when it is cold or with kids.",
+"t": "ui"
+},
+{
+"id": "jwlan4",
+"zh": "帶小孩、或同行的人不滑雪",
+"en": "With kids or non-skiers",
+"t": "ui"
+},
+{
+"id": "145lq7c",
+"zh": "山下基地有餐廳、咖啡、商店和溫泉，不滑雪的人可以在那裡等，不用上山吹風。帶小孩先找兒童區和教練櫃台，問兒童課程和適合的初級道。",
+"en": "Base areas have restaurants, cafes, shops, and hot springs where non-skiers can wait out of the wind. With kids, check the kids' area and ski school desk for lessons and gentle runs.",
+"t": "ui"
+},
+{
+"id": "1fnd12g",
+"zh": "看休息、泡湯的地方",
+"en": "See rest, hot spring, and shopping spots",
+"t": "ui"
+},
+{
+"id": "1ly250g",
+"zh": "找廁所",
+"en": "Find restrooms",
+"t": "ui"
+},
+{
+"id": "132qm7c",
+"zh": "安全三件事",
+"en": "Three safety basics",
+"t": "ui"
+},
+{
+"id": "1smenkl",
+"zh": "停下來靠雪道邊，不要停在中間或轉彎看不到的地方。",
+"en": "Stop on the side of the run, never in the middle or below blind turns.",
+"t": "ui"
+},
+{
+"id": "7vkfox",
+"zh": "不要鑽繩子、不要進樹林，回程請確認開放雪道及指標。",
+"en": "Do not cross ropes or enter woods. Check open runs and signs before returning.",
+"t": "ui"
+},
+{
+"id": "1opvvol",
+"zh": "迷路或受傷，按紅色「求助 SOS」，照步驟做。",
+"en": "Lost or hurt? Tap the red SOS button.",
+"t": "ui"
+},
+{
+"id": "a2z11c",
+"zh": "停駛",
+"en": "Suspended",
+"t": "ui"
+},
+{
+"id": "1j6lfgj",
+"zh": "更多功能",
+"en": "More",
+"t": "ui"
+},
+{
+"id": "w8awnu",
+"zh": "上層停駛",
+"en": "Upper lifts closed",
+"t": "ui"
+},
+{
+"id": "77ner2",
+"zh": "官方即時狀態",
+"en": "official live status",
+"t": "ui"
+},
+{
+"id": "shaonn",
+"zh": "點纜車、雪道或小房子看介紹</b>",
+"en": "Tap a lift, run or little house for details</b>",
+"t": "ui"
+},
+{
+"id": "1fvi873",
+"zh": "單手操作",
+"en": "One-handed use",
+"t": "ui"
+},
+{
+"id": "1vnj20",
+"zh": "長按地圖：標「我在這裡」。點兩下、第二下按住上下拖：放大縮小。點兩下：放大。兩指：縮放和轉動。",
+"en": "Long-press the map: mark \"I am here\". Double-tap and drag up or down on the second tap: zoom. Double-tap: zoom in. Two fingers: zoom and rotate.",
+"t": "ui"
+},
+{
+"id": "rl4od0",
+"zh": "怎麼看",
+"en": "How to read the map",
+"t": "ui"
+},
+{
+"id": "cjrni4",
+"zh": "粗線：車廂纜車",
+"en": "Thick line: gondolas",
+"t": "ui"
+},
+{
+"id": "1hzwham",
+"zh": "細線：吊椅",
+"en": "Thin line: chairlifts",
+"t": "ui"
+},
+{
+"id": "1jxzvi6",
+"zh": "淺藍 {0}（官方綠線）",
+"en": "Light blue {0} (official green runs)",
+"t": "ui"
+},
+{
+"id": "18niy4x",
+"zh": "藍 {0}（官方紅線）",
+"en": "Blue {0} (official red runs)",
+"t": "ui"
+},
+{
+"id": "1czxv6q",
+"zh": "深藍 {0}（官方黑線）",
+"en": "Dark blue {0} (official black runs)",
+"t": "ui"
+},
+{
+"id": "emgbln",
+"zh": "紅色塊：禁區，不要進去（範圍約略）",
+"en": "Red area: off limits, do not enter (outline is approximate)",
+"t": "ui"
+},
+{
+"id": "1noynso",
+"zh": "雪道名後面的數字是平均坡度和長度，點雪道看最陡幾度。",
+"en": "The numbers after a run name are its average slope and length. Tap a run to see its steepest part.",
+"t": "ui"
+},
+{
+"id": "p7c2y6",
+"zh": "出門前",
+"en": "Before you go",
+"t": "ui"
+},
+{
+"id": "1o9y9u3",
+"zh": "風大時上層纜車常停。地圖有網路時會自動讀官方狀態，停駛的纜車會變灰，路線會避開。想自己確認可看",
+"en": "Upper lifts often stop in strong wind. With internet, the map reads the official status by itself: closed lifts turn grey and routes avoid them. To check yourself, see the ",
+"t": "ui"
+},
+{
+"id": "1a1r65v",
+"zh": "資料來源",
+"en": "Data sources",
+"t": "ui"
+},
+{
+"id": "fahq9z",
+"zh": "纜車、雪道、道路位置：© OpenStreetMap 貢獻者（ODbL）。雪道名稱、難度、設施：Niseko United 2026-27 官方雪道圖。接駁車：官方 2026-11-28 修訂時刻表。纜車時間：官網 12/25 公告（標「約」的沒有公布）。地形：AWS Terrain Tiles。氣溫：Open-Meteo。影像：各雪場官方 YouTube 直播。樹木和小房子是示意。山上一律以現場標誌和巡邏隊指示為準。",
+"en": "Lifts, runs, roads: © OpenStreetMap contributors (ODbL). Run names, difficulty, facilities: Niseko United 2026-27 official trail map. Shuttle: official timetable revised 2026-11-28. Lift hours: official notice of 12/25 (those marked \"about\" are not published). Terrain: AWS Terrain Tiles. Temperature: Open-Meteo. Cameras: official resort YouTube streams. Trees and little houses are illustrations. On the mountain, always follow the signs and ski patrol.",
+"t": "ui"
+},
+{
+"id": "yn2wl6",
+"zh": "官方",
+"en": "Official",
+"t": "ui"
+},
+{
+"id": "iku6o8",
+"zh": "· 末班 {0}",
+"en": "· Last ride {0}",
+"t": "ui"
+},
+{
+"id": "rocb3x",
+"zh": "上次回報",
+"en": "Last report",
+"t": "ui"
+},
+{
+"id": "el2vn",
+"zh": "約",
+"en": "about ",
+"t": "ui"
+},
+{
+"id": "2ejs6s",
+"zh": "你標記為今天停駛",
+"en": "You marked this as closed today",
+"t": "ui"
+},
+{
+"id": "5sobiy",
+"zh": "沒開",
+"en": "Not open",
+"t": "ui"
+},
+{
+"id": "pgfid6",
+"zh": "官方：{0}",
+"en": "Official: {0}",
+"t": "ui"
+},
+{
+"id": "96d8lf",
+"zh": "<b>{0}{1} 開</b>，末班 {2}{3}",
+"en": "<b>Opens {0}{1}</b>, last ride {2}{3}",
+"t": "ui"
+},
+{
+"id": "11vcead",
+"zh": "今天已收班（末班 {0}{1}）",
+"en": "Closed for today (last ride {0}{1})",
+"t": "ui"
+},
+{
+"id": "16apxx6",
+"zh": "{0} 小時",
+"en": "{0} h",
+"t": "ui"
+},
+{
+"id": "1661nx8",
+"zh": "末班 {0}{1}，還有 {2}{3} 分",
+"en": "Last ride {0}{1}, {2}{3} min left",
+"t": "ui"
+},
+{
+"id": "53ais6",
+"zh": "北",
+"en": "north",
+"t": "ui"
+},
+{
+"id": "qzk5jl",
+"zh": "東北",
+"en": "northeast",
+"t": "ui"
+},
+{
+"id": "1vvfskc",
+"zh": "東",
+"en": "east",
+"t": "ui"
+},
+{
+"id": "989l5d",
+"zh": "東南",
+"en": "southeast",
+"t": "ui"
+},
+{
+"id": "1md40d2",
+"zh": "南",
+"en": "south",
+"t": "ui"
+},
+{
+"id": "1s6yp5n",
+"zh": "西南",
+"en": "southwest",
+"t": "ui"
+},
+{
+"id": "1x58tla",
+"zh": "西",
+"en": "west",
+"t": "ui"
+},
+{
+"id": "ax57kr",
+"zh": "西北",
+"en": "northwest",
+"t": "ui"
+},
+{
+"id": "exu1k9",
+"zh": "下站",
+"en": "base station",
+"t": "ui"
+},
+{
+"id": "g1kjt8",
+"zh": "上站",
+"en": "top station",
+"t": "ui"
+},
+{
+"id": "2fu1xq",
+"zh": "・位置約略",
+"en": " · approximate location",
+"t": "ui"
+},
+{
+"id": "15i2bpt",
+"zh": "<br>{0} 在{1}方，直線 {2}。",
+"en": "<br>{0} is to the {1}, {2} in a straight line.",
+"t": "ui"
+},
+{
+"id": "12sxc01",
+"zh": "從這裡回 {0}",
+"en": "Back to {0} from here",
+"t": "ui"
+},
+{
+"id": "au6ocf",
+"zh": "最近纜車：{0}{1}",
+"en": "Nearest lifts: {0}{1}",
+"t": "ui"
+},
+{
+"id": "1vhrbpg",
+"zh": "怎麼去",
+"en": "How to get there",
+"t": "ui"
+},
+{
+"id": "1vd0dgr",
+"zh": "<b>怎麼認：</b>{0}",
+"en": "<b>How to recognise it:</b> {0}",
+"t": "ui"
+},
+{
+"id": "wtew1f",
+"zh": "Q 版示意圖，不是照片。",
+"en": "This is a cartoon drawing, not a photo.",
+"t": "ui"
+},
+{
+"id": "xdk0b1",
+"zh": "車廂",
+"en": "Gondola",
+"t": "ui"
+},
+{
+"id": "1w7qn7s",
+"zh": "吊椅",
+"en": "Chairlift",
+"t": "ui"
+},
+{
+"id": "1ek58d6",
+"zh": "屬於上層，風大容易停。",
+"en": "This is an upper lift and often stops in strong wind.",
+"t": "ui"
+},
+{
+"id": "1112o4q",
+"zh": "末班 19:00 是夜滑時間，夜滑只到 2027-03-07，之後提早收。",
+"en": "The 19:00 last ride is for night skiing, which runs only until 2027-03-07. It closes earlier after that.",
+"t": "ui"
+},
+{
+"id": "1j5k0rk",
+"zh": "末班 19:00 是夜滑時間（夜滑 2026-12-12–2027-03-22），夜滑期外提早收。",
+"en": "The 19:00 last ride is for night skiing (2026-12-12 to 2027-03-22). It closes earlier outside that period.",
+"t": "ui"
+},
+{
+"id": "83likd",
+"zh": "末班 20:00 是夜滑時間（夜滑 2026-12-12–2027-03-22），一般營運到 16:30。",
+"en": "The 20:00 last ride is for night skiing (2026-12-12 to 2027-03-22). Normal operation ends at 16:30.",
+"t": "ui"
+},
+{
+"id": "blmvsh",
+"zh": "末班 19:30 是夜滑時間（夜滑 2026-12-12–2027-03-22），夜滑期外提早收。",
+"en": "The 19:30 last ride is for night skiing (2026-12-12 to 2027-03-22). It closes earlier outside that period.",
+"t": "ui"
+},
+{
+"id": "fp5m5w",
+"zh": "末班 17:30 是夜滑期間時間（2026-12-12–2027-03-22），夜滑期外提早收。",
+"en": "The 17:30 last ride applies during the night-skiing period (2026-12-12 to 2027-03-22). It closes earlier outside that period.",
+"t": "ui"
+},
+{
+"id": "gvaus1",
+"zh": "末班 19:00 是夜滑期間時間（2026-12-12–2027-03-22），夜滑期外提早收。",
+"en": "The 19:00 last ride applies during the night-skiing period (2026-12-12 to 2027-03-22). It closes earlier outside that period.",
+"t": "ui"
+},
+{
+"id": "1djd37g",
+"zh": "<b>上去可以滑：</b>{0}",
+"en": "<b>Runs from the top:</b> {0}",
+"t": "ui"
+},
+{
+"id": "zxd4h7",
+"zh": "取消停駛標記",
+"en": "Undo closed mark",
+"t": "ui"
+},
+{
+"id": "fssdv0",
+"zh": "標記今天停駛",
+"en": "Mark as closed today",
+"t": "ui"
+},
+{
+"id": "x043ud",
+"zh": "搭 {0} 分鐘，長 {1} 公尺，從海拔 {2} 上到 {3} 公尺。{4}{5}",
+"en": "{0} min ride, {1} m long, from {2} m up to {3} m elevation. {4}{5}",
+"t": "ui"
+},
+{
+"id": "1nl3ixy",
+"zh": "上站最近的廁所：{0}（{1}）<br>下站最近的廁所：{2}（{3}）",
+"en": "Nearest toilet from the top station: {0} ({1})<br>Nearest toilet from the base station: {2} ({3})",
+"t": "ui"
+},
+{
+"id": "12hglgv",
+"zh": "到下站",
+"en": "To the base station",
+"t": "ui"
+},
+{
+"id": "1a9zs40",
+"zh": "從上站回飯店",
+"en": "Top station to hotel",
+"t": "ui"
+},
+{
+"id": "p1qist",
+"zh": "雪場官方數字。",
+"en": "Official resort figures.",
+"t": "ui"
+},
+{
+"id": "1fdhvo",
+"zh": "雪場只公布一部分，其他用地形算，局部可能更陡。",
+"en": "The resort publishes only part of this; the rest is calculated from terrain and may be steeper in places.",
+"t": "ui"
+},
+{
+"id": "j330dk",
+"zh": "雪場沒公布，用地形算的，局部可能更陡。",
+"en": "Not published by the resort. Calculated from terrain; it may be steeper in places.",
+"t": "ui"
+},
+{
+"id": "1dg4k4x",
+"zh": "Kokutai 和 Ni-kabe 官方合在一起算。",
+"en": " Kokutai and Ni-kabe share one official figure.",
+"t": "ui"
+},
+{
+"id": "yyomgk",
+"zh": "平均坡度",
+"en": "Average slope",
+"t": "ui"
+},
+{
+"id": "nxd5y2",
+"zh": "最陡",
+"en": "Steepest",
+"t": "ui"
+},
+{
+"id": "b7pfao",
+"zh": "長度",
+"en": "Length",
+"t": "ui"
+},
+{
+"id": "mflc97",
+"zh": "官方黑線，初學者不要進。",
+"en": "Official black run. Beginners should not enter.",
+"t": "ui"
+},
+{
+"id": "1gwztxv",
+"zh": "練平花",
+"en": "Ground-trick practice",
+"t": "ui"
+},
+{
+"id": "1mzcddf",
+"zh": "海拔 {0} → {1} 公尺。最近的上坡纜車：{2}。",
+"en": "Elevation {0} → {1} m. Nearest lift up: {2}.",
+"t": "ui"
+},
+{
+"id": "6rwdg5",
+"zh": "從這裡回飯店",
+"en": "Back to the hotel from here",
+"t": "ui"
+},
+{
+"id": "5fmvx7",
+"zh": "接下來 {0}",
+"en": "Next: {0}",
+"t": "ui"
+},
+{
+"id": "14g6v02",
+"zh": "今天沒車了",
+"en": "No more buses today",
+"t": "ui"
+},
+{
+"id": "1x3d14b",
+"zh": "末班 {0}",
+"en": "Last {0}",
+"t": "ui"
+},
+{
+"id": "1uga9he",
+"zh": "另有花園免費接駁：Welcome Center 首班約 8:00，花園末班 20:08。目前班距請看站牌。",
+"en": "There is also a free Hanazono shuttle: first bus from Welcome Center about 8:00, last bus from Hanazono 20:08. Check the bus stop for today's times.",
+"t": "ui"
+},
+{
+"id": "qmj5rc",
+"zh": "時間來自官方時刻表。大雪或能見度差會停開，全山票當天有效可搭。",
+"en": "Times are from the official timetable. Buses stop in heavy snow or poor visibility. Free with a same-day all-mountain pass.",
+"t": "ui"
+},
+{
+"id": "11m8ymv",
+"zh": "禁止進入",
+"en": "No entry",
+"t": "ui"
+},
+{
+"id": "bz76mn",
+"zh": "這是官方的 off-limits 區，有雪崩危險。不要抄近路。",
+"en": "This is an official off-limits area with avalanche danger. Do not take a shortcut through it.",
+"t": "ui"
+},
+{
+"id": "vrmz0j",
+"zh": "圖上範圍是約略的，以現場的繩子和標誌為準。",
+"en": "The outline on the map is approximate. Follow the ropes and signs on site.",
+"t": "ui"
+},
+{
+"id": "80g79n",
+"zh": "日文 {0}",
+"en": "Japanese {0}",
+"t": "ui"
+},
+{
+"id": "z00f4q",
+"zh": "・",
+"en": " · ",
+"t": "ui"
+},
+{
+"id": "1qp0i69",
+"zh": "{0}・地標",
+"en": "{0} · Landmark",
+"t": "ui"
+},
+{
+"id": "1n24d2j",
+"zh": "{0} 下站",
+"en": "{0} base station",
+"t": "ui"
+},
+{
+"id": "42fl4c",
+"zh": "{0}・纜車",
+"en": "{0} · Lift",
+"t": "ui"
+},
+{
+"id": "1h9513u",
+"zh": "{0}下站纜車{1}",
+"en": "{0} base station lift {1}",
+"t": "ui"
+},
+{
+"id": "6wnhse",
+"zh": "{0} 上站",
+"en": "{0} top station",
+"t": "ui"
+},
+{
+"id": "16m4b2p",
+"zh": "{0}上站纜車{1}",
+"en": "{0} top station lift {1}",
+"t": "ui"
+},
+{
+"id": "rdc62h",
+"zh": "{0}・{1}雪道・{2}°・{3}",
+"en": "{0} · {1} run · {2}° · {3}",
+"t": "ui"
+},
+{
+"id": "1xc6vc5",
+"zh": "{0}雪道{1}",
+"en": "{0} run {1}",
+"t": "ui"
+},
+{
+"id": "a6pvnw",
+"zh": "・{0}",
+"en": " · {0}",
+"t": "ui"
+},
+{
+"id": "1pjfwri",
+"zh": "我標的位置",
+"en": "My marked position",
+"t": "ui"
+},
+{
+"id": "199ugjn",
+"zh": "我的位置",
+"en": "My location",
+"t": "ui"
+},
+{
+"id": "49mrq5",
+"zh": "上",
+"en": "Top",
+"t": "ui"
+},
+{
+"id": "3zn616",
+"zh": "下",
+"en": "Base",
+"t": "ui"
+},
+{
+"id": "sol445",
+"zh": "雪場裡找不到這個名字。",
+"en": "No place with this name on the ski map.",
+"t": "ui"
+},
+{
+"id": "1ga57k5",
+"zh": "這個雪場沒有這個名字的雪道。",
+"en": "This resort has no run with that name.",
+"t": "ui"
+},
+{
+"id": "7jr1pw",
+"zh": "搜尋結果",
+"en": "Search results",
+"t": "ui"
+},
+{
+"id": "1qeky7x",
+"zh": "地址",
+"en": "Address",
+"t": "ui"
+},
+{
+"id": "1xrkeev",
+"zh": "<b>找地址或飯店「{0}」</b>",
+"en": "<b>Find address or hotel \"{0}\"</b>",
+"t": "ui"
+},
+{
+"id": "11jslr",
+"zh": "設成我的地點，算到各雪場的車程",
+"en": "Set as my place and calculate driving time to each resort",
+"t": "ui"
+},
+{
+"id": "1co4nn2",
+"zh": "連絡道",
+"en": "Connecting trail",
+"t": "ui"
+},
+{
+"id": "16n1gvc",
+"zh": "山上連通道",
+"en": "Mountain link path",
+"t": "ui"
+},
+{
+"id": "1d09i0a",
+"zh": "<b>你正在搭 {0}</b>",
+"en": "<b>You are riding {0}</b>",
+"t": "ui"
+},
+{
+"id": "58cqhw",
+"zh": "再 {0} 分到頂站，從那裡開始滑",
+"en": "{0} min to the top station, then start skiing from there",
+"t": "ui"
+},
+{
+"id": "9b6ocb",
+"zh": "快收班",
+"en": "Closing soon",
+"t": "ui"
+},
+{
+"id": "1jugwox",
+"zh": "<b>搭 {0}</b>",
+"en": "<b>Take {0}</b>",
+"t": "ui"
+},
+{
+"id": "14ln5h2",
+"zh": "{0} 分（含排隊約 3 分）・末班 {1}{2}",
+"en": "{0} min (includes about 3 min queue) · last ride {1}{2}",
+"t": "ui"
+},
+{
+"id": "i4dkq9",
+"zh": "（等 {0} 分）",
+"en": " (wait {0} min)",
+"t": "ui"
+},
+{
+"id": "kmtk9q",
+"zh": "<b>接駁車 {0}</b>",
+"en": "<b>Shuttle bus {0}</b>",
+"t": "ui"
+},
+{
+"id": "1ywv0xm",
+"zh": "{0} {1} 發車{2} → {3} {4}<br>這段末班 {5}",
+"en": "{0} departs {1}{2} → {3} {4}<br>Last bus for this section {5}",
+"t": "ui"
+},
+{
+"id": "y603zi",
+"zh": "<b>滑 {0}</b> {1}",
+"en": "<b>Ski {0}</b> {1}",
+"t": "ui"
+},
+{
+"id": "9z4z0z",
+"zh": "約 {0} 分",
+"en": "About {0} min",
+"t": "ui"
+},
+{
+"id": "1jigrda",
+"zh": "走山上連通道",
+"en": "Walk the mountain link path",
+"t": "ui"
+},
+{
+"id": "1bmutrc",
+"zh": "抱板步行",
+"en": "Walk carrying your board",
+"t": "ui"
+},
+{
+"id": "6g016n",
+"zh": "約 {0} 分・{1}",
+"en": "About {0} min · {1}",
+"t": "ui"
+},
+{
+"id": "ki8h6f",
+"zh": "最晚 {0} 前要出發",
+"en": "Leave by {0} at the latest",
+"t": "ui"
+},
+{
+"id": "1flae02",
+"zh": "<strong>{0} 分</strong>",
+"en": "<strong>{0} min</strong>",
+"t": "ui"
+},
+{
+"id": "169i1ss",
+"zh": "目的地即時影像",
+"en": "Live camera at destination",
+"t": "ui"
+},
+{
+"id": "1kpe4y2",
+"zh": "回程的終點不能是「我的位置」，請把起點改成飯店或地標。",
+"en": "\"My location\" cannot be the end of a return trip. Change the start to the hotel or a landmark.",
+"t": "ui"
+},
+{
+"id": "180d7kh",
+"zh": "改搭接駁車",
+"en": "Take the shuttle instead",
+"t": "ui"
+},
+{
+"id": "fewp00",
+"zh": "<b>這個時間到不了。</b>纜車或接駁車可能都收班了，或被你標成停駛。改早一點、允許難一點的雪道，或叫計程車。",
+"en": "<b>You cannot get there at this time.</b> Lifts or buses may have finished, or you marked them closed. Go earlier, allow harder runs, or call a taxi.",
+"t": "ui"
+},
+{
+"id": "x58ghz",
+"zh": "當作你正在搭 {0}。",
+"en": "Assuming you are riding {0}.",
+"t": "ui"
+},
+{
+"id": "l1gwn5",
+"zh": "不是，我在雪道上",
+"en": "No, I am on a run",
+"t": "ui"
+},
+{
+"id": "1jebqhk",
+"zh": "當作你在雪道上。",
+"en": "Assuming you are on a run.",
+"t": "ui"
+},
+{
+"id": "rhcgb2",
+"zh": "不是，我在纜車上",
+"en": "No, I am on a lift",
+"t": "ui"
+},
+{
+"id": "131ivt5",
+"zh": "這是{0}的預排。",
+"en": "This is a plan for {0}.",
+"t": "ui"
+},
+{
+"id": "1v8kktr",
+"zh": "已避開上層纜車。",
+"en": "Upper lifts are avoided.",
+"t": "ui"
+},
+{
+"id": "18mol4p",
+"zh": "已照官方狀態避開停駛的纜車和雪道（{0}讀取）。",
+"en": "Closed lifts and runs are avoided, based on official status (read {0}).",
+"t": "ui"
+},
+{
+"id": "11kxphd",
+"zh": "沒有最新的官方狀態，纜車可能停駛。",
+"en": "No current official status. Lifts may be closed.",
+"t": "ui"
+},
+{
+"id": "15b53iu",
+"zh": "<b>到 {0}</b>",
+"en": "<b>Arrive at {0}</b>",
+"t": "ui"
+},
+{
+"id": "7d06pp",
+"zh": "只走綠線",
+"en": "Green runs only",
+"t": "ui"
+},
+{
+"id": "15laipc",
+"zh": "避開黑線",
+"en": "Avoid black runs",
+"t": "ui"
+},
+{
+"id": "ojqiu8",
+"zh": "都可以",
+"en": "Any run",
+"t": "ui"
+},
+{
+"id": "1ksjoyk",
+"zh": "最快",
+"en": "Fastest",
+"t": "ui"
+},
+{
+"id": "18gwwlk",
+"zh": "搭接駁車",
+"en": "Shuttle bus",
+"t": "ui"
+},
+{
+"id": "14ery47",
+"zh": "滑過去",
+"en": "On skis",
+"t": "ui"
+},
+{
+"id": "172zby9",
+"zh": "從",
+"en": "From",
+"t": "ui"
+},
+{
+"id": "1wqsq6b",
+"zh": "去程",
+"en": "Going",
+"t": "ui"
+},
+{
+"id": "lvm33y",
+"zh": "回程",
+"en": "Return",
+"t": "ui"
+},
+{
+"id": "1dmnplm",
+"zh": "條件",
+"en": "Options",
+"t": "ui"
+},
+{
+"id": "12f3wlc",
+"zh": "出發時間",
+"en": "Departure time",
+"t": "ui"
+},
+{
+"id": "kx096n",
+"zh": "時間都是日本時間。滑行和步行時間是估算，抱板走路約每小時 3.8 公里。接駁車依官方時刻表，大雪會停開。",
+"en": "All times are Japan time. Skiing and walking times are estimates; walking with a board is about 3.8 km/h. The shuttle follows the official timetable and stops in heavy snow.",
+"t": "ui"
+},
+{
+"id": "1cuuorq",
+"zh": "從哪裡出發",
+"en": "Where are you starting?",
+"t": "ui"
+},
+{
+"id": "msxc2s",
+"zh": "要去哪裡",
+"en": "Where are you going?",
+"t": "ui"
+},
+{
+"id": "1laf6bk",
+"zh": "<b>我的位置</b>",
+"en": "<b>My location</b>",
+"t": "ui"
+},
+{
+"id": "i9gcq5",
+"zh": "用定位或手動標記",
+"en": "Use GPS or mark it by hand",
+"t": "ui"
+},
+{
+"id": "1rx8pls",
+"zh": "輸入名稱",
+"en": "Type a name",
+"t": "ui"
+},
+{
+"id": "bh6jwt",
+"zh": "運行中",
+"en": "Running",
+"t": "ui"
+},
+{
+"id": "1orq0xc",
+"zh": "減速運行",
+"en": "Running slowly",
+"t": "ui"
+},
+{
+"id": "1ijtitj",
+"zh": "準備中",
+"en": "Getting ready",
+"t": "ui"
+},
+{
+"id": "1jzcmsp",
+"zh": "暫停，等天氣",
+"en": "On hold, waiting for weather",
+"t": "ui"
+},
+{
+"id": "15zdoi1",
+"zh": "今天收班",
+"en": "Finished for today",
+"t": "ui"
+},
+{
+"id": "118dqa",
+"zh": "還沒開放",
+"en": "Not open yet this season",
+"t": "ui"
+},
+{
+"id": "1ssio8j",
+"zh": "剛剛",
+"en": "just now",
+"t": "ui"
+},
+{
+"id": "1e3clkw",
+"zh": "{0} 分鐘前",
+"en": "{0} min ago",
+"t": "ui"
+},
+{
+"id": "1dic00l",
+"zh": "{0} 小時前",
+"en": "{0} h ago",
+"t": "ui"
+},
+{
+"id": "11iltc1",
+"zh": "{0} 天前",
+"en": "{0} days ago",
+"t": "ui"
+},
+{
+"id": "1pvt9md",
+"zh": "山下",
+"en": "Base",
+"t": "ui"
+},
+{
+"id": "15nxotg",
+"zh": "山上{0}",
+"en": "Upper mountain{0}",
+"t": "ui"
+},
+{
+"id": "5wbo4c",
+"zh": "氣溫讀不到",
+"en": "Temperature unavailable",
+"t": "ui"
+},
+{
+"id": "1vmcgdq",
+"zh": "現在氣溫，山下 {0} 度，山上 {1} 度，點開看體感和風",
+"en": "Temperature now: base {0} degrees, upper mountain {1} degrees. Tap for wind chill and wind",
+"t": "ui"
+},
+{
+"id": "2flf0y",
+"zh": "氣溫讀不到，點一下重讀",
+"en": "Temperature unavailable. Tap to retry",
+"t": "ui"
+},
+{
+"id": "1iems4k",
+"zh": "，太舊，別當現在",
+"en": ", too old to use as current",
+"t": "ui"
+},
+{
+"id": "lv0kiz",
+"zh": "<b>山下 {0}・山頂 {1}</b>",
+"en": "<b>Base {0} · Summit {1}</b>",
+"t": "ui"
+},
+{
+"id": "1bh8pxl",
+"zh": "{0}量的{1}",
+"en": "Measured {0}{1}",
+"t": "ui"
+},
+{
+"id": "9fbjvi",
+"zh": "{0}的資料，每 15 分鐘更新",
+"en": "Data from {0}, updated every 15 minutes",
+"t": "ui"
+},
+{
+"id": "mu5pwe",
+"zh": "現在讀不到，等有網路再試",
+"en": "Cannot load now. Try again when you have internet",
+"t": "ui"
+},
+{
+"id": "1pltnxe",
+"zh": "山上",
+"en": "Upper mountain",
+"t": "ui"
+},
+{
+"id": "96hzbc",
+"zh": "{0}，海拔 {1} 公尺<br>體感 {2}",
+"en": "{0}, {1} m elevation<br>Feels like {2}",
+"t": "ui"
+},
+{
+"id": "1dr1kbh",
+"zh": "山下風每秒 {0} 公尺，陣風 {1} 公尺。山上和纜車上通常更大，體感會更冷。",
+"en": "Base wind {0} m/s, gusts {1} m/s. It is usually stronger, and feels colder, higher up and on the lifts.",
+"t": "ui"
+},
+{
+"id": "1160pdp",
+"zh": "雪場自己量的",
+"en": "Measured by the resorts",
+"t": "ui"
+},
+{
+"id": "qgmb9l",
+"zh": "現在氣溫",
+"en": "Temperature now",
+"t": "ui"
+},
+{
+"id": "12et5sq",
+"zh": "重新讀取",
+"en": "Reload",
+"t": "ui"
+},
+{
+"id": "2eh6jf",
+"zh": "現在氣溫是 Open-Meteo 氣象模型依海拔算的，不是現場溫度計，可能差幾度。雪場測站一天只更新一兩次。",
+"en": "The current temperature comes from the Open-Meteo weather model adjusted for elevation, not a thermometer on site, and may be off by a few degrees. Resort stations update only once or twice a day.",
+"t": "ui"
+},
+{
+"id": "15clic",
+"zh": "上段偏陡，尾段很平，單板容易停住。",
+"en": "The upper part is steeper and the end is very flat. Snowboarders can get stuck.",
+"t": "ui"
+},
+{
+"id": "mjzgo0",
+"zh": "很平，單板要留一點速度。",
+"en": "Very flat. Snowboarders should keep some speed.",
+"t": "ui"
+},
+{
+"id": "hu3rwh",
+"zh": "中段有比較陡的地方。",
+"en": "There is a steeper part in the middle.",
+"t": "ui"
+},
+{
+"id": "qjnht5",
+"zh": "平花玩家推薦 {0} 顆心，滿分 5",
+"en": "Recommended by ground-trick riders: {0} of 5 hearts",
+"t": "ui"
+},
+{
+"id": "nopxmq",
+"zh": "練習段只有 {0}，太短",
+"en": "Practice section only {0}, too short",
+"t": "ui"
+},
+{
+"id": "w9yc8r",
+"zh": "太平，不推薦",
+"en": "Too flat, not recommended",
+"t": "ui"
+},
+{
+"id": "21y3f9",
+"zh": "練習段 <b>{0}</b>",
+"en": "Practice section <b>{0}</b>",
+"t": "ui"
+},
+{
+"id": "19nlg0x",
+"zh": "坡度 <b>{0}°</b>",
+"en": "Slope <b>{0}°</b>",
+"t": "ui"
+},
+{
+"id": "r5uek5",
+"zh": "練習段只有 {0}，不到 {1} 公尺。",
+"en": "The practice section is only {0}, under {1} m.",
+"t": "ui"
+},
+{
+"id": "gzbf3q",
+"zh": "這條太平，沒有夠長的 {0}° 以上路段。下面是它的緩坡資料。",
+"en": "This run is too flat, with no long enough section steeper than {0}°. Its gentle-slope data is below.",
+"t": "ui"
+},
+{
+"id": "ooqrgb",
+"zh": "<b>不推薦練平花。</b>{0}",
+"en": "<b>Not recommended for ground tricks.</b> {0}",
+"t": "ui"
+},
+{
+"id": "onkocb",
+"zh": "<b>沒有平花玩家推薦過這條。</b>只是坡度和長度符合。",
+"en": "<b>No ground-trick rider has recommended this run.</b> Only its slope and length fit.",
+"t": "ui"
+},
+{
+"id": "1qcii4f",
+"zh": "緩坡",
+"en": "Gentle slope",
+"t": "ui"
+},
+{
+"id": "wmins2",
+"zh": "練習段",
+"en": "Practice section",
+"t": "ui"
+},
+{
+"id": "1bg8yg7",
+"zh": "最長連續緩坡<br>（10° 以下）",
+"en": "Longest gentle section<br>(10° or less)",
+"t": "ui"
+},
+{
+"id": "t28qev",
+"zh": "最長連續練習段<br>（{0}–{1}°）",
+"en": "Longest practice section<br>({0}–{1}°)",
+"t": "ui"
+},
+{
+"id": "1be1klg",
+"zh": "長 {0}，坡度沒公布。",
+"en": "{0} long, slope not published. ",
+"t": "ui"
+},
+{
+"id": "1nhl78k",
+"zh": "沒有官方數字。",
+"en": "No official figures. ",
+"t": "ui"
+},
+{
+"id": "kqxgp1",
+"zh": "{0}地形算出來平均 {1}°、最陡約 {2}°。",
+"en": "{0}From terrain data: average {1}°, steepest about {2}°.",
+"t": "ui"
+},
+{
+"id": "1clcse4",
+"zh": "最陡 {0}°、平均 {1}°、長 {2}。",
+"en": "Steepest {0}°, average {1}°, {2} long.",
+"t": "ui"
+},
+{
+"id": "todrtn",
+"zh": "教練或現場證實有很多人在這練平花。",
+"en": "A coach or someone on site confirmed that many people practise ground tricks here.",
+"t": "ui"
+},
+{
+"id": "blcvvb",
+"zh": "平花玩家推薦的是{0}整區，沒有點名這條雪道。來源：{1}。",
+"en": "Ground-trick riders recommend {0} as a whole and did not name this run. Sources: {1}.",
+"t": "ui"
+},
+{
+"id": "1axl1om",
+"zh": "沒找到平花玩家推薦這裡。",
+"en": "No recommendation from ground-trick riders was found.",
+"t": "ui"
+},
+{
+"id": "15eg3cq",
+"zh": "另外有 {0} 家一般滑雪指南說這條適合練習，不算進愛心。",
+"en": " {0} general ski guides say this run is good for practice; they do not count toward the hearts.",
+"t": "ui"
+},
+{
+"id": "1tzabnf",
+"zh": "{0}平均<br>最陡約 {1}°",
+"en": "{0} average<br>steepest about {1}°",
+"t": "ui"
+},
+{
+"id": "1difs7s",
+"zh": "玩家推薦<br>{0}／5",
+"en": "Rider recommendation<br>{0}/5",
+"t": "ui"
+},
+{
+"id": "1iz9cyt",
+"zh": "<b>整條雪道（官方）：</b>{0}{1}",
+"en": "<b>Whole run (official):</b> {0}{1}",
+"t": "ui"
+},
+{
+"id": "1gf5kfj",
+"zh": "<b>愛心怎麼來：</b>{0}{1}",
+"en": "<b>Where the hearts come from:</b> {0}{1}",
+"t": "ui"
+},
+{
+"id": "3s5mdc",
+"zh": "暖身：板頭按壓、板尾按壓，各滑 5 秒",
+"en": "Warm-up: nose press and tail press, 5 seconds each",
+"t": "ui"
+},
+{
+"id": "18w8i0e",
+"zh": "主菜：Butter 180，左右各 3 次",
+"en": "Main: Butter 180, 3 times each side",
+"t": "ui"
+},
+{
+"id": "88dfqp",
+"zh": "加分：接一個倒滑停穩",
+"en": "Bonus: finish riding switch and stop cleanly",
+"t": "ui"
+},
+{
+"id": "1mavoas",
+"zh": "暖身：直滑連續小 Ollie 5 下",
+"en": "Warm-up: 5 small ollies in a row while riding straight",
+"t": "ui"
+},
+{
+"id": "mqh4ub",
+"zh": "主菜：Frontside 180 落地倒滑，3 次",
+"en": "Main: Frontside 180 landing switch, 3 times",
+"t": "ui"
+},
+{
+"id": "rbl4yd",
+"zh": "加分：再轉 180 接回正滑",
+"en": "Bonus: another 180 back to regular",
+"t": "ui"
+},
+{
+"id": "17ce8rj",
+"zh": "暖身：倒滑換刃 10 次",
+"en": "Warm-up: 10 edge changes riding switch",
+"t": "ui"
+},
+{
+"id": "1m387p1",
+"zh": "主菜：板尾按壓轉 180，3 次",
+"en": "Main: tail press into 180, 3 times",
+"t": "ui"
+},
+{
+"id": "1sxckb0",
+"zh": "加分：不停板連兩個",
+"en": "Bonus: two in a row without stopping",
+"t": "ui"
+},
+{
+"id": "ul3of3",
+"zh": "暖身：平地原地按壓找重心，左右各 5 次",
+"en": "Warm-up: press on flat ground to find your balance, 5 times each side",
+"t": "ui"
+},
+{
+"id": "ufly02",
+"zh": "主菜：Nose Butter 180，3 次",
+"en": "Main: Nose Butter 180, 3 times",
+"t": "ui"
+},
+{
+"id": "1plaodq",
+"zh": "加分：請人錄一次，看肩膀有沒有先轉",
+"en": "Bonus: have someone film one and check whether your shoulders turn first",
+"t": "ui"
+},
+{
+"id": "uwmtax",
+"zh": "暖身：Backside 180 小跳，3 次",
+"en": "Warm-up: small Backside 180 hops, 3 times",
+"t": "ui"
+},
+{
+"id": "xucwp8",
+"zh": "主菜：按壓 180 接 Ollie 180",
+"en": "Main: press 180 into Ollie 180",
+"t": "ui"
+},
+{
+"id": "24wc5g",
+"zh": "加分：整段一次連完",
+"en": "Bonus: link everything in one go",
+"t": "ui"
+},
+{
+"id": "3o65pi",
+"zh": "{0} 底部",
+"en": "Bottom of {0}",
+"t": "ui"
+},
+{
+"id": "1kkv175",
+"zh": "整條都平緩",
+"en": "Gentle all the way",
+"t": "ui"
+},
+{
+"id": "17rjn3s",
+"zh": "上段",
+"en": "Upper part",
+"t": "ui"
+},
+{
+"id": "18vlj71",
+"zh": "下段",
+"en": "Lower part",
+"t": "ui"
+},
+{
+"id": "8o8bnb",
+"zh": "中段",
+"en": "Middle part",
+"t": "ui"
+},
+{
+"id": "1eu25fh",
+"zh": "偏少",
+"en": "low",
+"t": "ui"
+},
+{
+"id": "6y5tbl",
+"zh": "普通",
+"en": "medium",
+"t": "ui"
+},
+{
+"id": "1brzvzg",
+"zh": "偏多",
+"en": "high",
+"t": "ui"
+},
+{
+"id": "18n73th",
+"zh": "練習段只有 {0}，不到 {1} 公尺",
+"en": "practice section only {0}, under {1} m",
+"t": "ui"
+},
+{
+"id": "1ch4ign",
+"zh": "太平，沒有夠長的 {0}° 以上路段",
+"en": "too flat, no long enough section steeper than {0}°",
+"t": "ui"
+},
+{
+"id": "2jhql5",
+"zh": "雪道沒開",
+"en": "run closed",
+"t": "ui"
+},
+{
+"id": "1mmgqut",
+"zh": "你回報沒開",
+"en": "you reported it closed",
+"t": "ui"
+},
+{
+"id": "2mos6h",
+"zh": "多半不開",
+"en": "Probably closed",
+"t": "ui"
+},
+{
+"id": "1ujtuv4",
+"zh": "到不了",
+"en": "cannot be reached",
+"t": "ui"
+},
+{
+"id": "19z27ba",
+"zh": "現在到不了",
+"en": "cannot be reached now",
+"t": "ui"
+},
+{
+"id": "rpckjl",
+"zh": "沒有纜車可以重複搭",
+"en": "no lift for repeat laps",
+"t": "ui"
+},
+{
+"id": "1goeanw",
+"zh": "到了也快收班",
+"en": "closes soon after you arrive",
+"t": "ui"
+},
+{
+"id": "h91zbi",
+"zh": "練完回不來",
+"en": "no way back afterwards",
+"t": "ui"
+},
+{
+"id": "nscn3m",
+"zh": "搭 {0}",
+"en": "take {0}",
+"t": "ui"
+},
+{
+"id": "ud7e4v",
+"zh": "在 {0} 搭 {1} 接駁車到 {2}",
+"en": "at {0} take the {1} shuttle to {2}",
+"t": "ui"
+},
+{
+"id": "ht1bpa",
+"zh": "滑 {0}",
+"en": "ski {0}",
+"t": "ui"
+},
+{
+"id": "1n1fsr3",
+"zh": "走 {0} 分",
+"en": "walk {0} min",
+"t": "ui"
+},
+{
+"id": "i56g3y",
+"zh": "從你的地點開車約 {0} 分",
+"en": "About {0} min drive from your place",
+"t": "ui"
+},
+{
+"id": "1pwxnmz",
+"zh": "可以滑過去，約 {0} 分",
+"en": "You can ski there, about {0} min",
+"t": "ui"
+},
+{
+"id": "10i4x2l",
+"zh": "滑過去要走黑線",
+"en": "Skiing there needs a black run",
+"t": "ui"
+},
+{
+"id": "qw2v0k",
+"zh": "滑不過去",
+"en": "You cannot ski there",
+"t": "ui"
+},
+{
+"id": "14dkmwa",
+"zh": "現在滑不過去",
+"en": "You cannot ski there now",
+"t": "ui"
+},
+{
+"id": "1efccn",
+"zh": "，到 {0} 搭 {1} 接駁車，{2} 到",
+"en": "; take the {1} shuttle from {0}, arriving {2}",
+"t": "ui"
+},
+{
+"id": "s3520b",
+"zh": "，接駁車也沒班了",
+"en": "; no more shuttle buses either",
+"t": "ui"
+},
+{
+"id": "l6ynas",
+"zh": "你從這區出發",
+"en": "You start in this area",
+"t": "ui"
+},
+{
+"id": "1dbco9a",
+"zh": "上層開 {0}／{1}",
+"en": "Upper lifts open {0}/{1}",
+"t": "ui"
+},
+{
+"id": "a8a969",
+"zh": "上層都沒開",
+"en": "Upper lifts all closed",
+"t": "ui"
+},
+{
+"id": "1k8uisd",
+"zh": "；山頂風 {0}",
+"en": "; summit wind {0}",
+"t": "ui"
+},
+{
+"id": "1is50aa",
+"zh": "<br>山下 {0}°C、風 {1}、24 小時新雪 {2} 公分{3}（{4}更新）",
+"en": "<br>Base {0}°C, wind {1}, new snow in 24 h {2} cm{3} (updated {4})",
+"t": "ui"
+},
+{
+"id": "1lo5o6g",
+"zh": "<b>{0}，共開 {1}／{2}</b>",
+"en": "<b>{0}, total open {1}/{2}</b>",
+"t": "ui"
+},
+{
+"id": "1551r6k",
+"zh": "比附近雪場的平花場地…",
+"en": "Comparing ground-trick spots nearby…",
+"t": "ui"
+},
+{
+"id": "16c4iex",
+"zh": "練習段 {0}，{1}°",
+"en": "Practice section {0}, {1}°",
+"t": "ui"
+},
+{
+"id": "7n48lc",
+"zh": "{0}平花首選 {1}",
+"en": "{0}: best for ground tricks is {1}",
+"t": "ui"
+},
+{
+"id": "1dfd6sa",
+"zh": "{0}附近沒有適合的平花場地",
+"en": "{0}: no suitable ground-trick spot nearby",
+"t": "ui"
+},
+{
+"id": "zfve45",
+"zh": "讀不到預報",
+"en": "Forecast unavailable",
+"t": "ui"
+},
+{
+"id": "13h7n0",
+"zh": "平花玩家推薦的雪場多半不開。",
+"en": "The resorts ground-trick riders recommend will probably be closed.",
+"t": "ui"
+},
+{
+"id": "kw8ahv",
+"zh": "這個車程內沒有平花玩家推薦的雪場。把下面的車程放寬。",
+"en": "No resort recommended by ground-trick riders within this drive time. Allow a longer drive below.",
+"t": "ui"
+},
+{
+"id": "1tm03n7",
+"zh": "沒找到平花玩家推薦{0}，所以改推附近的。",
+"en": "We found no ground-trick riders recommending {0}, so here is a place nearby instead.",
+"t": "ui"
+},
+{
+"id": "fyy34q",
+"zh": "看二世谷哪一條",
+"en": "See which run in Niseko",
+"t": "ui"
+},
+{
+"id": "14ml9to",
+"zh": "看{0}",
+"en": "See {0}",
+"t": "ui"
+},
+{
+"id": "1sfkw2r",
+"zh": "風是預報，出門前先確認有沒有營業。",
+"en": "Wind is a forecast. Check that the resort is open before you leave.",
+"t": "ui"
+},
+{
+"id": "1dtbt5x",
+"zh": "從{0}",
+"en": "From {0}",
+"t": "ui"
+},
+{
+"id": "14cu3tm",
+"zh": "<b>玩家點名：</b>{0}",
+"en": "<b>Named by riders:</b> {0}",
+"t": "ui"
+},
+{
+"id": "10uju",
+"zh": "{0}坡度適合的雪道",
+"en": "{0}: runs with a suitable slope",
+"t": "ui"
+},
+{
+"id": "kkglkk",
+"zh": "用地形算的，玩家沒有逐條點名。單條雪道有沒有開看不到，到現場先確認。",
+"en": "Calculated from terrain; riders did not name each run. We cannot see whether a single run is open, so check when you arrive.",
+"t": "ui"
+},
+{
+"id": "1ho5167",
+"zh": "來源：{0}",
+"en": "Sources: {0}",
+"t": "ui"
+},
+{
+"id": "1sh15zu",
+"zh": "1 小時內",
+"en": "Within 1 h",
+"t": "ui"
+},
+{
+"id": "nt5hoz",
+"zh": "90 分內",
+"en": "Within 90 min",
+"t": "ui"
+},
+{
+"id": "1es9twz",
+"zh": "2 小時內",
+"en": "Within 2 h",
+"t": "ui"
+},
+{
+"id": "ffnu2s",
+"zh": "3 小時內",
+"en": "Within 3 h",
+"t": "ui"
+},
+{
+"id": "1jvvw6l",
+"zh": "{0}・{1}",
+"en": "{0} · {1}",
+"t": "ui"
+},
+{
+"id": "rdztok",
+"zh": "沒有玩家推薦，只是坡度和長度符合。",
+"en": "Not recommended by riders. Only the slope and length fit.",
+"t": "ui"
+},
+{
+"id": "17e3e80",
+"zh": "找平花教練",
+"en": "Find a ground-trick coach",
+"t": "ui"
+},
+{
+"id": "qsqbq2",
+"zh": "平花玩家推薦的雪場",
+"en": "Resorts recommended by ground-trick riders",
+"t": "ui"
+},
+{
+"id": "10nxv5n",
+"zh": "以{0}出發算。只列平花玩家推薦過的雪場，先看會不會開，再比推薦多寡和車程。練習段要 {1}–{2}°、連續 {3} 公尺以上。",
+"en": "Drive times start from {0}. Only resorts recommended by ground-trick riders are listed: first whether they will open, then how strongly they are recommended and the drive. A practice section must be {1}–{2}° for at least {3} m without a break.",
+"t": "ui"
+},
+{
+"id": "qqqlbd",
+"zh": "讀官方狀態…",
+"en": "Reading official status…",
+"t": "ui"
+},
+{
+"id": "jd1m8e",
+"zh": "纜車、雪道、風和雪",
+"en": "Lifts, runs, wind and snow",
+"t": "ui"
+},
+{
+"id": "1g8nfs",
+"zh": "明天",
+"en": "Tomorrow",
+"t": "ui"
+},
+{
+"id": "1olq5pi",
+"zh": "後天",
+"en": "Day after tomorrow",
+"t": "ui"
+},
+{
+"id": "ruh8mt",
+"zh": "大後天",
+"en": "In 3 days",
+"t": "ui"
+},
+{
+"id": "1aoxkkc",
+"zh": "今天",
+"en": "Today",
+"t": "ui"
+},
+{
+"id": "1s2qoey",
+"zh": "<small>沒有玩家推薦</small>",
+"en": "<small>no rider recommendation</small>",
+"t": "ui"
+},
+{
+"id": "1xi1tkk",
+"zh": "・要搭接駁車",
+"en": " · needs shuttle bus",
+"t": "ui"
+},
+{
+"id": "1pmxxcc",
+"zh": "{0} {1}°・練習段 {2}・{3} 分到・人潮{4}{5}",
+"en": "{0} {1}° · practice section {2} · {3} min away · crowds {4}{5}",
+"t": "ui"
+},
+{
+"id": "13f7ane",
+"zh": "<br>點名：{0}",
+"en": "<br>Named by riders: {0}",
+"t": "ui"
+},
+{
+"id": "4hzme6",
+"zh": "平花玩家推薦的其他雪場",
+"en": "Other resorts recommended by ground-trick riders",
+"t": "ui"
+},
+{
+"id": "zv97t5",
+"zh": "車程從{0}算，多半不開的排後面。",
+"en": "Driving times are from {0}. Resorts that will probably close are listed last.",
+"t": "ui"
+},
+{
+"id": "rzxnk8",
+"zh": "跟其他雪場比",
+"en": "Compare with other resorts",
+"t": "ui"
+},
+{
+"id": "leyad2",
+"zh": "人少優先",
+"en": "Fewer people",
+"t": "ui"
+},
+{
+"id": "bxzuga",
+"zh": "近的優先",
+"en": "Closest",
+"t": "ui"
+},
+{
+"id": "7bxpmu",
+"zh": "，所以先開車過去",
+"en": ", so you drive there first",
+"t": "ui"
+},
+{
+"id": "1ccrwfv",
+"zh": "，離你的地點太遠",
+"en": ", which is too far from your place",
+"t": "ui"
+},
+{
+"id": "fiwd2x",
+"zh": "這一頁只排二世谷四區{0}。",
+"en": "This page covers only the four Niseko areas{0}.",
+"t": "ui"
+},
+{
+"id": "pkvp7c",
+"zh": "改回現在",
+"en": "Back to now",
+"t": "ui"
+},
+{
+"id": "sxyox7",
+"zh": "幾點出發",
+"en": "Leaving at",
+"t": "ui"
+},
+{
+"id": "bg1xbh",
+"zh": "預估",
+"en": "forecast",
+"t": "ui"
+},
+{
+"id": "17exb34",
+"zh": "現況",
+"en": "now",
+"t": "ui"
+},
+{
+"id": "8qeyhc",
+"zh": "四區{0}",
+"en": "The four areas: {0}",
+"t": "ui"
+},
+{
+"id": "tpvjdg",
+"zh": "纜車、雪道、壓雪：Niseko United 官方狀態。預報：Open-Meteo。整條坡度：官方雪道圖；練習段用地形算。愛心：平花玩家推薦的多寡，有玩家推薦的排前面。<b>人潮是推估</b>，看平常熱門程度、時段和上層有沒有停，雪場沒有公布即時人數。",
+"en": "Lifts, runs, grooming: Niseko United official status. Forecast: Open-Meteo. Whole-run slope: official trail map; practice sections are calculated from terrain. Hearts: how much ground-trick riders recommend the place; recommended ones come first. <b>Crowds are an estimate</b> based on usual popularity, time of day and whether upper lifts are closed. Resorts do not publish live numbers.",
+"t": "ui"
+},
+{
+"id": "cgguz8",
+"zh": "<b>沒讀到今天的官方狀態。</b>下面只照平常時刻表算，先看現場再走。",
+"en": "<b>Today's official status did not load.</b> This uses normal hours only. Check on site before you go.",
+"t": "ui"
+},
+{
+"id": "vicovc",
+"zh": "官方狀態是 {0}讀的，可能變了。",
+"en": "Official status was read {0} and may have changed.",
+"t": "ui"
+},
+{
+"id": "1wsxaay",
+"zh": "上層很可能停，已先當作沒開",
+"en": "upper lifts will probably stop and are treated as closed",
+"t": "ui"
+},
+{
+"id": "17w977w",
+"zh": "上層有機會停",
+"en": "upper lifts may stop",
+"t": "ui"
+},
+{
+"id": "14wiveg",
+"zh": "上層應該能開",
+"en": "upper lifts should open",
+"t": "ui"
+},
+{
+"id": "1g2x87",
+"zh": "預報陣風每秒 {0} 公尺，{1}。",
+"en": "Forecast gusts {0} m/s, {1}. ",
+"t": "ui"
+},
+{
+"id": "h1ge6",
+"zh": "這是{0}的預排。{1}當天再抽一次。",
+"en": "This is a plan for {0}. {1}Draw again on the day.",
+"t": "ui"
+},
+{
+"id": "1d33h3g",
+"zh": "還沒開門，先照時刻表和風的預報排。8:30 後再抽一次，會用官方狀態。",
+"en": "Not open yet, so this uses the timetable and wind forecast. Draw again after 8:30 for official status.",
+"t": "ui"
+},
+{
+"id": "1ubepqe",
+"zh": "<b>{0} 點左右風會變大。</b>預報陣風每秒 {1} 公尺，上層可能停。要靠上層纜車回來的話，{2} 點半前先回。",
+"en": "<b>Wind picks up around {0}:00.</b> Forecast gusts {1} m/s; upper lifts may stop. If you need an upper lift to return, head back before {2}:30.",
+"t": "ui"
+},
+{
+"id": "1mk6kei",
+"zh": "這個時間",
+"en": "at this time",
+"t": "ui"
+},
+{
+"id": "j8et7v",
+"zh": "現在",
+"en": "right now",
+"t": "ui"
+},
+{
+"id": "vi2sku",
+"zh": "玩家推薦又能滑",
+"en": "open spots recommended by riders",
+"t": "ui"
+},
+{
+"id": "1ypgfms",
+"zh": "適合",
+"en": "suitable spots",
+"t": "ui"
+},
+{
+"id": "9cx37",
+"zh": "到不了或不會開",
+"en": " cannot be reached or will not open",
+"t": "ui"
+},
+{
+"id": "14ibmgn",
+"zh": "現在到不了或沒開",
+"en": " cannot be reached now or is closed",
+"t": "ui"
+},
+{
+"id": "4l6ybq",
+"zh": "平花玩家推薦的安努普利{0}。下面幾條坡度和長度符合，但沒有玩家推薦過。",
+"en": "Annupuri, which ground-trick riders recommend,{0}. The runs below fit in slope and length, but no rider has recommended them.",
+"t": "ui"
+},
+{
+"id": "1xngp2l",
+"zh": "平緩的雪道快收班或已收班了。",
+"en": "The gentle runs are closing or already closed.",
+"t": "ui"
+},
+{
+"id": "rl168r",
+"zh": "符合條件的都到不了或沒開。",
+"en": "Everything that fits is closed or cannot be reached.",
+"t": "ui"
+},
+{
+"id": "1i882ta",
+"zh": "{0}沒有{1}的地方",
+"en": "No {1} {0}",
+"t": "ui"
+},
+{
+"id": "2w8tdb",
+"zh": "導航到{0}",
+"en": "Navigate to {0}",
+"t": "ui"
+},
+{
+"id": "19ufeyd",
+"zh": "到了之後怎麼滑",
+"en": "Route after arriving",
+"t": "ui"
+},
+{
+"id": "1jn8m89",
+"zh": "帶我去",
+"en": "Take me there",
+"t": "ui"
+},
+{
+"id": "1kengi",
+"zh": "<b>這趟要搭接駁車。</b>{0}公告說接駁車因能見度暫停，沒寫日期。先問櫃台再去。",
+"en": "<b>This trip needs the shuttle bus.</b> {0} announced a suspension for poor visibility without giving a date. Ask at the front desk first.",
+"t": "ui"
+},
+{
+"id": "19ut8n9",
+"zh": "{0} 從{1}開車約 {2} 分到{3}，再",
+"en": "{0} drive from {1} about {2} min to {3}, then ",
+"t": "ui"
+},
+{
+"id": "16dvyzh",
+"zh": "你就在旁邊",
+"en": "You are right next to it",
+"t": "ui"
+},
+{
+"id": "fil9on",
+"zh": "前面要先滑一段 Colly's Folly（紅線，約 12°）。官方圖上有中途站，能在那下車就可以跳過，問一下站務員。",
+"en": "You first ski part of Colly's Folly (red run, about 12°). The official map shows a mid-station; if you can get off there you can skip it. Ask the lift staff.",
+"t": "ui"
+},
+{
+"id": "yc0cut",
+"zh": "壓雪狀態要當天早上才知道。",
+"en": "Grooming is known only on the morning of the day.",
+"t": "ui"
+},
+{
+"id": "1cllle8",
+"zh": "安努普利沒公布壓雪狀態。",
+"en": "Annupuri does not publish grooming status.",
+"t": "ui"
+},
+{
+"id": "l55l1t",
+"zh": "官方標示有壓雪。",
+"en": "Officially marked as groomed.",
+"t": "ui"
+},
+{
+"id": "g209ue",
+"zh": "官方標示沒壓雪，雪面可能不平。",
+"en": "Officially marked as not groomed. The surface may be uneven.",
+"t": "ui"
+},
+{
+"id": "15u72l4",
+"zh": "，回{0}停車的地方",
+"en": ", back to your car at {0}",
+"t": "ui"
+},
+{
+"id": "1c27io8",
+"zh": "回程要搭接駁車，末班 {0}。",
+"en": "You need the shuttle to return; last bus {0}.",
+"t": "ui"
+},
+{
+"id": "2hpbl8",
+"zh": "到了發現不對？",
+"en": "Something wrong when you got there?",
+"t": "ui"
+},
+{
+"id": "1n6av7j",
+"zh": "人很多",
+"en": "Crowded",
+"t": "ui"
+},
+{
+"id": "ngq0gh",
+"zh": "太冰太硬",
+"en": "Icy or too hard",
+"t": "ui"
+},
+{
+"id": "tqf5ko",
+"zh": "其他選擇",
+"en": "Other choices",
+"t": "ui"
+},
+{
+"id": "105vwbw",
+"zh": "去 {0} 練",
+"en": "Practise at {0}",
+"t": "ui"
+},
+{
+"id": "1ppmn9l",
+"zh": "<b>{0} 到</b>，最晚 <b>{1}</b> 離開・人潮{2}（推估）",
+"en": "<b>Arrive {0}</b>, leave by <b>{1}</b> · crowds {2} (estimate)",
+"t": "ui"
+},
+{
+"id": "18dpnvo",
+"zh": "再抽一次",
+"en": "Draw again",
+"t": "ui"
+},
+{
+"id": "1t61rh8",
+"zh": "給教練",
+"en": "For my coach",
+"t": "ui"
+},
+{
+"id": "1xjmmq7",
+"zh": "雪票",
+"en": "Lift tickets",
+"t": "ui"
+},
+{
+"id": "1glfhos",
+"zh": "<b>怎麼去：</b>{0}{1}，約 {2} 分。",
+"en": "<b>Getting there:</b> {0}{1}, about {2} min.",
+"t": "ui"
+},
+{
+"id": "1tum2sp",
+"zh": "場地",
+"en": "The run",
+"t": "ui"
+},
+{
+"id": "1awbdzx",
+"zh": "<b>練哪一段：</b>{0}，地圖上黃色那段。{1}",
+"en": "<b>Where to practise:</b> {0}, the yellow section on the map. {1}",
+"t": "ui"
+},
+{
+"id": "zi72nd",
+"zh": "<b>一趟：</b>約 {0} 分，重複搭 {1}。{2}",
+"en": "<b>One lap:</b> about {0} min, repeating {1}. {2}",
+"t": "ui"
+},
+{
+"id": "1rt1rjv",
+"zh": "<b>怎麼回：</b>{0}{1}。{2}",
+"en": "<b>Getting back:</b> {0}{1}. {2}",
+"t": "ui"
+},
+{
+"id": "faxbfj",
+"zh": "這趟的任務",
+"en": "Today's mission",
+"t": "ui"
+},
+{
+"id": "znqubi",
+"zh": "任務是我排的，教練說的優先。做動作前先回頭看上面有沒有人，靠邊停。",
+"en": "I made up these tasks; your coach comes first. Look uphill for people before each trick, and stop at the side.",
+"t": "ui"
+},
+{
+"id": "1elg1tx",
+"zh": "<b>不推薦：</b>{0}的練習段不到 {1} 公尺。{2}太平（{3}° 以下）。",
+"en": "<b>Not recommended:</b> {0}: practice section under {1} m. {2}: too flat ({3}° or less).",
+"t": "ui"
+},
+{
+"id": "1qzwoq2",
+"zh": "平花練習 {0}\n地點：{1}，{2}（{3}，約 {4}°，練習段 {5}）\n時間：{6} 到 {7}\n纜車：{8}\n\nGround trick session, {9}\nWhere: {10}, {11} (about {12} degrees, {13} m section)\nTime: {14} to {15}\nLift: {16}",
+"en": "Ground-trick practice {0}\nWhere: {1}, {2} ({3}, about {4}°, practice section {5})\nTime: {6} to {7}\nLift: {8}\n\nGround trick session, {9}\nWhere: {10}, {11} (about {12} degrees, {13} m section)\nTime: {14} to {15}\nLift: {16}",
+"t": "ui"
+},
+{
+"id": "1prqd53",
+"zh": "已複製，中英文都有，貼給教練",
+"en": "Copied with an English version. Paste it to your coach",
+"t": "ui"
+},
+{
+"id": "pxq82h",
+"zh": "長按複製",
+"en": "Long-press to copy",
+"t": "ui"
+},
+{
+"id": "ljghze",
+"zh": "有玩家推薦的現在只有這一個",
+"en": "This is the only rider-recommended one right now",
+"t": "ui"
+},
+{
+"id": "b0zaua",
+"zh": "現在只有這一個符合",
+"en": "Only this one fits right now",
+"t": "ui"
+},
+{
+"id": "1huzlq6",
+"zh": "記下了，今天會避開",
+"en": "Noted. It will be avoided today",
+"t": "ui"
+},
+{
+"id": "1yx52v7",
+"zh": "King Gondola 山下（Mountain Center）",
+"en": "King Gondola base (Mountain Center)",
+"t": "ui"
+},
+{
+"id": "3ck9qz",
+"zh": "看得到纜車排隊",
+"en": "Shows the lift queue",
+"t": "ui"
+},
+{
+"id": "qw7ay4",
+"zh": "Ace Gondola 山下（.Base）",
+"en": "Ace Gondola base (.Base)",
+"t": "ui"
+},
+{
+"id": "1j19boj",
+"zh": "看山下雪面和人多不多，拍不到排隊",
+"en": "Shows base snow and crowds, not the queue",
+"t": "ui"
+},
+{
+"id": "1wonmxk",
+"zh": "Ace Gondola 山頂，羊蹄山側",
+"en": "Ace Gondola top, Mt. Yotei side",
+"t": "ui"
+},
+{
+"id": "1qlaeg5",
+"zh": "看山上能見度和風雪",
+"en": "Shows visibility and snowfall up high",
+"t": "ui"
+},
+{
+"id": "euoj7n",
+"zh": "Ace Gondola 山頂，安努普利側",
+"en": "Ace Gondola top, Annupuri side",
+"t": "ui"
+},
+{
+"id": "1s22nn4",
+"zh": "花園山下（Hanazono 308）",
+"en": "Hanazono base (Hanazono 308)",
+"t": "ui"
+},
+{
+"id": "b6rtfx",
+"zh": "看纜車站前的人潮，排隊只拍到一部分",
+"en": "Shows the crowd at the lift station, only part of the queue",
+"t": "ui"
+},
+{
+"id": "l4zuo8",
+"zh": "Niseko Gondola 山下",
+"en": "Niseko Gondola base",
+"t": "ui"
+},
+{
+"id": "f3mozj",
+"zh": "看得到吊椅搭乘處，排隊只拍到一部分",
+"en": "Shows the chairlift boarding area, only part of the queue",
+"t": "ui"
+},
+{
+"id": "3c7ftd",
+"zh": "看初學區雪面和人潮，拍不到排隊",
+"en": "Shows beginner-area snow and crowds, not the queue",
+"t": "ui"
+},
+{
+"id": "114f3hv",
+"zh": "安努普利山下",
+"en": "Annupuri base",
+"t": "ui"
+},
+{
+"id": "1hzh6ga",
+"zh": "看得到 Dream Quad 排隊和山下雪道",
+"en": "Shows the Dream Quad queue and the lower runs",
+"t": "ui"
+},
+{
+"id": "emv538",
+"zh": "即時影像",
+"en": "Live cameras",
+"t": "ui"
+},
+{
+"id": "e211ed",
+"zh": "<b>{0}</b> {1}°C・風 {2}・積雪 {3} 公分・24 小時新雪 {4} 公分{5}",
+"en": "<b>{0}</b> {1}°C · wind {2} · snow depth {3} cm · new snow in 24 h {4} cm{5}",
+"t": "ui"
+},
+{
+"id": "1kxyq5u",
+"zh": "（{0}更新）",
+"en": " (updated {0})",
+"t": "ui"
+},
+{
+"id": "2e4qvk",
+"zh": "{0} 現在的樣子",
+"en": "{0} right now",
+"t": "ui"
+},
+{
+"id": "13lz3z7",
+"zh": "8 支官方鏡頭，點一支播放",
+"en": "8 official cameras, tap one to play",
+"t": "ui"
+},
+{
+"id": "t5y1cs",
+"zh": "播不出來？",
+"en": "Not playing? ",
+"t": "ui"
+},
+{
+"id": "1gwtjar",
+"zh": "用 YouTube 開",
+"en": "Open in YouTube",
+"t": "ui"
+},
+{
+"id": "1e3y23o",
+"zh": "，或看",
+"en": ", or see the ",
+"t": "ui"
+},
+{
+"id": "1g7fckh",
+"zh": "官方影像頁",
+"en": "official camera page",
+"t": "ui"
+},
+{
+"id": "vfqilw",
+"zh": "。影片會用流量，關掉這頁就停。",
+"en": ". Video uses mobile data and stops when you close this page.",
+"t": "ui"
+},
+{
+"id": "n1tw6e",
+"zh": "回上一頁",
+"en": "Back",
+"t": "ui"
+},
+{
+"id": "m46zyn",
+"zh": "人太多，換一條",
+"en": "Too crowded, pick another",
+"t": "ui"
+},
+{
+"id": "1rr5m2i",
+"zh": "山頂",
+"en": "Summit",
+"t": "ui"
+},
+{
+"id": "18vs0hg",
+"zh": "雪況",
+"en": "Snow",
+"t": "ui"
+},
+{
+"id": "15ykplr",
+"zh": "都沒開",
+"en": "none open",
+"t": "ui"
+},
+{
+"id": "tq854z",
+"zh": "纜車",
+"en": "Lifts",
+"t": "ui"
+},
+{
+"id": "10omz48",
+"zh": "現在開 {0}／{1}：{2}",
+"en": "Open now {0}/{1}: {2}",
+"t": "ui"
+},
+{
+"id": "1yrroh7",
+"zh": "全部鏡頭",
+"en": "All cameras",
+"t": "ui"
+},
+{
+"id": "1yqbtgy",
+"zh": "這區的鏡頭",
+"en": "Cameras in this area",
+"t": "ui"
+},
+{
+"id": "11kudka",
+"zh": "（播放中）",
+"en": " (playing)",
+"t": "ui"
+},
+{
+"id": "1a2shz8",
+"zh": "<b>看四區全部鏡頭</b>",
+"en": "<b>See cameras in all four areas</b>",
+"t": "ui"
+},
+{
+"id": "s114k3",
+"zh": "沒有任何一區公布等候時間，排隊要自己看畫面判斷。路線時間每台纜車只抓約 3 分鐘排隊，隊伍長的話要再加。",
+"en": "No area publishes waiting times, so judge the queue from the picture. Route times allow only about 3 min of queueing per lift; add more if the line is long.",
+"t": "ui"
+},
+{
+"id": "1x276nj",
+"zh": "陣風 {0} km/h",
+"en": "Gusts {0} km/h",
+"t": "ui"
+},
+{
+"id": "fknova",
+"zh": "官方：還沒開，{0} 條待機",
+"en": "Official: not open yet, {0} lifts on standby",
+"t": "ui"
+},
+{
+"id": "6oa5i9",
+"zh": "官方：現在一條纜車都沒開",
+"en": "Official: no lifts running now",
+"t": "ui"
+},
+{
+"id": "17g68wa",
+"zh": "官方：開 {0}／{1} 條，上層全停，只能滑山下",
+"en": "Official: {0}/{1} lifts open, all upper lifts closed, lower mountain only",
+"t": "ui"
+},
+{
+"id": "9hpqoq",
+"zh": "。預報：{0}",
+"en": ". Forecast: {0}",
+"t": "ui"
+},
+{
+"id": "12t44r3",
+"zh": "官方：開 {0}／{1} 條，上層有 {2} 條{3}",
+"en": "Official: {0}/{1} lifts open, {2} of them upper lifts{3}",
+"t": "ui"
+},
+{
+"id": "exzwsy",
+"zh": "{0}／{1} 條",
+"en": "{0}/{1} lifts",
+"t": "ui"
+},
+{
+"id": "ntx7af",
+"zh": "官方公告時間",
+"en": "Official announced hours",
+"t": "ui"
+},
+{
+"id": "2hzhfa",
+"zh": "官方公告：現在沒有纜車在開",
+"en": "Official notice: no lifts running now",
+"t": "ui"
+},
+{
+"id": "1nhplr7",
+"zh": "{0}：只開 {1}{2}",
+"en": "{0}: only {1} open{2}",
+"t": "ui"
+},
+{
+"id": "m521mb",
+"zh": "{0}：開 {1}{2}",
+"en": "{0}: {1} open{2}",
+"t": "ui"
+},
+{
+"id": "16y09my",
+"zh": "不在營業期間",
+"en": "outside the operating season",
+"t": "ui"
+},
+{
+"id": "675xpz",
+"zh": "這天休息",
+"en": "Closed that day",
+"t": "ui"
+},
+{
+"id": "1fcxc4n",
+"zh": "沒有預報",
+"en": "no forecast",
+"t": "ui"
+},
+{
+"id": "d14ylw",
+"zh": "陣風到 {0}，多半不開",
+"en": "gusts up to {0}, probably closed",
+"t": "ui"
+},
+{
+"id": "1eivki6",
+"zh": "陣風",
+"en": "Gusts",
+"t": "ui"
+},
+{
+"id": "19gju5z",
+"zh": "{0} 點後風才變小，之前多半不開",
+"en": "wind drops after {0}:00, probably closed before that",
+"t": "ui"
+},
+{
+"id": "c4r3k6",
+"zh": "只適合滑到 {0} 點，之後陣風到 {1}",
+"en": "only good until {0}:00, then gusts up to {1}",
+"t": "ui"
+},
+{
+"id": "adokmh",
+"zh": "{0} 點起陣風 {1} 以上，上層可能停",
+"en": "gusts over {1} from {0}:00, upper lifts may stop",
+"t": "ui"
+},
+{
+"id": "1hx1c8x",
+"zh": "最大陣風 {0}，風不大",
+"en": "maximum gust {0}, light wind",
+"t": "ui"
+},
+{
+"id": "vv6pci",
+"zh": "高手限定",
+"en": "Experts only",
+"t": "ui"
+},
+{
+"id": "bcnjvc",
+"zh": "小雪場",
+"en": "Small area",
+"t": "ui"
+},
+{
+"id": "pattjc",
+"zh": "只開部分",
+"en": "Partly open",
+"t": "ui"
+},
+{
+"id": "1qhgvts",
+"zh": "狀態（SnowJapan）",
+"en": " status (SnowJapan)",
+"t": "ui"
+},
+{
+"id": "163873w",
+"zh": "介紹（札幌觀光）",
+"en": " guide (Sapporo Travel)",
+"t": "ui"
+},
+{
+"id": "jr5h5a",
+"zh": "：搜尋官方頁",
+"en": ": search official page",
+"t": "ui"
+},
+{
+"id": "1mbesh",
+"zh": "官方頁",
+"en": " official page",
+"t": "ui"
+},
+{
+"id": "1pqe6vl",
+"zh": "看時間",
+"en": "Check times",
+"t": "ui"
+},
+{
+"id": "13m5k1g",
+"zh": "風沒問題",
+"en": "Wind OK",
+"t": "ui"
+},
+{
+"id": "ryx7kp",
+"zh": "太晚了",
+"en": "Too late",
+"t": "ui"
+},
+{
+"id": "qcfls9",
+"zh": "沒營業",
+"en": "Closed",
+"t": "ui"
+},
+{
+"id": "6vplry",
+"zh": "夜滑",
+"en": "Night ski",
+"t": "ui"
+},
+{
+"id": "edjcot",
+"zh": "沒資料",
+"en": "No data",
+"t": "ui"
+},
+{
+"id": "130i2q5",
+"zh": "待機",
+"en": "On standby",
+"t": "ui"
+},
+{
+"id": "12x9cot",
+"zh": "有開",
+"en": "Open",
+"t": "ui"
+},
+{
+"id": "177sdnw",
+"zh": "開一部分",
+"en": "Partly open",
+"t": "ui"
+},
+{
+"id": "1aokgop",
+"zh": "每小時最大陣風",
+"en": "Maximum gust per hour",
+"t": "ui"
+},
+{
+"id": "1x35to8",
+"zh": "車程未估",
+"en": "Travel time unknown",
+"t": "ui"
+},
+{
+"id": "1pe0w1z",
+"zh": "{0} 分",
+"en": "{0} min",
+"t": "ui"
+},
+{
+"id": "oxncip",
+"zh": "{0} 小時{1}",
+"en": "{0} h{1}",
+"t": "ui"
+},
+{
+"id": "1eglnce",
+"zh": "開車約 {0}",
+"en": "About {0} by car",
+"t": "ui"
+},
+{
+"id": "1ybtnw2",
+"zh": "夜間新雪約 {0} 公分",
+"en": "about {0} cm new snow overnight",
+"t": "ui"
+},
+{
+"id": "1njdeo4",
+"zh": "這個車程內沒有雪場",
+"en": "No ski resort within this driving time",
+"t": "ui"
+},
+{
+"id": "145l57k",
+"zh": "夜滑到 {0}",
+"en": "Night until {0}",
+"t": "ui"
+},
+{
+"id": "1ceni0t",
+"zh": "上層纜車",
+"en": "Upper lifts",
+"t": "ui"
+},
+{
+"id": "528j2i",
+"zh": "未運行",
+"en": "Not running",
+"t": "ui"
+},
+{
+"id": "25xaxa",
+"zh": "· 待機",
+"en": "· On standby",
+"t": "ui"
+},
+{
+"id": "1s96y2t",
+"zh": "· 高手限定",
+"en": "· Experts only",
+"t": "ui"
+},
+{
+"id": "x0xbq2",
+"zh": "{0}{1}沒營業",
+"en": "{0}: {1} is closed",
+"t": "ui"
+},
+{
+"id": "2rvu3h",
+"zh": "{0} · 到了也快收班",
+"en": "{0} · Closing soon on arrival",
+"t": "ui"
+},
+{
+"id": "1av83to",
+"zh": "{0}首選 {1}",
+"en": "{0}: best choice {1}",
+"t": "ui"
+},
+{
+"id": "d95e8h",
+"zh": "{0}{1}可以去",
+"en": "{0}: {1} is good to go",
+"t": "ui"
+},
+{
+"id": "1s2k6hd",
+"zh": "{0}{1}的風沒問題",
+"en": "{0}: wind is fine at {1}",
+"t": "ui"
+},
+{
+"id": "ntgk7k",
+"zh": "{0}去{1}，但要看時間",
+"en": "{0}: {1} works, but watch the time",
+"t": "ui"
+},
+{
+"id": "ggmlbg",
+"zh": "{0}別去{1}",
+"en": "{0}: do not go to {1}",
+"t": "ui"
+},
+{
+"id": "1159otp",
+"zh": "{0}這個範圍都不適合",
+"en": "{0}: nothing suitable in this range",
+"t": "ui"
+},
+{
+"id": "113dib3",
+"zh": "（預報）",
+"en": " (forecast)",
+"t": "ui"
+},
+{
+"id": "1b5j5tf",
+"zh": "是小雪場，",
+"en": "It is a small ski area. ",
+"t": "ui"
+},
+{
+"id": "2oek5s",
+"zh": "。{0}先確認有沒有營業",
+"en": ". {0}Check first that it is open",
+"t": "ui"
+},
+{
+"id": "4xqsoo",
+"zh": "接駁與滑行僅涵蓋二世谷四區",
+"en": "Shuttle and ski directions cover only the four Niseko areas",
+"t": "ui"
+},
+{
+"id": "bkqhm6",
+"zh": "想滑久一點，可以改去",
+"en": "For more skiing time, go to ",
+"t": "ui"
+},
+{
+"id": "xayhst",
+"zh": "改去",
+"en": "Go instead to ",
+"t": "ui"
+},
+{
+"id": "mujb1v",
+"zh": "出門前先確認有沒有營業。",
+"en": "Check that it is open before you leave.",
+"t": "ui"
+},
+{
+"id": "kro6t3",
+"zh": "{0}每小時最大陣風（km/h）",
+"en": "{0}: maximum gust per hour (km/h)",
+"t": "ui"
+},
+{
+"id": "1e4nvlb",
+"zh": "紅色 {0} 以上多半不開，橘色 {1} 以上上層可能停。",
+"en": "Red, {0} or more: probably closed. Orange, {1} or more: upper lifts may stop.",
+"t": "ui"
+},
+{
+"id": "pl038l",
+"zh": "<small>小雪場</small>",
+"en": "<small>small ski area</small>",
+"t": "ui"
+},
+{
+"id": "y6ruvz",
+"zh": "<small>只開部分</small>",
+"en": "<small>partly open</small>",
+"t": "ui"
+},
+{
+"id": "vmpkwt",
+"zh": "<small>高手限定</small>",
+"en": "<small>experts only</small>",
+"t": "ui"
+},
+{
+"id": "1w4vwlq",
+"zh": "（你要去的）",
+"en": " (your choice)",
+"t": "ui"
+},
+{
+"id": "1c4qkjb",
+"zh": "{0}・{1}{2}",
+"en": "{0} · {1}{2}",
+"t": "ui"
+},
+{
+"id": "5wuqwn",
+"zh": "{0}讀取",
+"en": "read {0}",
+"t": "ui"
+},
+{
+"id": "enll97",
+"zh": "還沒讀到",
+"en": "not loaded yet",
+"t": "ui"
+},
+{
+"id": "b9ba9o",
+"zh": "這次讀不到路網，車程是用直線距離估的。",
+"en": "The road network could not be read this time, so driving times are estimated from straight-line distance.",
+"t": "ui"
+},
+{
+"id": "9ynrs8",
+"zh": "人潮・停車場",
+"en": "Crowds & parking",
+"t": "ui"
+},
+{
+"id": "qc15ze",
+"zh": "點一個當作你要去的",
+"en": "Tap one to set it as your destination",
+"t": "ui"
+},
+{
+"id": "1x7c4mk",
+"zh": "日場和夜滑的時間是最後一班纜車，2026-12-30 查自各雪場官網，今天的會照官網更新。",
+"en": "Day and night times are the last lift, checked on each official site on 2026-12-30. Today follows the official site.",
+"t": "ui"
+},
+{
+"id": "11y0hke",
+"zh": "以{0}出發算，看 9 點到 16 點。陣風是 Open-Meteo 預報，{1}，山頂可能更大。寫「官方」的才是當天纜車狀態，只有今天 8:30 後看得到；其他沒確認有沒有營業，請點官方頁。開車時間是估的，大雪會更久。{2}",
+"en": "Calculated from {0}, for 9:00 to 16:00. Gusts are Open-Meteo forecasts, {1}; the summit may be windier. Only items marked \"Official\" are the actual lift status of the day, shown today after 8:30. For the others, opening is not confirmed; check the official page. Driving times are estimates and get longer in heavy snow. {2}",
+"t": "ui"
+},
+{
+"id": "hqjehe",
+"zh": "看{0}的風…",
+"en": "Checking wind in {0}…",
+"t": "ui"
+},
+{
+"id": "1pwam4v",
+"zh": "上層到 {0}",
+"en": "Upper lifts until {0}",
+"t": "ui"
+},
+{
+"id": "1frp0di",
+"zh": "日場到 {0}",
+"en": "Day until {0}",
+"t": "ui"
+},
+{
+"id": "e1plaj",
+"zh": "沒有夜滑",
+"en": "No night skiing",
+"t": "ui"
+},
+{
+"id": "1h3115f",
+"zh": "· 官方：開 {0}／{1} 條",
+"en": "· Official: {0}/{1} lifts open",
+"t": "ui"
+},
+{
+"id": "16g8fa0",
+"zh": "官方：開 {0}／{1} 條",
+"en": "Official: {0}/{1} lifts open",
+"t": "ui"
+},
+{
+"id": "1ct73zw",
+"zh": "讀取中…",
+"en": "Reading…",
+"t": "ui"
+},
+{
+"id": "cwem8i",
+"zh": "官網讀取 {0} JST",
+"en": "Board read {0} JST",
+"t": "ui"
+},
+{
+"id": "5yorrs",
+"zh": "未確認",
+"en": "Unconfirmed",
+"t": "ui"
+},
+{
+"id": "smvwe1",
+"zh": "已更新",
+"en": "Updated",
+"t": "ui"
+},
+{
+"id": "89ime8",
+"zh": "{0} 條狀態有變",
+"en": "{0} lifts changed",
+"t": "ui"
+},
+{
+"id": "1dh0gyo",
+"zh": "狀態沒變",
+"en": "no changes",
+"t": "ui"
+},
+{
+"id": "10a9wmz",
+"zh": "沒有網路，還沒更新",
+"en": "No network, not updated",
+"t": "ui"
+},
+{
+"id": "641iqw",
+"zh": "{0}讀不到官網，請再按一次",
+"en": "{0}Can't reach the official site, tap again",
+"t": "ui"
+},
+{
+"id": "p3i4tv",
+"zh": "運行中 {0}",
+"en": "Running {0}",
+"t": "ui"
+},
+{
+"id": "kycsww",
+"zh": "未運行 {0}",
+"en": "Not running {0}",
+"t": "ui"
+},
+{
+"id": "1f7if2q",
+"zh": "未確認 {0}",
+"en": "Unconfirmed {0}",
+"t": "ui"
+},
+{
+"id": "ta5jos",
+"zh": "上層纜車 · {0} ›",
+"en": "Upper lifts · {0} ›",
+"t": "ui"
+},
+{
+"id": "z0rf7n",
+"zh": "上次回報 {0}",
+"en": "Last report {0}",
+"t": "ui"
+},
+{
+"id": "mnapm2",
+"zh": "末班 {0}{1}",
+"en": "Last ride {0}{1}",
+"t": "ui"
+},
+{
+"id": "13n0bqb",
+"zh": "全部雪場",
+"en": "All resorts",
+"t": "ui"
+},
+{
+"id": "1b9j3xg",
+"zh": "搭車／開車 · {0} ↗",
+"en": "Taxi / drive · {0} ↗",
+"t": "ui"
+},
+{
+"id": "1ruqw43",
+"zh": "請選起點或重新定位",
+"en": "Choose a start or get a new location",
+"t": "ui"
+},
+{
+"id": "ssg4t8",
+"zh": "無法確認滑行路線，請改看接駁或洽雪場。",
+"en": "No verified ski route. Check the shuttle or ask the resort.",
+"t": "ui"
+},
+{
+"id": "1d8b2ug",
+"zh": "查無可用接駁或步行路線",
+"en": "No shuttle or walking route found",
+"t": "ui"
+},
+{
+"id": "xhofs0",
+"zh": "接駁可能停駛，先問櫃台",
+"en": "Possible suspension. Check with the front desk.",
+"t": "ui"
+},
+{
+"id": "28mg7s",
+"zh": "雪道開放狀態未確認，請看現場標示",
+"en": "Run status unconfirmed. Follow signs on the mountain.",
+"t": "ui"
+},
+{
+"id": "z3csht",
+"zh": "步行 ≈ {0} 分 ·",
+"en": "Walk ≈ {0} min ·",
+"t": "ui"
+},
+{
+"id": "9lyzj6",
+"zh": "抵達時已過上層預定末班",
+"en": "Arrival after the last scheduled upper lift",
+"t": "ui"
+},
+{
+"id": "11hscfb",
+"zh": "預排",
+"en": "Planned",
+"t": "ui"
+},
+{
+"id": "xwfccy",
+"zh": "依時刻表，請確認有無停駛",
+"en": "Timetable only. Check for cancellations.",
+"t": "ui"
+},
+{
+"id": "nuecng",
+"zh": "路線",
+"en": "Route",
+"t": "ui"
+},
+{
+"id": "2bh4bp",
+"zh": "看上車站",
+"en": "Boarding stop",
+"t": "ui"
+},
+{
+"id": "1bqeh8l",
+"zh": "末班",
+"en": "Last ride",
+"t": "ui"
+},
+{
+"id": "1i4caot",
+"zh": "接駁／步行",
+"en": "Bus / walk",
+"t": "ui"
+},
+{
+"id": "14roxny",
+"zh": "搭車／開車",
+"en": "Taxi / drive",
+"t": "ui"
+},
+{
+"id": "qvpokj",
+"zh": "定位中…",
+"en": "Locating…",
+"t": "ui"
+},
+{
+"id": "xiozd",
+"zh": "分",
+"en": "min",
+"t": "ui"
+},
+{
+"id": "1bjva80",
+"zh": "官方回報粉雪",
+"en": "Official powder report",
+"t": "ui"
+},
+{
+"id": "wabpuc",
+"zh": "官方回報非粉雪",
+"en": "Official report · other snow surface",
+"t": "ui"
+},
+{
+"id": "7wkqrc",
+"zh": "山頂 24 h",
+"en": "Summit 24 h",
+"t": "ui"
+},
+{
+"id": "nss2lu",
+"zh": "昨晚至今",
+"en": "Since last night",
+"t": "ui"
+},
+{
+"id": "1aal8cw",
+"zh": "<b>官方回報粉雪</b> · {0}/4 · {1} JST",
+"en": "<b>Official powder report</b> · {0}/4 · {1} JST",
+"t": "ui"
+},
+{
+"id": "1wrcj06",
+"zh": "會升到 0 度以上，雪變濕重",
+"en": "It will rise above 0°C and the snow will turn wet and heavy",
+"t": "ui"
+},
+{
+"id": "1yvfbx6",
+"zh": "偏暖，雪比較重",
+"en": "Rather warm, heavier snow",
+"t": "ui"
+},
+{
+"id": "15u5vd7",
+"zh": "夠冷，雪偏乾",
+"en": "Cold enough, fairly dry snow",
+"t": "ui"
+},
+{
+"id": "1u659kl",
+"zh": "夜裡風大，表面可能被吹硬",
+"en": "Strong wind overnight may have packed the surface",
+"t": "ui"
+},
+{
+"id": "100epie",
+"zh": "前一天風大多半沒開，上層可能還留著沒滑過的雪",
+"en": "Strong wind probably kept lifts closed the day before, so untouched snow may remain higher up",
+"t": "ui"
+},
+{
+"id": "fmshat",
+"zh": "· 官方",
+"en": "· Official",
+"t": "ui"
+},
+{
+"id": "1swxk7w",
+"zh": "（實測）",
+"en": " (measured)",
+"t": "ui"
+},
+{
+"id": "4s3h0o",
+"zh": "新雪評分",
+"en": "New snow score",
+"t": "ui"
+},
+{
+"id": "4hvz69",
+"zh": "<b>{0}測站</b>",
+"en": "<b>{0} station</b>",
+"t": "ui"
+},
+{
+"id": "1mechu6",
+"zh": "離{0} {1} 公里・12 小時 {2}・積雪 {3} 公分",
+"en": "{1} km from {0} · 12 h {2} · snow depth {3} cm",
+"t": "ui"
+},
+{
+"id": "1pqh6s6",
+"zh": "乾粉雪",
+"en": "dry powder",
+"t": "ui"
+},
+{
+"id": "1axdc7z",
+"zh": "新雪",
+"en": "new snow",
+"t": "ui"
+},
+{
+"id": "11q24pq",
+"zh": "壓過的雪",
+"en": "groomed snow",
+"t": "ui"
+},
+{
+"id": "1cm3nzi",
+"zh": "濕雪",
+"en": "wet snow",
+"t": "ui"
+},
+{
+"id": "1hwiwqf",
+"zh": "冰面",
+"en": "ice",
+"t": "ui"
+},
+{
+"id": "dh8x5e",
+"zh": "粗粒雪",
+"en": "coarse spring snow",
+"t": "ui"
+},
+{
+"id": "1wpvzh6",
+"zh": "24 小時新雪 {0} 公分",
+"en": "New snow in 24 h: {0} cm",
+"t": "ui"
+},
+{
+"id": "mv2ar8",
+"zh": "二世谷雪場自己量的",
+"en": "Measured by the Niseko resorts",
+"t": "ui"
+},
+{
+"id": "175x578",
+"zh": "雪質是回報當時的狀況，不代表雪道還有未滑過的粉雪。",
+"en": "Reported surface conditions do not guarantee untouched powder on a run.",
+"t": "ui"
+},
+{
+"id": "2ks30q",
+"zh": "今天沒壓雪的雪道",
+"en": "Runs not groomed today",
+"t": "ui"
+},
+{
+"id": "vhoexe",
+"zh": "官方標示沒壓雪，新雪比較可能留著。安努普利沒公布。",
+"en": "Officially marked as not groomed, so new snow is more likely to remain. Annupuri does not publish this.",
+"t": "ui"
+},
+{
+"id": "12zwypj",
+"zh": "讀不到雪的預報",
+"en": "Snow forecast unavailable",
+"t": "ui"
+},
+{
+"id": "1d6imch",
+"zh": "{0}沒有適合的雪場",
+"en": "{0}: no suitable resort",
+"t": "ui"
+},
+{
+"id": "1kpfj8n",
+"zh": "{0}粉雪首選 {1}",
+"en": "{0}: best powder at {1}",
+"t": "ui"
+},
+{
+"id": "p10j48",
+"zh": "{0}新雪不多，{1}好一點",
+"en": "{0}: little new snow, {1} is slightly better",
+"t": "ui"
+},
+{
+"id": "19ero5z",
+"zh": "測站過去 12 小時實測新雪 {0} 公分。",
+"en": "The weather station measured {0} cm of new snow in the past 12 hours. ",
+"t": "ui"
+},
+{
+"id": "1qkg7p7",
+"zh": "不到 1",
+"en": "under 1",
+"t": "ui"
+},
+{
+"id": "13dmrx9",
+"zh": "約 {0}",
+"en": "about {0}",
+"t": "ui"
+},
+{
+"id": "19wfp0i",
+"zh": "夜間新雪{0} 公分（預報）。",
+"en": "New snow overnight: {0} cm (forecast). ",
+"t": "ui"
+},
+{
+"id": "1bbhm7z",
+"zh": "{0}在這範圍算好的，不用為了雪跑遠。",
+"en": "{0} is among the best in this range. Not worth a long drive for snow.",
+"t": "ui"
+},
+{
+"id": "1d4e6a9",
+"zh": "把下面的車程放寬。",
+"en": "Increase the driving time below.",
+"t": "ui"
+},
+{
+"id": "16fryw3",
+"zh": "等有網路再試。",
+"en": "Try again when you have internet.",
+"t": "ui"
+},
+{
+"id": "d6c8id",
+"zh": "{0}雪更多（約 {1} 公分），但{2}。",
+"en": "{0} has more snow (about {1} cm), but {2}.",
+"t": "ui"
+},
+{
+"id": "20hy9m",
+"zh": "看每小時的風",
+"en": "See wind by hour",
+"t": "ui"
+},
+{
+"id": "nfs4ge",
+"zh": "{0}雪更好",
+"en": "Better snow: {0}",
+"t": "ui"
+},
+{
+"id": "1x74qq7",
+"zh": "三天後的雪量常會變，前一晚再看一次。",
+"en": "Snow amounts three or more days ahead often change. Check again the evening before.",
+"t": "ui"
+},
+{
+"id": "1mlq9s0",
+"zh": "{0} {1} 公分{2}・早上 {3}・",
+"en": "{0} {1} cm{2} · morning {3} · ",
+"t": "ui"
+},
+{
+"id": "tipxjn",
+"zh": "{0}{1}・{2}",
+"en": "{0}{1} · {2}",
+"t": "ui"
+},
+{
+"id": "153etsa",
+"zh": "氣象站實測：過去 24 小時新雪",
+"en": "Weather stations: new snow in the past 24 hours",
+"t": "ui"
+},
+{
+"id": "110jtjb",
+"zh": "日本氣象廳，{0} 點的資料。測站在山下，山上通常更多。",
+"en": "Japan Meteorological Agency, {0}:00 data. The stations are at low elevation; there is usually more higher up.",
+"t": "ui"
+},
+{
+"id": "5599ab",
+"zh": "{0}（日文，{1}）",
+"en": "{0} (in Japanese, {1})",
+"t": "ui"
+},
+{
+"id": "1t0iz02",
+"zh": "氣象廳天氣說明",
+"en": "Weather agency outlook",
+"t": "ui"
+},
+{
+"id": "131zhgd",
+"zh": "各雪場",
+"en": "Resorts",
+"t": "ui"
+},
+{
+"id": "ihr4hm",
+"zh": "雪花怎麼算：前一天 17 點到早上 9 點的新雪，3 公分 2 級、7 公分 3 級、12 公分 4 級、20 公分 5 級；偏暖或夜裡陣風 {0} 以上會扣，前一天風大沒開、雪還留著會加。今天的雪量，附近測站量到的比預報多就用實測。推薦也算開車時間，1 小時大約要多 4 公分才划算。這是我訂的標準，不是官方評分。預報：Open-Meteo，山上實際雪量可能差很多。",
+"en": "How the snowflakes work: new snow from 17:00 the day before to 9:00. 3 cm is level 2, 7 cm level 3, 12 cm level 4, 20 cm level 5. Warm air or overnight gusts of {0} or more lower it. Untouched snow after a windy closed day raises it. For today, if a nearby station measured more than the forecast, the measurement is used. Driving time also counts: 1 hour needs about 4 cm more snow to be worth it. This is this app's own scale, not an official rating. Forecast: Open-Meteo. Actual snow on the mountain can differ a lot.",
+"t": "ui"
+},
+{
+"id": "rzb28y",
+"zh": "看哪裡有新雪…",
+"en": "Looking for new snow…",
+"t": "ui"
+},
+{
+"id": "1p3lsiq",
+"zh": "我的地點",
+"en": "My place",
+"t": "ui"
+},
+{
+"id": "5ltjjn",
+"zh": "座標 {0}",
+"en": "Coordinates {0}",
+"t": "ui"
+},
+{
+"id": "prw3sg",
+"zh": "你貼的位置",
+"en": "The position you pasted",
+"t": "ui"
+},
+{
+"id": "rrc3qb",
+"zh": "地點",
+"en": "Place",
+"t": "ui"
+},
+{
+"id": "11pfamp",
+"zh": "只找到附近，沒有這個門牌",
+"en": "Only the surrounding area was found, not this house number",
+"t": "ui"
+},
+{
+"id": "ulimel",
+"zh": "現在用：{0}",
+"en": "In use: {0}",
+"t": "ui"
+},
+{
+"id": "bsc6qa",
+"zh": "從你住的地方算開車時間",
+"en": "Driving times from where you are staying",
+"t": "ui"
+},
+{
+"id": "380azw",
+"zh": "清除",
+"en": "Clear",
+"t": "ui"
+},
+{
+"id": "x7bjn8",
+"zh": "這裡開車 4 小時內沒有雪場資料。目前只有北海道。",
+"en": "There is no resort data within a 4-hour drive. Only Hokkaido is covered for now.",
+"t": "ui"
+},
+{
+"id": "efet7n",
+"zh": "地址、飯店、車站、店名",
+"en": "Address, hotel, station, shop",
+"t": "ui"
+},
+{
+"id": "1ek7ohj",
+"zh": "地址或地點",
+"en": "Address or place",
+"t": "ui"
+},
+{
+"id": "1qrqsog",
+"zh": "搜尋",
+"en": "Search",
+"t": "ui"
+},
+{
+"id": "zoaxu8",
+"zh": "用現在的位置",
+"en": "Use my current location",
+"t": "ui"
+},
+{
+"id": "j2vvy0",
+"zh": "日文地址最準，可以直接貼訂房信上的地址，例如「札幌市中央区南3条西4丁目12」。搜尋時會把你打的字送到日本國土地理院和 OpenStreetMap 查，算車程時會把位置送到 OSRM。地點只存在這支手機。",
+"en": "Japanese addresses work best. You can paste the address from your booking, for example 札幌市中央区南3条西4丁目12. What you type is sent to the Geospatial Information Authority of Japan and OpenStreetMap for the search, and the position is sent to OSRM to calculate driving time. Your place is stored only on this phone.",
+"t": "ui"
+},
+{
+"id": "nuh9uq",
+"zh": "到 Google 地圖找",
+"en": "Search in Google Maps",
+"t": "ui"
+},
+{
+"id": "1m54pdk",
+"zh": "在 Google 地圖長按那個點，複製座標，貼回上面的框就能用。",
+"en": "In Google Maps, long-press the point, copy the coordinates and paste them in the box above.",
+"t": "ui"
+},
+{
+"id": "fd5owq",
+"zh": "短網址讀不到位置。請改貼地址或座標。",
+"en": "Short links do not show the position. Paste the address or coordinates instead.",
+"t": "ui"
+},
+{
+"id": "1siq8b7",
+"zh": "搜尋中…",
+"en": "Searching…",
+"t": "ui"
+},
+{
+"id": "1xys5fr",
+"zh": "選",
+"en": "Pick",
+"t": "ui"
+},
+{
+"id": "4lt144",
+"zh": "找不到這個地點。",
+"en": "Place not found.",
+"t": "ui"
+},
+{
+"id": "1u8emdw",
+"zh": "現在讀不到，等有網路再試。",
+"en": "Cannot load now. Try again when you have internet.",
+"t": "ui"
+},
+{
+"id": "1kiitpy",
+"zh": "算開車時間…",
+"en": "Calculating driving time…",
+"t": "ui"
+},
+{
+"id": "9lqjgy",
+"zh": "已改成從這裡出發",
+"en": "Now starting from here",
+"t": "ui"
+},
+{
+"id": "ksmrp8",
+"zh": "已清除",
+"en": "Cleared",
+"t": "ui"
+},
+{
+"id": "k8s6fo",
+"zh": "這個開啟方式不能定位",
+"en": "Location does not work when opened this way",
+"t": "ui"
+},
+{
+"id": "a159dv",
+"zh": "正在找你的位置…",
+"en": "Finding your location…",
+"t": "ui"
+},
+{
+"id": "1is3i56",
+"zh": "現在的位置",
+"en": "Current location",
+"t": "ui"
+},
+{
+"id": "rjtbt6",
+"zh": "定位沒成功。打開定位權限再試，或輸入地址。",
+"en": "Location failed. Allow location access and try again, or type an address.",
+"t": "ui"
+},
+{
+"id": "wxskn",
+"zh": "改我的地點",
+"en": "Change my place",
+"t": "ui"
+},
+{
+"id": "1l1v80z",
+"zh": "＋ 我的地址",
+"en": "+ My address",
+"t": "ui"
+},
+{
+"id": "mj2ca5",
+"zh": "中文",
+"en": "Mandarin",
+"t": "ui"
+},
+{
+"id": "16ad5je",
+"zh": "粵語",
+"en": "Cantonese",
+"t": "ui"
+},
+{
+"id": "1m3fnlt",
+"zh": "英文",
+"en": "English",
+"t": "ui"
+},
+{
+"id": "1xn79ut",
+"zh": "日文",
+"en": "Japanese",
+"t": "ui"
+},
+{
+"id": "1ddld0s",
+"zh": "平花班",
+"en": "Ground-trick class",
+"t": "ui"
+},
+{
+"id": "i2p8eo",
+"zh": "私人課",
+"en": "Private lesson",
+"t": "ui"
+},
+{
+"id": "s7qnfw",
+"zh": "團體班",
+"en": "Group lesson",
+"t": "ui"
+},
+{
+"id": "v1pr9o",
+"zh": "每人",
+"en": "per person",
+"t": "ui"
+},
+{
+"id": "h7kuxx",
+"zh": "整組",
+"en": "whole group",
+"t": "ui"
+},
+{
+"id": "1uvjlmy",
+"zh": "1 人",
+"en": "1 person",
+"t": "ui"
+},
+{
+"id": "14k5giv",
+"zh": "1–2 人",
+"en": "1–2 people",
+"t": "ui"
+},
+{
+"id": "ybs56m",
+"zh": "{0} {1} 小時 {2} 起（{3}）",
+"en": "{0} {1} h from {2} ({3})",
+"t": "ui"
+},
+{
+"id": "cdkwla",
+"zh": "{0} {1} 起（{2}）",
+"en": "{0} from {1} ({2})",
+"t": "ui"
+},
+{
+"id": "tgu8o3",
+"zh": "{0}有 {1} 個選擇",
+"en": "{0}: {1} options",
+"t": "ui"
+},
+{
+"id": "14upbf6",
+"zh": "沒有符合的學校，換個條件試試",
+"en": "No school matches. Try other filters",
+"t": "ui"
+},
+{
+"id": "whgtrm",
+"zh": "全部課程",
+"en": "All lessons",
+"t": "ui"
+},
+{
+"id": "ib2avn",
+"zh": "能教平花",
+"en": "Teaches ground tricks",
+"t": "ui"
+},
+{
+"id": "1bt62se",
+"zh": "語言不限",
+"en": "Any language",
+"t": "ui"
+},
+{
+"id": "11popi8",
+"zh": "單雙板都可以",
+"en": "Ski or snowboard",
+"t": "ui"
+},
+{
+"id": "1gdpmh6",
+"zh": "單板",
+"en": "Snowboard",
+"t": "ui"
+},
+{
+"id": "1rxhisx",
+"zh": "雙板",
+"en": "Ski",
+"t": "ui"
+},
+{
+"id": "qyvjmi",
+"zh": "有平花課",
+"en": "Ground-trick class",
+"t": "ui"
+},
+{
+"id": "8ot0r4",
+"zh": "可以教平花",
+"en": "Can teach ground tricks",
+"t": "ui"
+},
+{
+"id": "1w911mh",
+"zh": "教學語言看官網",
+"en": "see official site for languages",
+"t": "ui"
+},
+{
+"id": "3px8w3",
+"zh": "價格看官網",
+"en": "See official site for prices",
+"t": "ui"
+},
+{
+"id": "1q21cea",
+"zh": "{0}・{1}・{2}",
+"en": "{0} · {1} · {2}",
+"t": "ui"
+},
+{
+"id": "iflu0b",
+"zh": "看課程和預約",
+"en": "Lessons and booking",
+"t": "ui"
+},
+{
+"id": "ypqnpn",
+"zh": "資料來自各校網站，2026-12-27 查的。價格是查到的最低價，會隨日期和人數變，多半不含纜車票和雪具。排序是能教平花的在前，再看遠近，不代表推薦。這裡不會幫你預約，付款前先看清楚取消規定。",
+"en": "From each school's website, checked 2026-12-27. Prices are the lowest found, vary by date and group size, and mostly exclude lift tickets and rental gear. Schools that teach ground tricks come first, then the nearest; this is not a recommendation. Nothing is booked here. Read the cancellation rules before you pay.",
+"t": "ui"
+},
+{
+"id": "j38s0k",
+"zh": "語言 / Language",
+"en": "Language",
+"t": "ui"
+},
+{
+"id": "62cvn4",
+"zh": "雪道和纜車保留現場標示的英文名，卡片裡附翻譯和日文名。翻譯由電腦產生，緊急時以現場標示為準。",
+"en": "Runs and lifts keep the English names shown on site; their cards add a translation and the Japanese name. Translations are made by computer. In an emergency, follow the signs on site.",
+"t": "ui"
+},
+{
+"id": "ya8uy4",
+"zh": "看官網",
+"en": "See official site",
+"t": "ui"
+},
+{
+"id": "17k06xx",
+"zh": "· 強風",
+"en": "· Strong wind",
+"t": "ui"
+},
+{
+"id": "sokh1u",
+"zh": "官網沒有逐條纜車狀態",
+"en": "The official site does not show each lift",
+"t": "ui"
+},
+{
+"id": "1caqwsk",
+"zh": "讀不到官網，請再按一次",
+"en": "Could not read the official site. Tap again",
+"t": "ui"
+},
+{
+"id": "itth2j",
+"zh": "官網只公告時間，照時間算的",
+"en": "The official site only posts hours, so this follows the clock",
+"t": "ui"
+},
+{
+"id": "17hzru5",
+"zh": "官網更新 {0}",
+"en": "Official update {0}",
+"t": "ui"
+},
+{
+"id": "ltmzfq",
+"zh": "每 5 分鐘讀一次官網",
+"en": "Official site read every 5 min",
+"t": "ui"
+},
+{
+"id": "1h8q4v2",
+"zh": "官網沒列出",
+"en": "Not listed on the official site",
+"t": "ui"
+},
+{
+"id": "1dsqd0e",
+"zh": "{0}・海拔 {1} → {2} 公尺",
+"en": "{0} · elevation {1} → {2} m",
+"t": "ui"
+},
+{
+"id": "11313o4",
+"zh": "地圖上沒畫的",
+"en": "Not drawn on this map",
+"t": "ui"
+},
+{
+"id": "1lip9ys",
+"zh": "雪道圖",
+"en": "Run map",
+"t": "ui"
+},
+{
+"id": "kf1r5q",
+"zh": "沒有名稱",
+"en": "Unnamed",
+"t": "ui"
+},
+{
+"id": "1f8bn6",
+"zh": "車程改從{0}算",
+"en": "Drive times now start from {0}",
+"t": "ui"
+},
+{
+"id": "121vans",
+"zh": "讀不到雪道圖。第一次打開需要網路。",
+"en": "The run map could not load. The first time needs internet.",
+"t": "ui"
+},
+{
+"id": "cop0jw",
+"zh": "讀取雪道圖…",
+"en": "Loading the run map…",
+"t": "ui"
+},
+{
+"id": "1namgef",
+"zh": "{0}°・{1}",
+"en": "{0}° · {1}",
+"t": "ui"
+},
+{
+"id": "bfcy7q",
+"zh": "{0} 條纜車、{1} 條雪道{2}",
+"en": "{0} lifts, {1} runs{2}",
+"t": "ui"
+},
+{
+"id": "52wstm",
+"zh": "雪道",
+"en": "Runs",
+"t": "ui"
+},
+{
+"id": "q6w6ul",
+"zh": "全部",
+"en": "All",
+"t": "ui"
+},
+{
+"id": "1m7k3jb",
+"zh": "適合平花的坡度",
+"en": "Slope suits ground tricks",
+"t": "ui"
+},
+{
+"id": "1ug1b0i",
+"zh": "平花玩家推薦過{0}。",
+"en": "Ground-trick riders have recommended {0}.",
+"t": "ui"
+},
+{
+"id": "106lbhc",
+"zh": "沒找到平花玩家推薦這個雪場，只是坡度符合。",
+"en": "No ground-trick rider recommendation was found for this resort; only the slope fits.",
+"t": "ui"
+},
+{
+"id": "h54a3i",
+"zh": "有連續 {0} 公尺以上、{1}–{2}° 的路段。{3}",
+"en": "Runs with a section of {0} m or more at {1}–{2}°. {3}",
+"t": "ui"
+},
+{
+"id": "hg635b",
+"zh": "<br>練習段 {0}，{1}°",
+"en": "<br>Practice section {0}, {1}°",
+"t": "ui"
+},
+{
+"id": "1wwstz0",
+"zh": "平均 {0}°・最陡 {1}°・{2}{3}",
+"en": "Average {0}° · steepest {1}° · {2}{3}",
+"t": "ui"
+},
+{
+"id": "u4zn6p",
+"zh": "沒有符合的雪道。",
+"en": "No matching runs.",
+"t": "ui"
+},
+{
+"id": "1xpb2o5",
+"zh": "{0} 條雪道的坡度和長度是雪場官方數字，其他用地形算。",
+"en": "Slope and length are official for {0} runs; the others are calculated from terrain. ",
+"t": "ui"
+},
+{
+"id": "u49jdz",
+"zh": "坡度和長度用地形算的，局部可能更陡。",
+"en": "Slope and length are calculated from terrain and may be steeper in places. ",
+"t": "ui"
+},
+{
+"id": "13bop60",
+"zh": "{0}雪道圖",
+"en": "{0} run map",
+"t": "ui"
+},
+{
+"id": "g636di",
+"zh": "回二世谷地圖",
+"en": "Back to the Niseko map",
+"t": "ui"
+},
+{
+"id": "d1el63",
+"zh": "位置和難度來自 OpenStreetMap，可能和今年的雪場不同，以現場標示為準。{0}這裡沒有路線規劃，也看不到單條雪道有沒有開。",
+"en": "Positions and difficulty come from OpenStreetMap and may differ from this season; follow the signs on site. {0}There is no route planning here, and single-run status is not shown.",
+"t": "ui"
+},
+{
+"id": "idzz0c",
+"zh": "拖牽",
+"en": "Surface lift",
+"t": "ui"
+},
+{
+"id": "rg54mt",
+"zh": "回雪道清單",
+"en": "Back to the run list",
+"t": "ui"
+},
+{
+"id": "g3wsoo",
+"zh": "<b>練平花：</b>有一段 {0}、約 {1}° 的坡度適合。{2}",
+"en": "<b>Ground tricks:</b> one section of {0} at about {1}° suits practice. {2}",
+"t": "ui"
+},
+{
+"id": "c06d0h",
+"zh": "海拔 {0} → {1} 公尺。",
+"en": "Elevation {0} → {1} m.",
+"t": "ui"
+},
+{
+"id": "18uc2ha",
+"zh": "長 {0} 公尺，從海拔 {1} 上到 {2} 公尺。",
+"en": "{0} m long, from {1} m up to {2} m elevation.",
+"t": "ui"
+},
+{
+"id": "178ired",
+"zh": "你現在不在這個雪場範圍",
+"en": "You are not at this resort now",
+"t": "ui"
+},
+{
+"id": "1fvudp1",
+"zh": "停車場",
+"en": "Parking",
+"t": "ui"
+},
+{
+"id": "gom0st",
+"zh": "診所・醫院",
+"en": "Clinic or hospital",
+"t": "ui"
+},
+{
+"id": "7udwam",
+"zh": "公車站",
+"en": "Bus stop",
+"t": "ui"
+},
+{
+"id": "pxknik",
+"zh": "車站",
+"en": "Railway station",
+"t": "ui"
+},
+{
+"id": "1yairst",
+"zh": "展望點",
+"en": "Viewpoint",
+"t": "ui"
+},
+{
+"id": "vav2at",
+"zh": "約 {0} 個車位。",
+"en": "About {0} parking spaces.",
+"t": "ui"
+},
+{
+"id": "khv9ct",
+"zh": "導航到這裡",
+"en": "Navigate here",
+"t": "ui"
+},
+{
+"id": "15arsnl",
+"zh": "在 Google 地圖看",
+"en": "See in Google Maps",
+"t": "ui"
+},
+{
+"id": "1l9l059",
+"zh": "離{0}山下站直線 {1}。",
+"en": "{1} in a straight line from the bottom of {0}.",
+"t": "ui"
+},
+{
+"id": "gd5s3j",
+"zh": "位置來自 OpenStreetMap，營業時間和今年有沒有開要看官網。",
+"en": "Location from OpenStreetMap. Check the official site for opening hours and whether it is open this season.",
+"t": "ui"
+},
+{
+"id": "1s84tpw",
+"zh": "・約 {0} 個車位",
+"en": " · about {0} parking spaces",
+"t": "ui"
+},
+{
+"id": "1dqvhg2",
+"zh": "離纜車直線 {0}{1}",
+"en": "{0} in a straight line from the lifts{1}",
+"t": "ui"
+},
+{
+"id": "g3yz8v",
+"zh": "山下設施",
+"en": "Facilities at the base",
+"t": "ui"
+},
+{
+"id": "1ml65t8",
+"zh": "各雪場雪道圖",
+"en": "Run maps by resort",
+"t": "ui"
+},
+{
+"id": "p2z1iy",
+"zh": "北海道 {0} 個雪場，每條雪道都有坡度和長度",
+"en": "{0} resorts in Hokkaido, with slope and length for every run",
+"t": "ui"
+},
+{
+"id": "1din2gz",
+"zh": "二世谷四區",
+"en": "Niseko, four areas",
+"t": "ui"
+},
+{
+"id": "1prjcwl",
+"zh": "打開過的雪場會存在手機裡，沒網路也能看。",
+"en": "Resorts you have opened are stored on your phone and work without internet.",
+"t": "ui"
+},
+{
+"id": "p6b2tv",
+"zh": "纜車來回",
+"en": "Round trip on the ropeway",
+"t": "ui"
+},
+{
+"id": "8o3gdd",
+"zh": "1 日券",
+"en": "1-day ticket",
+"t": "ui"
+},
+{
+"id": "1eld06x",
+"zh": "票價看官網",
+"en": "See the official site for prices",
+"t": "ui"
+},
+{
+"id": "q244gl",
+"zh": "，線上 {0}",
+"en": ", online {0}",
+"t": "ui"
+},
+{
+"id": "id5oqp",
+"zh": "（上一季）",
+"en": " (last season)",
+"t": "ui"
+},
+{
+"id": "1w0yie6",
+"zh": "app 優惠",
+"en": "App deal",
+"t": "ui"
+},
+{
+"id": "wodoxe",
+"zh": "可以線上買",
+"en": "Can be bought online",
+"t": "ui"
+},
+{
+"id": "7zjvjc",
+"zh": "現場買",
+"en": "Buy on site",
+"t": "ui"
+},
+{
+"id": "sqxfbh",
+"zh": "雪票價格和怎麼買",
+"en": "Lift ticket prices and how to buy",
+"t": "ui"
+},
+{
+"id": "jtz9t6",
+"zh": "今天大人 1 日券，都是官網的價錢",
+"en": "Adult 1-day ticket today, prices from the official sites",
+"t": "ui"
+},
+{
+"id": "hmx0p0",
+"zh": "2026-12-27 逐一在雪場官網查的，含稅。價錢和營業日可能改，付款前以官網為準。這裡不賣票，也沒有抽成。",
+"en": "Checked one by one on the official resort sites on 2026-12-27, tax included. Prices and opening days can change; the official site decides. We do not sell tickets or take a commission.",
+"t": "ui"
+},
+{
+"id": "1ue7dg3",
+"zh": "{0} 歲以下",
+"en": "age {0} and under",
+"t": "ui"
+},
+{
+"id": "t4wqzv",
+"zh": "{0} 歲",
+"en": "age {0}",
+"t": "ui"
+},
+{
+"id": "12ra95h",
+"zh": "中學生以下免費",
+"en": "Free up to junior high school age",
+"t": "ui"
+},
+{
+"id": "mcizmn",
+"zh": "小學生以下免費",
+"en": "Free up to elementary school age",
+"t": "ui"
+},
+{
+"id": "bggvtt",
+"zh": "學齡前免費",
+"en": "Free before elementary school age",
+"t": "ui"
+},
+{
+"id": "dhgm8j",
+"zh": "{0} 歲以下免費",
+"en": "Free for age {0} and under",
+"t": "ui"
+},
+{
+"id": "fd3mh",
+"zh": "免費",
+"en": "Free",
+"t": "ui"
+},
+{
+"id": "1amtlka",
+"zh": "app 優惠購票",
+"en": "Buy with app deal",
+"t": "ui"
+},
+{
+"id": "10d54nu",
+"zh": "到官網買票",
+"en": "Buy on the official site",
+"t": "ui"
+},
+{
+"id": "1auyr04",
+"zh": "官方票價頁",
+"en": "Official price page",
+"t": "ui"
+},
+{
+"id": "1qmn4jh",
+"zh": "<b>這是上一季的價錢。</b>官網還沒換成這季的。",
+"en": "<b>These are last season's prices.</b> The official site has not posted this season's yet.",
+"t": "ui"
+},
+{
+"id": "vuxsdu",
+"zh": "到 {0} 的價錢",
+"en": "Prices until {0}",
+"t": "ui"
+},
+{
+"id": "a4h2bo",
+"zh": "這季的價錢",
+"en": "Prices this season",
+"t": "ui"
+},
+{
+"id": "ml2sen",
+"zh": "現場",
+"en": "On site",
+"t": "ui"
+},
+{
+"id": "37q5vp",
+"zh": "線上",
+"en": "Online",
+"t": "ui"
+},
+{
+"id": "1jkbfiu",
+"zh": "大人 {0}",
+"en": "Adult {0}",
+"t": "ui"
+},
+{
+"id": "1bn4r05",
+"zh": "大人 {0} 小時券",
+"en": "Adult {0}-hour ticket",
+"t": "ui"
+},
+{
+"id": "yzpzu9",
+"zh": "兒童 {0}{1}",
+"en": "Child {0}{1}",
+"t": "ui"
+},
+{
+"id": "habnmd",
+"zh": "{0}，到售票處拿免費票。",
+"en": "{0}. Get the free ticket at the ticket counter.",
+"t": "ui"
+},
+{
+"id": "13vk1ay",
+"zh": "只滑一區比較便宜",
+"en": "One area only is cheaper",
+"t": "ui"
+},
+{
+"id": "eoei3u",
+"zh": "大人 1 日券。單區票不能滑到別區，練平花只待安努普利的話買單區就夠。",
+"en": "Adult 1-day ticket. A one-area ticket does not work in the other areas. If you only practise ground tricks at Annupuri, the one-area ticket is enough.",
+"t": "ui"
+},
+{
+"id": "pytbs3",
+"zh": "<b>線上：</b>按「到官網買票」，選日期和人數，用信用卡付款。",
+"en": "<b>Online:</b> tap \"Buy on the official site\", choose the date and number of people, and pay by credit card.",
+"t": "ui"
+},
+{
+"id": "vreqo7",
+"zh": "依官網寄來的說明，到雪場取票機或售票處拿卡。已經有卡的，多半能直接加值。",
+"en": "Follow the instructions the site sends you and get the card from the pickup machine or ticket counter. If you already have a card, you can usually top it up.",
+"t": "ui"
+},
+{
+"id": "tc3n0a",
+"zh": "<b>現場：</b>到雪場售票處買。",
+"en": "<b>On site:</b> buy at the resort ticket counter.",
+"t": "ui"
+},
+{
+"id": "osa5xq",
+"zh": "<b>現場：</b>到雪場售票處買。沒查到官方的線上售票。",
+"en": "<b>On site:</b> buy at the resort ticket counter. We found no official online sales.",
+"t": "ui"
+},
+{
+"id": "jlmph0",
+"zh": "另付卡片押金 {0}，還卡會退。",
+"en": "There is also a {0} card deposit, returned when you give the card back.",
+"t": "ui"
+},
+{
+"id": "tdgkrl",
+"zh": "第一次線上買要加卡片費 {0}，不退，下次可以再用。",
+"en": "Your first online purchase adds a {0} card fee. It is not refunded, but you can use the card again.",
+"t": "ui"
+},
+{
+"id": "1h95e4d",
+"zh": "大人 {0}{1}",
+"en": "Adult {0}{1}",
+"t": "ui"
+},
+{
+"id": "1rntv21",
+"zh": "之後的價錢",
+"en": "Later prices",
+"t": "ui"
+},
+{
+"id": "1eosh6b",
+"zh": "{0}雪票",
+"en": "Lift tickets: {0}",
+"t": "ui"
+},
+{
+"id": "dk8xaf",
+"zh": "所有雪場票價",
+"en": "Prices at all resorts",
+"t": "ui"
+},
+{
+"id": "1s85wrk",
+"zh": "怎麼買",
+"en": "How to buy",
+"t": "ui"
+},
+{
+"id": "17631s6",
+"zh": "2026-12-27 在官網查的，含稅。「—」是官網沒列線上價。風大只開一部分纜車時多半不退錢，買之前先看今天開了幾條。",
+"en": "Checked on the official site on 2026-12-27, tax included. A dash means the official site lists no online price. When wind closes only some of the lifts, tickets are usually not refunded. Check how many lifts are open before you buy.",
+"t": "ui"
+},
+{
+"id": "1fycjx6",
+"zh": "連假或國定假日",
+"en": "holiday or long weekend",
+"t": "ui"
+},
+{
+"id": "1ho46mt",
+"zh": "週末",
+"en": "weekend",
+"t": "ui"
+},
+{
+"id": "7i60x1",
+"zh": "平日",
+"en": "weekday",
+"t": "ui"
+},
+{
+"id": "kbf5vr",
+"zh": "有粉雪",
+"en": "fresh powder",
+"t": "ui"
+},
+{
+"id": "jkc4gj",
+"zh": "能滑的範圍變小，人比較集中",
+"en": "only part of the mountain is open, so people bunch up",
+"t": "ui"
+},
+{
+"id": "1nx0ijf",
+"zh": "中午前後人最多",
+"en": "busiest around midday",
+"t": "ui"
+},
+{
+"id": "scu9wx",
+"zh": "下午人變少",
+"en": "quieter in the afternoon",
+"t": "ui"
+},
+{
+"id": "12eppsi",
+"zh": "很少",
+"en": "very low",
+"t": "ui"
+},
+{
+"id": "14ctkgn",
+"zh": "很多",
+"en": "very high",
+"t": "ui"
+},
+{
+"id": "tg7mml",
+"zh": "人潮{0}",
+"en": "Crowds {0}",
+"t": "ui"
+},
+{
+"id": "10iyvq8",
+"zh": "停車場可能上午就很滿，離纜車近的先滿，早點到。",
+"en": "Parking may be very full by mid-morning, and lots near the lifts fill first. Arrive early.",
+"t": "ui"
+},
+{
+"id": "uazt06",
+"zh": "停車場多半有位子，近的可能要繞一下。",
+"en": "You can usually find parking, but you may have to circle for a close spot.",
+"t": "ui"
+},
+{
+"id": "18c2r0a",
+"zh": "停車場應該有位子。",
+"en": "Parking should be easy.",
+"t": "ui"
+},
+{
+"id": "87e16p",
+"zh": "有位子",
+"en": "Spaces available",
+"t": "ui"
+},
+{
+"id": "1hdlxpa",
+"zh": "混雜",
+"en": "Busy",
+"t": "ui"
+},
+{
+"id": "1geqb4o",
+"zh": "滿了",
+"en": "Full",
+"t": "ui"
+},
+{
+"id": "8siecc",
+"zh": "開放",
+"en": "Open",
+"t": "ui"
+},
+{
+"id": "war679",
+"zh": "{0}更新",
+"en": "updated {0}",
+"t": "ui"
+},
+{
+"id": "x4ye8c",
+"zh": "停車場（官方即時）",
+"en": "Parking (official, live)",
+"t": "ui"
+},
+{
+"id": "1jqwl7f",
+"zh": "官方今天還沒更新停車場狀況，開門後再看。",
+"en": "The official parking status has not been updated today yet. Check again after opening.",
+"t": "ui"
+},
+{
+"id": "1wo051c",
+"zh": "比羅夫停車場即時鏡頭",
+"en": "Live cameras of the Hirafu car parks",
+"t": "ui"
+},
+{
+"id": "mggudl",
+"zh": "官方即時鏡頭",
+"en": "Official live cameras",
+"t": "ui"
+},
+{
+"id": "141yxdy",
+"zh": "{0}・",
+"en": "{0} · ",
+"t": "ui"
+},
+{
+"id": "dmsy5s",
+"zh": "附近雪場",
+"en": "Nearby ski resorts",
+"t": "ui"
+},
+{
+"id": "vqk478",
+"zh": "縮小看全北海道雪場，點雪場看風雪、人潮與雪道圖",
+"en": "Zoom out to see resorts across Hokkaido; tap any resort for weather, crowds, and trail maps",
+"t": "ui"
+},
+{
+"id": "1clgb1r",
+"zh": "測站過去 12 小時實測新雪 {0} 公分",
+"en": "The weather station measured {0} cm of new snow in the last 12 hours",
+"t": "ui"
+},
+{
+"id": "v2pxec",
+"zh": "夜間新雪{0} 公分（預報）",
+"en": "Overnight new snow {0} cm (forecast)",
+"t": "ui"
+},
+{
+"id": "1ehpxol",
+"zh": "<b>可能有暴風雪（預報）：</b>9 點到 15 點有 {0} 小時又下雪又颳風，陣風最大 {1} km/h。上層多半會停，看不清楚路，不要進樹林，跟同伴保持在看得到的距離。",
+"en": "<b>Possible blizzard (forecast):</b> between 9:00 and 15:00, {0} hours have both snow and strong wind, with gusts up to {1} km/h. Upper lifts will probably stop and visibility will be poor. Stay out of the trees and keep your group in sight.",
+"t": "ui"
+},
+{
+"id": "145nqq",
+"zh": "<b>可能下雨（預報）：</b>9 點到 15 點雨量約 {0} 毫米。雪會變濕變重，外套和手套要防水，帶一副備用手套。",
+"en": "<b>Possible rain (forecast):</b> about {0} mm between 9:00 and 15:00. The snow will get wet and heavy. Wear a waterproof jacket and gloves, and bring a spare pair of gloves.",
+"t": "ui"
+},
+{
+"id": "atdo23",
+"zh": "新雪加大晴天，是粉雪好日子。",
+"en": "Fresh snow and clear skies make it a great powder day. ",
+"t": "ui"
+},
+{
+"id": "1p9dw0y",
+"zh": "<b>大晴天（blue bird day）：</b>9 點到 15 點雲量平均約 {0}%，這段時間沒下雪。{1}防曬和雪鏡記得帶。",
+"en": "<b>Bluebird day:</b> average cloud cover about {0}% between 9:00 and 15:00, with no snow in that time. {1}Bring sunscreen and goggles.",
+"t": "ui"
+},
+{
+"id": "uci3fe",
+"zh": "這天多半沒開。",
+"en": "Probably closed that day.",
+"t": "ui"
+},
+{
+"id": "i85g2q",
+"zh": "人潮{0}：{1}。",
+"en": "Crowds {0}: {1}.",
+"t": "ui"
+},
+{
+"id": "1a07ws9",
+"zh": "想看現場排隊，可以開即時影像。",
+"en": "To see the actual lift lines, open the live cameras.",
+"t": "ui"
+},
+{
+"id": "116z043",
+"zh": "出門前可以看官方頁。",
+"en": "Check the official page before you go.",
+"t": "ui"
+},
+{
+"id": "1dp05dg",
+"zh": "看沒壓雪的雪道（{0} 條）",
+"en": "Show ungroomed runs ({0})",
+"t": "ui"
+},
+{
+"id": "tocq3g",
+"zh": "人潮和停車場（推估）",
+"en": "Crowds and parking (estimate)",
+"t": "ui"
+},
+{
+"id": "1h34q2j",
+"zh": "人潮是推估，雪場沒有公布即時人數。{0}",
+"en": "Crowd levels are estimates; resorts do not publish live visitor numbers. {0}",
+"t": "ui"
+},
+{
+"id": "ifov9i",
+"zh": "回清單",
+"en": "Back to list",
+"t": "ui"
+},
+{
+"id": "1fssol1",
+"zh": "{0}的人潮和停車場",
+"en": "Crowds and parking {0}",
+"t": "ui"
+},
+{
+"id": "1gnkzru",
+"zh": "推估，不是即時資料",
+"en": "Estimate, not live data",
+"t": "ui"
+},
+{
+"id": "mn50th",
+"zh": "怎麼估：看平日、週末、連假和國定假日（內閣府 2027 年祝日表；12/29–1/3 當連假），有粉雪會多一點，風大只開一部分時人會擠在能滑的地方，今天再看時段。盤溪有官方停車場即時狀況，比羅夫有停車場鏡頭，點雪場就看得到；其他雪場沒有公布（2026-12-27 查過）。人潮是我訂的推估，還沒用實際排隊對過。",
+"en": "How it is estimated: weekday, weekend, long holidays and public holidays (official 2027 holiday list; 12/29–1/3 counts as a holiday period). Powder adds a little. When wind leaves only part of a resort open, people gather there. For today, the time of day also counts. Bankei publishes official live parking status and Hirafu has car park cameras; tap a resort to see them. Other resorts publish nothing (checked 2026-12-27). Crowd levels are this app's own estimate and have not been compared with real queues yet.",
+"t": "ui"
+},
+{
+"id": "1uychit",
+"zh": "現在讀不到官方的壓雪狀態",
+"en": "Can't read the official grooming status right now",
+"t": "ui"
+},
+{
+"id": "bod33i",
+"zh": "閃亮的地方旁邊就是沒壓雪的雪道",
+"en": "Ungroomed runs are right next to the sparkles",
+"t": "ui"
+},
+{
+"id": "3x6qaa",
+"zh": "{0} 出發，{1} 到",
+"en": "Leave {0}, arrive {1}",
+"t": "ui"
+},
+{
+"id": "adj2ef",
+"zh": "這個時間到不了，換時間",
+"en": "Cannot be reached at this time. Try another time",
+"t": "ui"
+},
+{
+"id": "15ddrc8",
+"zh": "最晚 {0} 離開",
+"en": "Leave by {0} at the latest",
+"t": "ui"
+},
+{
+"id": "1fy19ov",
+"zh": "沒有回程",
+"en": "No return route",
+"t": "ui"
+},
+{
+"id": "ghlu1q",
+"zh": "先填住處才算得出車程",
+"en": "Enter where you are staying to see the driving time",
+"t": "ui"
+},
+{
+"id": "1iu2glq",
+"zh": "{0} 出發，約 {1} 到",
+"en": "Leave {0}, arrive about {1}",
+"t": "ui"
+},
+{
+"id": "1iozzg3",
+"zh": "新雪{0} 公分",
+"en": "New snow {0} cm",
+"t": "ui"
+},
+{
+"id": "111qy11",
+"zh": "可能暴風雪",
+"en": "Possible blizzard",
+"t": "ui"
+},
+{
+"id": "zmlrdm",
+"zh": "可能下雨",
+"en": "Possible rain",
+"t": "ui"
+},
+{
+"id": "10lpryl",
+"zh": "大晴天",
+"en": "Clear and sunny",
+"t": "ui"
+},
+{
+"id": "1qyjwoh",
+"zh": "還沒有預報",
+"en": "No forecast yet",
+"t": "ui"
+},
+{
+"id": "17ppeys",
+"zh": "排了 {0} 天",
+"en": "{0} days planned",
+"t": "ui"
+},
+{
+"id": "114ig8v",
+"zh": "先選幾天，再截圖存手機",
+"en": "Pick a few days, then save a screenshot",
+"t": "ui"
+},
+{
+"id": "vame0n",
+"zh": "做成表格截圖",
+"en": "Make a table to screenshot",
+"t": "ui"
+},
+{
+"id": "14n9jj",
+"zh": "比羅夫（還沒填）",
+"en": "Hirafu (not entered yet)",
+"t": "ui"
+},
+{
+"id": "1wmwezy",
+"zh": "更改",
+"en": "Change",
+"t": "ui"
+},
+{
+"id": "qgai5a",
+"zh": "填住處",
+"en": "Enter where you stay",
+"t": "ui"
+},
+{
+"id": "1mwvnp",
+"zh": "先到",
+"en": "First stop",
+"t": "ui"
+},
+{
+"id": "klgfb9",
+"zh": "先到哪一區",
+"en": "Which area first",
+"t": "ui"
+},
+{
+"id": "80jo4p",
+"zh": "從住處導航",
+"en": "Navigate from where I stay",
+"t": "ui"
+},
+{
+"id": "cvwxuz",
+"zh": "雪場",
+"en": "Resort",
+"t": "ui"
+},
+{
+"id": "1iqp75v",
+"zh": "出發",
+"en": "Leave",
+"t": "ui"
+},
+{
+"id": "3o31od",
+"zh": "備註",
+"en": "Note",
+"t": "ui"
+},
+{
+"id": "1iwncml",
+"zh": "例如：10:00 上課",
+"en": "For example: lesson at 10:00",
+"t": "ui"
+},
+{
+"id": "ar9vuq",
+"zh": "刪掉這天",
+"en": "Remove this day",
+"t": "ui"
+},
+{
+"id": "t4io1j",
+"zh": "我的行程表",
+"en": "My plan",
+"t": "ui"
+},
+{
+"id": "dch8qt",
+"zh": "＋ 加一天",
+"en": "+ Add a day",
+"t": "ui"
+},
+{
+"id": "1nb2m32",
+"zh": "<b>住處：{0}</b>",
+"en": "<b>Staying at: {0}</b>",
+"t": "ui"
+},
+{
+"id": "isy4ge",
+"zh": "接駁和車程都從這裡算，只存在這支手機。",
+"en": "Shuttles and driving times start here. Stored only on this phone.",
+"t": "ui"
+},
+{
+"id": "dy9myx",
+"zh": "不知道去哪？自動排 3 天",
+"en": "Not sure where to go? Plan 3 days for me",
+"t": "ui"
+},
+{
+"id": "1y88ym0",
+"zh": "粉雪優先",
+"en": "Powder first",
+"t": "ui"
+},
+{
+"id": "71u1j7",
+"zh": "平花優先",
+"en": "Ground tricks first",
+"t": "ui"
+},
+{
+"id": "12uhqbj",
+"zh": "會排明天開始的 3 天，已經排好的日子不動。雪況和風是 Open-Meteo 預報，越後面越不準，前一晚再看一次。",
+"en": "Plans 3 days starting tomorrow. Days you already planned stay as they are. Snow and wind are Open-Meteo forecasts and get less reliable further ahead, so check again the night before.",
+"t": "ui"
+},
+{
+"id": "hgmgtv",
+"zh": "讀行程和雪況…",
+"en": "Loading your plan and the snow…",
+"t": "ui"
+},
+{
+"id": "3kbuq5",
+"zh": "沒有可以排的日子或雪場",
+"en": "No free day or suitable resort to plan",
+"t": "ui"
+},
+{
+"id": "7zl6gg",
+"zh": "<br>{0}（推估）",
+"en": "<br>{0} (estimate)",
+"t": "ui"
+},
+{
+"id": "lch69t",
+"zh": "滑雪行程表",
+"en": "Ski plan",
+"t": "ui"
+},
+{
+"id": "1emacph",
+"zh": "住處：{0}",
+"en": "Staying at: {0}",
+"t": "ui"
+},
+{
+"id": "14s86i5",
+"zh": "日期",
+"en": "Date",
+"t": "ui"
+},
+{
+"id": "1lfppb2",
+"zh": "去哪、怎麼去",
+"en": "Where and how",
+"t": "ui"
+},
+{
+"id": "kovip6",
+"zh": "雪況（預報）",
+"en": "Snow (forecast)",
+"t": "ui"
+},
+{
+"id": "1mtslyx",
+"zh": "{0} {1} 產生。風大時接駁車和纜車會停，出門前再看官方狀態。急救 119。",
+"en": "Made {0} {1}. Shuttles and lifts stop in strong wind, so check the official status before you go. Emergency: 119.",
+"t": "ui"
+},
+{
+"id": "1w12ovl",
+"zh": "截圖後按關閉",
+"en": "Take a screenshot, then tap Close",
+"t": "ui"
+},
+{
+"id": "1hfa34q",
+"zh": "打開匿名統計",
+"en": "Turn on anonymous statistics",
+"t": "ui"
+},
+{
+"id": "9xm3s3",
+"zh": "關掉匿名統計",
+"en": "Turn off anonymous statistics",
+"t": "ui"
+},
+{
+"id": "csqgg",
+"zh": "匿名統計",
+"en": "Anonymous statistics",
+"t": "ui"
+},
+{
+"id": "n0pmbc",
+"zh": "我們會記按了哪個功能、介面語言和選的地區，用來決定下一版做什麼。不記住處、地址、定位和行程。",
+"en": "We count which features are tapped, the display language and the chosen region, to decide what to build next. We do not record where you stay, addresses, location or plans.",
+"t": "ui"
+},
+{
+"id": "1u6tp76",
+"zh": "也記看了哪個雪場、App 版本和分享連結的代號。瀏覽器要求不追蹤時，預設不送。",
+"en": "We also record which ski area you viewed, the app version and the share-link code. If your browser asks not to be tracked, nothing is sent by default.",
+"t": "ui"
+},
+{
+"id": "hzg5ar",
+"zh": "已關掉匿名統計",
+"en": "Anonymous statistics are off",
+"t": "ui"
+},
+{
+"id": "bmoky2",
+"zh": "已打開匿名統計",
+"en": "Anonymous statistics are on",
+"t": "ui"
+},
+{
+"id": "kqo6d8",
+"zh": "早餐",
+"en": "Breakfast",
+"t": "ui"
+},
+{
+"id": "c0b06d",
+"zh": "午餐",
+"en": "Lunch",
+"t": "ui"
+},
+{
+"id": "shlwfb",
+"zh": "晚餐",
+"en": "Dinner",
+"t": "ui"
+},
+{
+"id": "1xehtoj",
+"zh": "拉麵",
+"en": "Ramen",
+"t": "ui"
+},
+{
+"id": "1q3x0c6",
+"zh": "燒肉・烤肉",
+"en": "BBQ / Yakiniku",
+"t": "ui"
+},
+{
+"id": "1o6r3zb",
+"zh": "居酒屋",
+"en": "Izakaya",
+"t": "ui"
+},
+{
+"id": "1a3e7o",
+"zh": "壽司・海鮮",
+"en": "Sushi / Seafood",
+"t": "ui"
+},
+{
+"id": "1x1y5cj",
+"zh": "咖啡・甜點",
+"en": "Cafe / Dessert",
+"t": "ui"
+},
+{
+"id": "1or2atj",
+"zh": "夜滑後還開",
+"en": "Open after night ski",
+"t": "ui"
+},
+{
+"id": "18u7fo3",
+"zh": "半包廂可訂",
+"en": "Semi-private rooms bookable",
+"t": "ui"
+},
+{
+"id": "1a1dmhc",
+"zh": "Ace Gondola 山頂餐廳，落地窗看羊蹄山",
+"en": "Ace Gondola summit restaurant with floor-to-ceiling views of Mt. Yotei",
+"t": "ui"
+},
+{
+"id": "1c7sgxb",
+"zh": "10:00–15:30（最後點餐 15:00）",
+"en": "10:00–15:30 (last order 15:00)",
+"t": "ui"
+},
+{
+"id": "1jqihfl",
+"zh": "不用訂位",
+"en": "No reservation",
+"t": "ui"
+},
+{
+"id": "1ldgjm9",
+"zh": "山頂拉麵專門店",
+"en": "Summit ramen shop",
+"t": "ui"
+},
+{
+"id": "1uxmmvu",
+"zh": "King Gondola 山頂，北海道料理與拉麵",
+"en": "King Gondola summit, Hokkaido dishes and ramen",
+"t": "ui"
+},
+{
+"id": "spupfa",
+"zh": "早餐 8:00–11:00、午餐 11:00–15:00、下午茶 15:00–19:00",
+"en": "Breakfast 8:00–11:00, lunch 11:00–15:00, tea 15:00–19:00",
+"t": "ui"
+},
+{
+"id": "16is9fm",
+"zh": "Mountain Center 2F，滑前早餐和滑後小酌",
+"en": "Mountain Center 2F, pre-ski breakfast and apres drinks",
+"t": "ui"
+},
+{
+"id": "1o7n6z5",
+"zh": "早餐 8:00–10:30、午餐 10:30–15:00、晚餐 15:00–21:00（夜滑期，餐點最後點餐 20:00）",
+"en": "Breakfast 8:00–10:30, lunch 10:30–15:00, dinner 15:00–21:00 (night-ski season, food last order 20:00)",
+"t": "ui"
+},
+{
+"id": "3lm3ig",
+"zh": "晚餐建議訂位",
+"en": "Booking recommended for dinner",
+"t": "ui"
+},
+{
+"id": "1azv320",
+"zh": "ALPEN NODE 精釀啤酒與西式餐點",
+"en": "ALPEN NODE craft beer and Western food",
+"t": "ui"
+},
+{
+"id": "1u6swme",
+"zh": "咖啡 8:00–18:00、餐廳 10:00–20:30（夜滑期）",
+"en": "Cafe 8:00–18:00, restaurant 10:00–20:30 (night-ski season)",
+"t": "ui"
+},
+{
+"id": "a6ajpx",
+"zh": "螃蟹拉麵、炸豬排咖哩，600 個座位不怕沒位",
+"en": "Crab ramen and katsu curry with 600 seats",
+"t": "ui"
+},
+{
+"id": "1j1zc8k",
+"zh": "8:00–19:30（非夜滑期到 16:30）",
+"en": "8:00–19:30 (until 16:30 outside night-ski season)",
+"t": "ui"
+},
+{
+"id": "7dn98t",
+"zh": "Hanazono 308 裡的咖啡與甜點",
+"en": "Cafe and desserts inside Hanazono 308",
+"t": "ui"
+},
+{
+"id": "1x36wil",
+"zh": "Hanazono 1 號纜車旁，熱三明治與可麗餅",
+"en": "Next to Hanazono Lift 1, hot sandwiches and crepes",
+"t": "ui"
+},
+{
+"id": "1j9je6d",
+"zh": "10:30–15:00（最後點餐 14:30）",
+"en": "10:30–15:00 (last order 14:30)",
+"t": "ui"
+},
+{
+"id": "p1t1dg",
+"zh": "Village 山上景觀木屋咖啡，只能滑雪抵達",
+"en": "Scenic mountain cabin cafe in Village, ski-in/out only",
+"t": "ui"
+},
+{
+"id": "p5dow6",
+"zh": "Niseko-yo 餐飲街",
+"en": "Niseko-yo Dining Street",
+"t": "ui"
+},
+{
+"id": "wlwz54",
+"zh": "午餐約 11:30–15:00、晚餐約 17:00–22:00（咖啡約 9:30 起）",
+"en": "Lunch approx. 11:30–15:00, dinner approx. 17:00–22:00 (coffee from ~9:30)",
+"t": "ui"
+},
+{
+"id": "1kefeyw",
+"zh": "部分名店建議訂位",
+"en": "Booking recommended for popular spots",
+"t": "ui"
+},
+{
+"id": "10ky2pc",
+"zh": "Village 餐飲聚落，拉麵、燒肉、壽司、披薩與咖啡集中於此",
+"en": "Village dining cluster with ramen, yakiniku, sushi, pizza, and cafes",
+"t": "ui"
+},
+{
+"id": "1ast9yh",
+"zh": "11:00–16:00（12/19–2/28 到 20:00）、烤肉角 17:00–20:00",
+"en": "11:00–16:00 (until 20:00 Dec 19–Feb 28); BBQ corner 17:00–20:00",
+"t": "ui"
+},
+{
+"id": "1azs88f",
+"zh": "晚餐烤肉建議訂位",
+"en": "Booking recommended for dinner BBQ",
+"t": "ui"
+},
+{
+"id": "122adqo",
+"zh": "成吉思汗烤羊肉、海鮮與和牛，午餐拉麵咖哩",
+"en": "Genghis Khan lamb BBQ, seafood, and wagyu; ramen and curry at lunch",
+"t": "ui"
+},
+{
+"id": "12109z",
+"zh": "10:00–14:30（休息區 8:30 起開放）",
+"en": "10:00–14:30 (rest area opens 8:30)",
+"t": "ui"
+},
+{
+"id": "vo8eon",
+"zh": "美食街拉麵、咖哩、丼飯，價格親民",
+"en": "Affordable food court with ramen, curry, and rice bowls",
+"t": "ui"
+},
+{
+"id": "82hanq",
+"zh": "10:00–16:00（最後點餐 15:30）",
+"en": "10:00–16:00 (last order 15:30)",
+"t": "ui"
+},
+{
+"id": "pmh2u7",
+"zh": "山上小屋咖啡，只有 26 個座位",
+"en": "Small mountain hut cafe with only 26 seats",
+"t": "ui"
+},
+{
+"id": "1yawnzq",
+"zh": "11:00–22:00（旺季至 22:30，最後點餐前 30 分）",
+"en": "11:00–22:00 (peak season until 22:30, last order 30 min prior)",
+"t": "ui"
+},
+{
+"id": "4syh3c",
+"zh": "可訂位，現場常要等；僅收無現金支付",
+"en": "Bookings accepted, walk-in waits common; cashless only",
+"t": "ui"
+},
+{
+"id": "k9vhoj",
+"zh": "柚子鹽拉麵與餃子，鎮上少數開整天的拉麵",
+"en": "Yuzu salt ramen and gyoza, one of few town ramen shops open all day",
+"t": "ui"
+},
+{
+"id": "1vo0c1r",
+"zh": "旭川拉麵 登山軒",
+"en": "Asahikawa Ramen Tozanken",
+"t": "ui"
+},
+{
+"id": "gbf741",
+"zh": "冬季通常 11:00–22:00（最後點餐約 21:30，依當日湯頭調整）",
+"en": "Winter typically 11:00–22:00 (last order ~21:30, subject to broth availability)",
+"t": "ui"
+},
+{
+"id": "g1q1fc",
+"zh": "不能訂位，現場排隊",
+"en": "No reservations, walk-in line",
+"t": "ui"
+},
+{
+"id": "jv9ssn",
+"zh": "味噌奶油玉米拉麵，比羅夫老牌拉麵店",
+"en": "Miso butter corn ramen, a classic Hirafu shop",
+"t": "ui"
+},
+{
+"id": "b3jxld",
+"zh": "17:30–23:00（最後點餐 22:30），週三公休",
+"en": "17:30–23:00 (last order 22:30), closed Wed",
+"t": "ui"
+},
+{
+"id": "1y7ysg4",
+"zh": "一定要訂位，常提前額滿",
+"en": "Reservation essential, often books out early",
+"t": "ui"
+},
+{
+"id": "1xknqbr",
+"zh": "串燒居酒屋名店，吧台位常排隊",
+"en": "Famous yakitori izakaya, counter queue common",
+"t": "ui"
+},
+{
+"id": "yo7nfs",
+"zh": "早午餐、和牛漢堡、自家烘焙咖啡",
+"en": "Brunch, wagyu burgers, and house-roasted coffee",
+"t": "ui"
+},
+{
+"id": "10kevs4",
+"zh": "8:00–17:00（最後點餐約 16:00），週三、週四公休",
+"en": "8:00–17:00 (last order ~16:00), closed Wed & Thu",
+"t": "ui"
+},
+{
+"id": "2t2kzf",
+"zh": "麵包、蛋糕與咖啡，鎮上老字號",
+"en": "Classic town bakery, cakes, and coffee",
+"t": "ui"
+},
+{
+"id": "lquwcq",
+"zh": "午餐 11:30–14:30、晚餐 18:00–20:30，週三公休",
+"en": "Lunch 11:30–14:30, dinner 18:00–20:30, closed Wed",
+"t": "ui"
+},
+{
+"id": "d9c80p",
+"zh": "晚餐可訂位",
+"en": "Dinner bookings accepted",
+"t": "ui"
+},
+{
+"id": "1rzs5ds",
+"zh": "湯咖哩午餐、鍋物晚餐",
+"en": "Soup curry at lunch, hot pot at dinner",
+"t": "ui"
+},
+{
+"id": "19eqkb3",
+"zh": "Kumo 雲",
+"en": "Kumo",
+"t": "ui"
+},
+{
+"id": "14e46m0",
+"zh": "早餐 7:00–10:00、午餐 11:30 起、晚餐 17:30–23:00",
+"en": "Breakfast 7:00–10:00, lunch from 11:30, dinner 17:30–23:00",
+"t": "ui"
+},
+{
+"id": "1wasa4i",
+"zh": "Skye Niseko 1F 現代居酒屋",
+"en": "Skye Niseko 1F modern izakaya",
+"t": "ui"
+},
+{
+"id": "9hk98r",
+"zh": "17:00–23:00（最後點餐 21:00）",
+"en": "17:00–23:00 (last order 21:00)",
+"t": "ui"
+},
+{
+"id": "1jo2qzn",
+"zh": "建議訂位，吧台可現場等",
+"en": "Booking recommended, counter walk-ins available",
+"t": "ui"
+},
+{
+"id": "18p548d",
+"zh": "牛排與江戶前壽司吧台",
+"en": "Steak and Edomae sushi counter",
+"t": "ui"
+},
+{
+"id": "16bxpua",
+"zh": "15:00–24:00（冬季快閃）",
+"en": "15:00–24:00 (winter pop-up)",
+"t": "ui"
+},
+{
+"id": "199qw1r",
+"zh": "一定要訂位",
+"en": "Reservation essential",
+"t": "ui"
+},
+{
+"id": "1h4lchx",
+"zh": "國際名店冬季快閃，開到半夜",
+"en": "International winter pop-up open until midnight",
+"t": "ui"
+},
+{
+"id": "gtytdi",
+"zh": "建議訂位",
+"en": "Booking recommended",
+"t": "ui"
+},
+{
+"id": "5vf8tu",
+"zh": "海膽、鮪魚大腹、鮭魚卵壽司",
+"en": "Sea urchin, fatty tuna, and salmon roe sushi",
+"t": "ui"
+},
+{
+"id": "11shsnw",
+"zh": "冬季 17:00–20:00（純外帶海產店，無內用）",
+"en": "Winter 17:00–20:00 (takeaway seafood shop only, no dine-in)",
+"t": "ui"
+},
+{
+"id": "1pmzygk",
+"zh": "可提前線上預訂自取，或 17:00 起現場外帶",
+"en": "Online pre-order for pickup, or walk-in takeaway from 17:00",
+"t": "ui"
+},
+{
+"id": "14fhq2d",
+"zh": "螃蟹與北海道海鮮外帶專門店，沒有內用座位",
+"en": "Crab and Hokkaido seafood takeaway shop, no seating",
+"t": "ui"
+},
+{
+"id": "1jp3k55",
+"zh": "早餐 6:30–10:00、午餐 11:30–15:00、晚餐 17:30–23:00（餐點最後點餐 21:30）",
+"en": "Breakfast 6:30–10:00, lunch 11:30–15:00, dinner 17:30–23:00 (food last order 21:30)",
+"t": "ui"
+},
+{
+"id": "105cfpc",
+"zh": "Ki Niseko 1F，北海道食材套餐",
+"en": "Ki Niseko 1F, Hokkaido ingredient course dining",
+"t": "ui"
+},
+{
+"id": "dtzb0z",
+"zh": "高橋牧場 Milk Kobo",
+"en": "Takahashi Dairy Farm Milk Kobo",
+"t": "ui"
+},
+{
+"id": "e154hz",
+"zh": "冬季 10:00–17:30",
+"en": "Winter 10:00–17:30",
+"t": "ui"
+},
+{
+"id": "1ubc5ue",
+"zh": "霜淇淋、起司塔，開車去的甜點站",
+"en": "Soft-serve ice cream and cheese tarts, a short drive away",
+"t": "ui"
+},
+{
+"id": "6wvvl7",
+"zh": "從目前位置",
+"en": "From current location",
+"t": "ui"
+},
+{
+"id": "1tfx5ib",
+"zh": "從比羅夫中心（Welcome Center）",
+"en": "From Hirafu center (Welcome Center)",
+"t": "ui"
+},
+{
+"id": "1jx533v",
+"zh": "{0}・離纜車直線 {1}",
+"en": "{0} · {1} straight-line from lifts",
+"t": "ui"
+},
+{
+"id": "1g1ckbd",
+"zh": "這裡的 OpenStreetMap 沒有標記餐廳，可以直接看二世谷美食或開 Google 地圖。",
+"en": "OpenStreetMap has no restaurants listed here. Open Niseko dining or search in Google Maps.",
+"t": "ui"
+},
+{
+"id": "13z2jha",
+"zh": "{0}美食",
+"en": "{0} dining",
+"t": "ui"
+},
+{
+"id": "1atr6cx",
+"zh": "{0} 處，來自 OpenStreetMap",
+"en": "{0} places from OpenStreetMap",
+"t": "ui"
+},
+{
+"id": "1fomn6u",
+"zh": "看二世谷美食",
+"en": "See Niseko dining",
+"t": "ui"
+},
+{
+"id": "twei6t",
+"zh": "排隊名店",
+"en": "Popular queue spot",
+"t": "ui"
+},
+{
+"id": "23zin5",
+"zh": "・山上",
+"en": " · on the mountain",
+"t": "ui"
+},
+{
+"id": "ps5cui",
+"zh": "美食",
+"en": "Dining",
+"t": "ui"
+},
+{
+"id": "g1qwii",
+"zh": "{0} 家，點地圖上的 Q 版圖示或下面清單看資訊",
+"en": "{0} spots — tap a cute map icon or the list below for details",
+"t": "ui"
+},
+{
+"id": "1mgxozd",
+"zh": "營業時間與價位是 2026-12 查的公開資訊，旺季和天氣會變，去之前再確認。距離依你的定位或「我的地點」直線估算，沒設就從比羅夫中心（Welcome Center）算。",
+"en": "Hours and prices are public info checked in 2026-12 and may change with peak season or weather—confirm before going. Distance is straight-line from your GPS or \"My Place\", or Hirafu center (Welcome Center) if unset.",
+"t": "ui"
+},
+{
+"id": "16wkw65",
+"zh": "在山上，滑過去吃，留意末班纜車。",
+"en": "On the mountain—ski there and watch last lift.",
+"t": "ui"
+},
+{
+"id": "vz4h39",
+"zh": "{0}直線 {1}，步行約 {2} 分（雪地更久）。",
+"en": "{0} straight-line {1}, about {2} min walk (longer in snow).",
+"t": "ui"
+},
+{
+"id": "4w0c6a",
+"zh": "{0}直線 {1}。",
+"en": "{0} straight-line {1}.",
+"t": "ui"
+},
+{
+"id": "12hyvxx",
+"zh": "19:00 後還吃得到。",
+"en": "Open past 19:00.",
+"t": "ui"
+},
+{
+"id": "1vw1p8u",
+"zh": "尖峰常要等，提早去或先訂位。",
+"en": "Often has waits at peak hours—go early or book ahead.",
+"t": "ui"
+},
+{
+"id": "1h9x2xh",
+"zh": "設定我的地點",
+"en": "Set My Place",
+"t": "ui"
+},
+{
+"id": "ratx5b",
+"zh": "<b>營業時間：</b>{0}",
+"en": "<b>Hours:</b> {0}",
+"t": "ui"
+},
+{
+"id": "qd2z15",
+"zh": "<b>價位：</b>{0}　<b>訂位：</b>{1}",
+"en": "<b>Price:</b> {0}  <b>Booking:</b> {1}",
+"t": "ui"
+},
+{
+"id": "1movnx1",
+"zh": "回美食清單",
+"en": "Back to dining list",
+"t": "ui"
+},
+{
+"id": "yht8y7",
+"zh": "這個開啟方式不能定位。請用 https 連結開，不要從「檔案」App 開。",
+"en": "Location does not work when opened this way. Open it with an https link, not from the Files app.",
+"t": "ui"
+},
+{
+"id": "1vg875s",
+"zh": "還在找你的位置…",
+"en": "Still finding your location…",
+"t": "ui"
+},
+{
+"id": "18ru26v",
+"zh": "定位沒成功",
+"en": "Location failed",
+"t": "ui"
+},
+{
+"id": "i0v232",
+"zh": "你還沒允許定位。到手機設定打開這個瀏覽器的定位權限。",
+"en": "Location is not allowed yet. Turn on location access for this browser in your phone settings.",
+"t": "ui"
+},
+{
+"id": "97pmvb",
+"zh": "收不到衛星訊號。走到空曠的地方再按一次。",
+"en": "No satellite signal. Move to an open area and tap again.",
+"t": "ui"
+},
+{
+"id": "8mn7d0",
+"zh": "我自己在地圖上標",
+"en": "Mark it on the map myself",
+"t": "ui"
+},
+{
+"id": "1snn6fx",
+"zh": "再試一次",
+"en": "Try again",
+"t": "ui"
+},
+{
+"id": "1wkj7n9",
+"zh": "你現在不在雪場範圍",
+"en": "You are outside the ski area",
+"t": "ui"
+},
+{
+"id": "12b6enm",
+"zh": "離最近的纜車 {0}。到了山上再按一次。",
+"en": "{0} from the nearest lift. Tap again when you are on the mountain.",
+"t": "ui"
+},
+{
+"id": "1pbrlae",
+"zh": "手動標一個位置試試",
+"en": "Mark a position by hand to try",
+"t": "ui"
+},
+{
+"id": "14c2xfp",
+"zh": "你正在搭 {0}",
+"en": "You are riding {0}",
+"t": "ui"
+},
+{
+"id": "jxi78",
+"zh": "你應該在 {0} 上",
+"en": "You are probably on {0}",
+"t": "ui"
+},
+{
+"id": "14ndney",
+"zh": "你在 {0} 附近",
+"en": "You are near {0}",
+"t": "ui"
+},
+{
+"id": "1ya2e4e",
+"zh": "你在 {0} 旁邊",
+"en": "You are next to {0}",
+"t": "ui"
+},
+{
+"id": "1nd7t4j",
+"zh": "離你最近的是 {0}",
+"en": "Closest to you: {0}",
+"t": "ui"
+},
+{
+"id": "11bdii4",
+"zh": "手動標記",
+"en": "Marked by hand",
+"t": "ui"
+},
+{
+"id": "f9m8hn",
+"zh": "GPS，誤差約 {0} 公尺",
+"en": "GPS, accuracy about {0} m",
+"t": "ui"
+},
+{
+"id": "7igqav",
+"zh": "大約坐到 {0}%，再 {1} 分到頂站・",
+"en": "About {0}% of the ride, {1} min to the top · ",
+"t": "ui"
+},
+{
+"id": "13y860t",
+"zh": "・海拔約 {0} 公尺",
+"en": " · elevation about {0} m",
+"t": "ui"
+},
+{
+"id": "8l6kt1",
+"zh": "清除標記",
+"en": "Clear mark",
+"t": "ui"
+},
+{
+"id": "tsdg0m",
+"zh": "離線 {0}・下站在{1}方 {2}",
+"en": "{0} from the line · base station to the {1}, {2}",
+"t": "ui"
+},
+{
+"id": "16wg62f",
+"zh": "{0}方 {1}",
+"en": "{0}, {1}",
+"t": "ui"
+},
+{
+"id": "1mqof9h",
+"zh": "規劃回 {0}",
+"en": "Plan a route to {0}",
+"t": "ui"
+},
+{
+"id": "1pa7rgf",
+"zh": "從這裡找平花",
+"en": "Ground-trick spots from here",
+"t": "ui"
+},
+{
+"id": "1vt7wm0",
+"zh": "位置不對，自己標",
+"en": "Wrong position, mark it myself",
+"t": "ui"
+},
+{
+"id": "1799dyw",
+"zh": "最近的纜車",
+"en": "Nearest lifts",
+"t": "ui"
+},
+{
+"id": "1i6az0p",
+"zh": "最近的雪道",
+"en": "Nearest runs",
+"t": "ui"
+},
+{
+"id": "19eym9v",
+"zh": "最近的廁所",
+"en": "Nearest toilets",
+"t": "ui"
+},
+{
+"id": "p3gwlf",
+"zh": "{0} 在{1}方，直線 {2}。",
+"en": "{0} is to the {1}, {2} in a straight line.",
+"t": "ui"
+},
+{
+"id": "1ugm9vt",
+"zh": "<b>拖動地圖，把紅色準星對到你的位置</b>",
+"en": "<b>Drag the map so the red cross is on your position</b>",
+"t": "ui"
+},
+{
+"id": "18qkekj",
+"zh": "就是這裡",
+"en": "This is it",
+"t": "ui"
+},
+{
+"id": "1589w37",
+"zh": "取消",
+"en": "Cancel",
+"t": "ui"
+},
+{
+"id": "3dngtb",
+"zh": "定位過舊或誤差太大。",
+"en": "Location is out of date or too imprecise.",
+"t": "ui"
+},
+{
+"id": "c0pkve",
+"zh": "定位靠近禁區示意邊界，無法判斷在哪一側。",
+"en": "Location near an estimated boundary. Side unknown.",
+"t": "ui"
+},
+{
+"id": "yvv220",
+"zh": "無法確認到雪道的安全路徑。",
+"en": "No confirmed way back to the trail.",
+"t": "ui"
+},
+{
+"id": "10yg4vu",
+"zh": "位置落在圖示禁區，禁止進入。",
+"en": "In a mapped exclusion zone. Do not enter.",
+"t": "ui"
+},
+{
+"id": "iiv2g9",
+"zh": "暫停從這裡帶路",
+"en": "Route guidance paused",
+"t": "ui"
+},
+{
+"id": "ztpwu1",
+"zh": "以現場標誌和巡邏隊指示為準。不要跨繩或抄近路。",
+"en": "Follow local signs and patrol. Never cross ropes or take shortcuts.",
+"t": "ui"
+},
+{
+"id": "1fyape7",
+"zh": "求助 SOS",
+"en": "SOS Help",
+"t": "ui"
+},
+{
+"id": "yfsmz5",
+"zh": "重新定位",
+"en": "Locate again",
+"t": "ui"
+},
+{
+"id": "1enie4n",
+"zh": "選已確認的起點",
+"en": "Choose a known start",
+"t": "ui"
+},
+{
+"id": "ugmk4o",
+"zh": "官方雪崩公告與 Gate ↗",
+"en": "Official avalanche & gate report ↗",
+"t": "ui"
+},
+{
+"id": "6uaunh",
+"zh": "新雪評分不代表安全。",
+"en": "Snow scores do not rate safety.",
+"t": "ui"
+},
+{
+"id": "36arty",
+"zh": "只滑開放雪道，勿跨繩。",
+"en": "Open runs only. Never cross ropes.",
+"t": "ui"
+},
+{
+"id": "1qm031c",
+"zh": "尚未定位",
+"en": "No location yet",
+"t": "ui"
+},
+{
+"id": "1y2t44f",
+"zh": "· 已過期",
+"en": "· Expired",
+"t": "ui"
+},
+{
+"id": "zhracu",
+"zh": "<strong>上次定位</strong>",
+"en": "<strong>Last fix</strong>",
+"t": "ui"
+},
+{
+"id": "11omvx7",
+"zh": "迷路",
+"en": "Lost",
+"t": "ui"
+},
+{
+"id": "ry7v3v",
+"zh": "雪難求救",
+"en": "Snow SOS",
+"t": "ui"
+},
+{
+"id": "6jv0q1",
+"zh": "車輛拋錨",
+"en": "Breakdown",
+"t": "ui"
+},
+{
+"id": "1pohua5",
+"zh": "人在二世谷？查看四區緊急電話",
+"en": "In Niseko? Emergency numbers for the four areas",
+"t": "ui"
+},
+{
+"id": "18b3lf8",
+"zh": "比羅夫 Grand Hirafu",
+"en": "Hirafu, Grand Hirafu",
+"t": "ui"
+},
+{
+"id": "va7gek",
+"zh": "花園 Hanazono",
+"en": "Hanazono",
+"t": "ui"
+},
+{
+"id": "13rrzop",
+"zh": "{0} · 尚無核實的巡邏隊電話。",
+"en": "{0} · Patrol number unverified.",
+"t": "ui"
+},
+{
+"id": "8cm1ho",
+"zh": "雪場官網 ↗",
+"en": "Official resort site ↗",
+"t": "ui"
+},
+{
+"id": "1bllwrd",
+"zh": "尚未加入訊息",
+"en": "Not included in the message yet",
+"t": "ui"
+},
+{
+"id": "1sdxu80",
+"zh": "救護車・消防",
+"en": "Ambulance and fire",
+"t": "ui"
+},
+{
+"id": "h3z9mn",
+"zh": "警察・事故",
+"en": "Police / accident",
+"t": "ui"
+},
+{
+"id": "mgpxl5",
+"zh": "JAF 線上請求道路救援 ↗",
+"en": "Request JAF road service online ↗",
+"t": "ui"
+},
+{
+"id": "12srjma",
+"zh": "通話及救援可能收費。有人受傷請先打 119。",
+"en": "Charges may apply for calls and service. For injuries call 119 first.",
+"t": "ui"
+},
+{
+"id": "1yu8m8b",
+"zh": "加入目前座標",
+"en": "Add current location",
+"t": "ui"
+},
+{
+"id": "c80tx4",
+"zh": "預覽求救訊息",
+"en": "Preview SOS text",
+"t": "ui"
+},
+{
+"id": "1e1uf2e",
+"zh": "地標、纜車塔號或車牌（選填）",
+"en": "Landmark, lift tower or license plate (optional)",
+"t": "ui"
+},
+{
+"id": "lxj1bw",
+"zh": "請選聯絡人並在訊息 App 送出。分享不會自動報警，請確認對方回覆。",
+"en": "Choose a contact and send in your messaging app. Sharing does not alert emergency services. Check for a reply.",
+"t": "ui"
+},
+{
+"id": "yvrjh4",
+"zh": "分享求救訊息",
+"en": "Share SOS text",
+"t": "ui"
+},
+{
+"id": "1o5l5sq",
+"zh": "複製訊息",
+"en": "Copy text",
+"t": "ui"
+},
+{
+"id": "k52aeq",
+"zh": "開啟簡訊，貼上並送出 ↗",
+"en": "Open SMS, paste and send ↗",
+"t": "ui"
+},
+{
+"id": "1verhrh",
+"zh": "需要幫忙嗎？",
+"en": "Need help?",
+"t": "ui"
+},
+{
+"id": "gdq39b",
+"zh": "日本境內 · 不會自動撥號或傳訊",
+"en": "Japan · No automatic calls or messages",
+"t": "ui"
+},
+{
+"id": "alapzn",
+"zh": "情況緊急請直接撥號，不用等定位。無通訊訊號時請向附近的人求助。",
+"en": "Urgent? Call now without waiting for GPS. No signal? Ask someone nearby for help.",
+"t": "ui"
+},
+{
+"id": "2u74ig",
+"zh": "查詢雪場聯絡方式",
+"en": "Look up resort contacts",
+"t": "ui"
+},
+{
+"id": "15qpcyb",
+"zh": "不要鑽繩子，不要往樹林或山谷切。向救援人員說明看得到的雪道名稱或纜車塔號碼。",
+"en": "Do not cross ropes or head into trees or valleys. Tell rescuers any visible trail name or tower number.",
+"t": "ui"
+},
+{
+"id": "1e54b1m",
+"zh": "定位誤差大，請補充地標",
+"en": "Low accuracy. Add a landmark.",
+"t": "ui"
+},
+{
+"id": "1wzp08l",
+"zh": "座標過期，已從訊息移除。請重新定位。",
+"en": "Expired coordinates removed. Locate again.",
+"t": "ui"
+},
+{
+"id": "1uzehin",
+"zh": "已複製，請貼到簡訊或通訊軟體送出。",
+"en": "Copied. Paste and send in SMS or chat.",
+"t": "ui"
+},
+{
+"id": "k3rue1",
+"zh": "無法確認送達，請確認對方回覆。",
+"en": "Delivery unknown. Check for a reply.",
+"t": "ui"
+},
+{
+"id": "1m4hrwy",
+"zh": "分享已取消，尚未確認送出。",
+"en": "Share cancelled. Sending not confirmed.",
+"t": "ui"
+},
+{
+"id": "1k6lxj9",
+"zh": "請長按上方文字複製。",
+"en": "Press and hold the message to copy.",
+"t": "ui"
+},
+{
+"id": "l9gjkw",
+"zh": "無法分享，請複製訊息後傳送。",
+"en": "Sharing unavailable. Copy and send the text.",
+"t": "ui"
+},
+{
+"id": "1wtavv7",
+"zh": "去哪滑",
+"en": "Where to ski",
+"t": "ui"
+},
+{
+"id": "ktksns",
+"zh": "行程表",
+"en": "My plan",
+"t": "ui"
+},
+{
+"id": "myclh7",
+"zh": "第一次滑雪",
+"en": "First time",
+"t": "ui"
+},
+{
+"id": "12pb1r9",
+"zh": "找平花",
+"en": "Ground tricks",
+"t": "ui"
+},
+{
+"id": "1cjfija",
+"zh": "找粉雪",
+"en": "Powder",
+"t": "ui"
+},
+{
+"id": "8ghvmx",
+"zh": "影像",
+"en": "Cameras",
+"t": "ui"
+},
+{
+"id": "10c08k7",
+"zh": "休息逛逛",
+"en": "Rest & shops",
+"t": "ui"
+},
+{
+"id": "722hop",
+"zh": "在雪場",
+"en": "At the resort",
+"t": "ui"
+},
+{
+"id": "9hw3zl",
+"zh": "沒車了",
+"en": "No more buses",
+"t": "ui"
+},
+{
+"id": "1541p3p",
+"zh": "點車站看接下來的班次",
+"en": "Tap a stop to see the next buses",
+"t": "ui"
+},
+{
+"id": "hqzog8",
+"zh": "有廁所的地方",
+"en": "Places with toilets",
+"t": "ui"
+},
+{
+"id": "ioe3jx",
+"zh": "休息、泡湯、逛逛",
+"en": "Rest, onsen & shops",
+"t": "ui"
+},
+{
+"id": "wfiskt",
+"zh": "吃東西、喝咖啡",
+"en": "Food and coffee",
+"t": "ui"
+},
+{
+"id": "1tzwy6",
+"zh": "・山下",
+"en": " · at the base",
+"t": "ui"
+},
+{
+"id": "1g9d9yc",
+"zh": "{0} 處，來自官方雪道圖",
+"en": "{0} places, from the official trail map",
+"t": "ui"
+},
+{
+"id": "e57gcp",
+"zh": "上層纜車改成停駛，路線會避開",
+"en": "Upper lifts set to closed. Routes will avoid them",
+"t": "ui"
+},
+{
+"id": "qjcu0c",
+"zh": "上層纜車恢復",
+"en": "Upper lifts are back",
+"t": "ui"
+},
+{
+"id": "w7cjb7",
+"zh": "氣溫更新了",
+"en": "Temperature updated",
+"t": "ui"
+},
+{
+"id": "vyh37w",
+"zh": "讀不到，等有網路再試",
+"en": "Cannot load. Try again when you have internet",
+"t": "ui"
+},
+{
+"id": "1w4w6pm",
+"zh": "二世谷四個雪場地圖",
+"en": "Map of the four Niseko ski areas",
+"t": "ui"
+},
+{
+"id": "1anni68",
+"zh": "轉回正北",
+"en": "Turn back to north",
+"t": "ui"
+},
+{
+"id": "1c6bczp",
+"zh": "回到全圖",
+"en": "Show the whole map",
+"t": "ui"
+},
+{
+"id": "1g087zt",
+"zh": "我在哪裡",
+"en": "Where am I",
+"t": "ui"
+},
+{
+"id": "1e52utf",
+"zh": "展開或收合",
+"en": "Expand or collapse",
+"t": "ui"
+},
+{
+"id": "24adsj",
+"zh": "語言",
+"en": "Language",
+"t": "ui"
+},
+{
+"id": "zih4e3",
+"zh": "找纜車、雪道、地標",
+"en": "Find a lift, run or landmark",
+"t": "ui"
+},
+{
+"id": "ke8d0k",
+"zh": "二世谷雪場地圖",
+"en": "Niseko ski map",
+"t": "ui"
+},
+{
+"id": "y83wbl",
+"zh": "接駁車和機場巴士都在這裡上下車。就在 .Base 上方，不在坂道下面。",
+"en": "Shuttle and airport buses stop here. It is just above .Base, not at the bottom of the slope road.",
+"t": "poi"
+},
+{
+"id": "12ata1g",
+"zh": "大停車場邊的低矮建築，門口一排巴士站牌。",
+"en": "Low building beside a large car park, with a row of bus stops in front.",
+"t": "poi"
+},
+{
+"id": "15qj4c1",
+"zh": ".Base（Ace Gondola 旁）",
+"en": ".Base (next to Ace Gondola)",
+"t": "poi"
+},
+{
+"id": "yjyir",
+"zh": "Ace 側的主基地，走出去就是 Ace Gondola 下站。",
+"en": "Main base on the Ace side. Step outside and you are at the Ace Gondola base station.",
+"t": "poi"
+},
+{
+"id": "15a2q8p",
+"zh": "深色長方大樓，門口白字「.Base」。",
+"en": "Dark rectangular building with \".Base\" in white letters at the entrance.",
+"t": "poi"
+},
+{
+"id": "1m4525e",
+"zh": ".Base 旁邊的餐飲棟。",
+"en": "Restaurant building next to .Base.",
+"t": "poi"
+},
+{
+"id": "ysn3hx",
+"zh": "緊鄰 .Base，雪道底的餐飲建築。",
+"en": "Right beside .Base, a restaurant building at the bottom of the run.",
+"t": "poi"
+},
+{
+"id": "1bq83x6",
+"zh": "King 側的主基地，King Gondola 下站在這裡，設施最齊。",
+"en": "Main base on the King side with the King Gondola base station and the most facilities.",
+"t": "poi"
+},
+{
+"id": "cmbvm4",
+"zh": "King Gondola 車廂進出的大建築，前面是停車場。",
+"en": "Large building where the King Gondola cabins come and go, with a car park in front.",
+"t": "poi"
+},
+{
+"id": "2llimk",
+"zh": "Family 纜車下站正下方的大樓，是比羅夫最南端的方向標。",
+"en": "Tower directly below the Ace Family Quad base station; marks the southern end of Hirafu.",
+"t": "poi"
+},
+{
+"id": "5x3do2",
+"zh": "Family 雪道底最高的一棟。",
+"en": "The tallest building at the bottom of the Family run.",
+"t": "poi"
+},
+{
+"id": "17qd6w0",
+"zh": "往下坡約 170 公尺是 Ace Family Quad 下站，往上坡走是 .Base 和 Welcome Center。",
+"en": "About 170 m downhill is the Ace Family Quad base station; uphill are .Base and the Welcome Center.",
+"t": "poi"
+},
+{
+"id": "eiqi03",
+"zh": "木造山屋風、斜屋頂。",
+"en": "Wooden mountain-lodge style with a sloping roof.",
+"t": "poi"
+},
+{
+"id": "nstoj",
+"zh": "Ace Gondola 頂站的餐廳，海拔約 813 公尺。冷、風大、要上廁所，下纜車就能進去。",
+"en": "Restaurant at the Ace Gondola top station, elevation about 813 m. Go straight in from the lift if you are cold, windblown or need a toilet.",
+"t": "poi"
+},
+{
+"id": "1k4o",
+"zh": "和纜車站連在一起的大片玻璃。",
+"en": "Large glass front joined to the lift station.",
+"t": "poi"
+},
+{
+"id": "ap9ndr",
+"zh": "Ace Quad #3 下站旁的休息屋，附近有巡邏隊和 AED。",
+"en": "Rest house beside the Ace Quad #3 base station, with ski patrol and an AED nearby.",
+"t": "poi"
+},
+{
+"id": "wxfr79",
+"zh": "Ace Gondola 頂站往上一點的山屋。",
+"en": "Mountain hut a little above the Ace Gondola top station.",
+"t": "poi"
+},
+{
+"id": "oj0mco",
+"zh": "King Gondola 頂站旁的大休息屋。Holiday 長綠線從這一帶開始。",
+"en": "Large rest house beside the King Gondola top station. The long green Holiday run starts around here.",
+"t": "poi"
+},
+{
+"id": "1oers80",
+"zh": "King Gondola 出站旁的木造大屋。",
+"en": "Big wooden building beside the King Gondola exit.",
+"t": "poi"
+},
+{
+"id": "68c36y",
+"zh": "King Holiday Pair 頂站旁的老山屋，看得到羊蹄山。",
+"en": "Old mountain hut beside the King Holiday Pair top station, with a view of Mt. Yotei.",
+"t": "poi"
+},
+{
+"id": "dyk23b",
+"zh": "King Holiday 頂站邊的小屋。",
+"en": "Small hut beside the King Holiday top station.",
+"t": "poi"
+},
+{
+"id": "1ccq56a",
+"zh": "白色戀人溫度計（已拆除）",
+"en": "White Lover Thermometer (removed)",
+"t": "poi"
+},
+{
+"id": "ynhn8a",
+"zh": "2024-25 雪季改建 Ace Gondola 時拆掉了，現場看不到，畫在這裡當紀念。位置是約略的。",
+"en": "Removed when Ace Gondola was rebuilt for the 2024-25 season. You will not see it on site; it is drawn here as a memory. Position is approximate.",
+"t": "poi"
+},
+{
+"id": "2p0lxu",
+"zh": "以前是藍白色的巨大溫度計。",
+"en": "It used to be a giant blue and white thermometer.",
+"t": "poi"
+},
+{
+"id": "15uomik",
+"zh": "花園的主基地，海拔 308 公尺，接駁車停門口。",
+"en": "Main base of Hanazono, elevation 308 m. The shuttle stops at the door.",
+"t": "poi"
+},
+{
+"id": "ziryx4",
+"zh": "停車場旁的大片玻璃現代建築。",
+"en": "Modern building with large glass walls beside the car park.",
+"t": "poi"
+},
+{
+"id": "p889aq",
+"zh": "花園雪道底的大餐廳，就在 Hana #1 和 Symphony Gondola 下站之間。",
+"en": "Large restaurant at the bottom of the Hanazono runs, between the Hanazono Hooded #1 and Symphony Gondola base stations.",
+"t": "poi"
+},
+{
+"id": "16cubn1",
+"zh": "斜屋頂加大玻璃。",
+"en": "Sloping roof and large windows.",
+"t": "poi"
+},
+{
+"id": "z9vbor",
+"zh": "Hana #1 纜車下站旁的咖啡。官方圖沒有標廁所，要上請去 EDGE。",
+"en": "Café beside the Hanazono Hooded #1 base station. No toilet is marked on the official map; use the one in EDGE.",
+"t": "poi"
+},
+{
+"id": "w74e7d",
+"zh": "纜車站旁的小店。",
+"en": "Small shop beside the lift station.",
+"t": "poi"
+},
+{
+"id": "1869i73",
+"zh": "花園最大的酒店，遠遠看到就知道花園基地到了。",
+"en": "The largest hotel in Hanazono. When you see it from afar, you have reached the Hanazono base.",
+"t": "poi"
+},
+{
+"id": "v8wuw9",
+"zh": "花園旁的大型深色建築群。",
+"en": "Large group of dark buildings beside Hanazono.",
+"t": "poi"
+},
+{
+"id": "1p70x1e",
+"zh": "Village 山上的休息點，在 Wonderland Chair 下站旁。上層停駛那天到不了。",
+"en": "Rest spot on the mountain in Village, beside the Wonderland Chair base station. It cannot be reached when the upper lifts are closed.",
+"t": "poi"
+},
+{
+"id": "zvzhk",
+"zh": "雪道邊的木造咖啡屋。",
+"en": "Wooden café beside the run.",
+"t": "poi"
+},
+{
+"id": "14o6g75",
+"zh": "Village 最好認的地標，Niseko Gondola 下站就在旁邊。",
+"en": "The easiest landmark in Village, right beside the Niseko Gondola base station.",
+"t": "poi"
+},
+{
+"id": "1xdorhg",
+"zh": "圓柱形高樓，全山只有這一棟是圓的。",
+"en": "Tall round tower, the only round building on the mountain.",
+"t": "poi"
+},
+{
+"id": "iqgave",
+"zh": "Hilton 旁邊的飯店。",
+"en": "Hotel beside the Hilton.",
+"t": "poi"
+},
+{
+"id": "1kayros",
+"zh": "Hilton 隔壁的方形樓。",
+"en": "Square building next to the Hilton.",
+"t": "poi"
+},
+{
+"id": "hqbdg5",
+"zh": "Community Chair 下站旁的一排小店，吃喝集中在這裡。",
+"en": "Row of small shops beside the Community Chair base station, where the food and drink is.",
+"t": "poi"
+},
+{
+"id": "cv240z",
+"zh": "Hilton 旁一排小木屋店面。",
+"en": "Row of small wooden shops beside the Hilton.",
+"t": "poi"
+},
+{
+"id": "1v28anf",
+"zh": "Upper Village Gondola 下站旁的飯店，往上就是 Banzai 綠線一帶。",
+"en": "Hotel beside the Upper Village Gondola base station. The green Banzai run area is just above.",
+"t": "poi"
+},
+{
+"id": "ybo7xk",
+"zh": "長條型的低層飯店。",
+"en": "Long, low hotel building.",
+"t": "poi"
+},
+{
+"id": "1h4otez",
+"zh": "Village Express 下站旁的酒店。",
+"en": "Hotel beside the Village Express base station.",
+"t": "poi"
+},
+{
+"id": "m6gi3h",
+"zh": "深色木石外觀，在 Village 最下方。",
+"en": "Dark wood and stone, at the very bottom of Village.",
+"t": "poi"
+},
+{
+"id": "1izhw4k",
+"zh": "Green Leaf 下方的飯店，靠近 Banzai Chair 的公車站。",
+"en": "Hotel below The Green Leaf, near the Banzai Chair bus stop.",
+"t": "poi"
+},
+{
+"id": "r92mmf",
+"zh": "方正的中高層樓。",
+"en": "Square building of medium height.",
+"t": "poi"
+},
+{
+"id": "1s12rw5",
+"zh": "安努普利的主基地，接駁車停門口。",
+"en": "Main base of Annupuri. The shuttle stops at the door.",
+"t": "poi"
+},
+{
+"id": "8dsc4q",
+"zh": "Dream Quad 下站旁的大木屋。",
+"en": "Large wooden lodge beside the Dream Quad base station.",
+"t": "poi"
+},
+{
+"id": "vftzgz",
+"zh": "Jumbo 和 Dream 兩台纜車下站之間的休息站。",
+"en": "Rest house between the Jumbo and Dream lift base stations.",
+"t": "poi"
+},
+{
+"id": "1dv8by",
+"zh": "三角形大屋頂。",
+"en": "Large triangular roof.",
+"t": "poi"
+},
+{
+"id": "1pi69vw",
+"zh": "安努普利售票處",
+"en": "Annupuri ticket office",
+"t": "poi"
+},
+{
+"id": "15s8p3v",
+"zh": "Annupuri Gondola 下站旁的售票處和巡邏隊。",
+"en": "Ticket office and ski patrol beside the Annupuri Gondola base station.",
+"t": "poi"
+},
+{
+"id": "10856hj",
+"zh": "纜車站旁的辦公室。",
+"en": "Office beside the lift station.",
+"t": "poi"
+},
+{
+"id": "bg11s9",
+"zh": "Annupuri Gondola 山頂站",
+"en": "Annupuri Gondola top station",
+"t": "poi"
+},
+{
+"id": "osrhov",
+"zh": "安努普利上層唯一的廁所。",
+"en": "The only toilet on the upper part of Annupuri.",
+"t": "poi"
+},
+{
+"id": "smpad4",
+"zh": "Annupuri Gondola 的終點站。",
+"en": "The end of the Annupuri Gondola.",
+"t": "poi"
+},
+{
+"id": "1t1ygbr",
+"zh": "Jumbo #1 頂站下方的小木屋，刷 Paradise 練平花的休息點。",
+"en": "Small log hut below the Jumbo Hooded Quad #1 top station, a rest spot when practising ground tricks on Paradise.",
+"t": "poi"
+},
+{
+"id": "wx9a0t",
+"zh": "雪道邊的原木小屋。",
+"en": "Log hut beside the run.",
+"t": "poi"
+},
+{
+"id": "by2rwr",
+"zh": "Nook 旁邊的溫泉飯店。",
+"en": "Hot-spring hotel beside Nook.",
+"t": "poi"
+},
+{
+"id": "ejj3ej",
+"zh": "弧形的長條低層建築。",
+"en": "Long, low, curved building.",
+"t": "poi"
+},
+{
+"id": "sufjyw",
+"zh": "いこいの湯宿 いろは",
+"en": "Ikoino Yuyado Iroha",
+"t": "poi"
+},
+{
+"id": "9ox9z0",
+"zh": "安努普利山腳的溫泉旅館，也是接駁車終點。",
+"en": "Hot-spring inn at the foot of Annupuri and the last stop of the shuttle.",
+"t": "poi"
+},
+{
+"id": "i45xl8",
+"zh": "日式旅館外觀。",
+"en": "Looks like a Japanese inn.",
+"t": "poi"
+},
+{
+"id": "1s58c39",
+"zh": "安努普利山頂 1,308m",
+"en": "Mt. Annupuri summit 1,308 m",
+"t": "poi"
+},
+{
+"id": "1ud9z0y",
+"zh": "四個雪場圍著這座山。纜車到不了山頂，上去要走管制門，請看當天公告。",
+"en": "The four resorts surround this mountain. Lifts do not reach the summit; you must go through a controlled gate, so check the notice of the day.",
+"t": "poi"
+},
+{
+"id": "16ms19c",
+"zh": "最高的白色山頭。",
+"en": "The highest white peak.",
+"t": "poi"
+},
+{
+"id": "5zp2m6",
+"zh": "春の滝 禁區",
+"en": "Haru-no-taki, off limits",
+"t": "zone"
+},
+{
+"id": "15w9gt7",
+"zh": "湯の沢 禁區",
+"en": "Yu-no-sawa, off limits",
+"t": "zone"
+},
+{
+"id": "ea4uvi",
+"zh": "A 往安努普利",
+"en": "A to Annupuri",
+"t": "bus"
+},
+{
+"id": "17pud4i",
+"zh": "B 往花園",
+"en": "B to Hanazono",
+"t": "bus"
+},
+{
+"id": "1qdlhzk",
+"zh": "二世谷",
+"en": "Niseko",
+"t": "area"
+},
+{
+"id": "1obmj06",
+"zh": "俱知安",
+"en": "Asahigaoka",
+"t": "station"
+},
+{
+"id": "aetblv",
+"zh": "旭之丘",
+"en": "Kutchan",
+"t": "resort"
+},
+{
+"id": "18mwusu",
+"zh": "倶知安的小雪場，位置低、風比較小。",
+"en": "Small ski area in Kutchan, at low elevation with less wind.",
+"t": "note"
+},
+{
+"id": "1ex0orn",
+"zh": "就在安努普利旁邊，風大時常一起停。纜車票和四區不同。",
+"en": "Right beside Annupuri and often closed by the same wind. It uses a different lift ticket from the four areas.",
+"t": "note"
+},
+{
+"id": "y2i4hi",
+"zh": "蘭越",
+"en": "Rankoshi",
+"t": "station"
+},
+{
+"id": "11ugade",
+"zh": "留壽都",
+"en": "Rusutsu",
+"t": "resort"
+},
+{
+"id": "17iexqy",
+"zh": "喜茂別",
+"en": "Kimobetsu",
+"t": "station"
+},
+{
+"id": "1eu0ue5",
+"zh": "赤井川",
+"en": "Akaigawa",
+"t": "station"
+},
+{
+"id": "n7fa5f",
+"zh": "朝里川溫泉",
+"en": "Asarigawa Onsen",
+"t": "resort"
+},
+{
+"id": "1u52kft",
+"zh": "小樽",
+"en": "Otaru",
+"t": "station"
+},
+{
+"id": "zm0qcq",
+"zh": "札幌國際",
+"en": "Sapporo Kokusai",
+"t": "resort"
+},
+{
+"id": "1pzi6u3",
+"zh": "盤溪",
+"en": "Bankei",
+"t": "resort"
+},
+{
+"id": "1fnf0io",
+"zh": "札幌市區旁的小雪場。",
+"en": "Small ski area beside Sapporo city.",
+"t": "note"
+},
+{
+"id": "s8aisc",
+"zh": "札幌",
+"en": "Sapporo",
+"t": "station"
+},
+{
+"id": "6k49v",
+"zh": "手稻",
+"en": "Teine",
+"t": "resort"
+},
+{
+"id": "13ok655",
+"zh": "札幌・小樽",
+"en": "Sapporo and Otaru",
+"t": "area"
+},
+{
+"id": "uup7rz",
+"zh": "札幌站",
+"en": "Sapporo Station",
+"t": "start"
+},
+{
+"id": "r1q3c0",
+"zh": "小樽站",
+"en": "Otaru Station",
+"t": "start"
+},
+{
+"id": "1ud7kdh",
+"zh": "看得到海的小雪場。",
+"en": "Small ski area with a sea view.",
+"t": "note"
+},
+{
+"id": "1rasmik",
+"zh": "小樽天狗山",
+"en": "Otaru Tenguyama",
+"t": "resort"
+},
+{
+"id": "1dnou45",
+"zh": "小樽市區旁的小雪場。",
+"en": "Small ski area beside Otaru city.",
+"t": "note"
+},
+{
+"id": "19ertpk",
+"zh": "藻岩山",
+"en": "Moiwayama",
+"t": "resort"
+},
+{
+"id": "dnofq5",
+"zh": "札幌市區的小雪場。",
+"en": "Small ski area in Sapporo city.",
+"t": "note"
+},
+{
+"id": "5cahxo",
+"zh": "Mt. Racey 夕張",
+"en": "Mt. Racey Yubari",
+"t": "resort"
+},
+{
+"id": "1tqtztx",
+"zh": "2026/12/26 官方狀態：上山的纜車廂停駛，能滑的範圍比較小。",
+"en": "Official status on 2026/12/26: the gondola up the mountain is closed, so the skiable area is smaller.",
+"t": "note"
+},
+{
+"id": "1sl6h0f",
+"zh": "夕張",
+"en": "Yubari",
+"t": "station"
+},
+{
+"id": "18llc2z",
+"zh": "富良野・旭川・Tomamu",
+"en": "Furano, Asahikawa and Tomamu",
+"t": "area"
+},
+{
+"id": "hxxffq",
+"zh": "富良野",
+"en": "Furano",
+"t": "start"
+},
+{
+"id": "1pndslu",
+"zh": "旭川站",
+"en": "Asahikawa Station",
+"t": "start"
+},
+{
+"id": "f71grw",
+"zh": "幾寅",
+"en": "Ikutora",
+"t": "station"
+},
+{
+"id": "1jfm230",
+"zh": "神居",
+"en": "Kamui",
+"t": "resort"
+},
+{
+"id": "yrlp5f",
+"zh": "深川",
+"en": "Fukagawa",
+"t": "station"
+},
+{
+"id": "1784vxk",
+"zh": "新得",
+"en": "Shintoku",
+"t": "station"
+},
+{
+"id": "1wiwhsh",
+"zh": "旭岳",
+"en": "Asahidake",
+"t": "resort"
+},
+{
+"id": "vcztx8",
+"zh": "只有纜車上山，多半是沒整理的雪，要會看地形、有雪崩裝備。不適合初中級。",
+"en": "A ropeway only, mostly ungroomed snow. You must be able to read terrain and carry avalanche gear. Not for beginners or intermediates.",
+"t": "note"
+},
+{
+"id": "yf3sfe",
+"zh": "層雲峽",
+"en": "Sounkyo",
+"t": "station"
+},
+{
+"id": "1806uvx",
+"zh": "黑岳",
+"en": "Kurodake",
+"t": "resort"
+},
+{
+"id": "1id5kfl",
+"zh": "坡陡、多半是沒整理的雪。不適合初中級。",
+"en": "Steep and mostly ungroomed. Not for beginners or intermediates.",
+"t": "note"
+},
+{
+"id": "diou2o",
+"zh": "比布",
+"en": "Pippu",
+"t": "resort"
+},
+{
+"id": "reij7f",
+"zh": "和寒",
+"en": "Wassamu",
+"t": "station"
+},
+{
+"id": "1oj36iq",
+"zh": "旭川市郊的小雪場。",
+"en": "Small ski area on the edge of Asahikawa.",
+"t": "note"
+},
+{
+"id": "a6y5a9",
+"zh": "東神楽",
+"en": "Higashikagura",
+"t": "station"
+},
+{
+"id": "1lzc6dk",
+"zh": "名寄 Piyashiri",
+"en": "Nayoro Piyashiri",
+"t": "resort"
+},
+{
+"id": "eq579w",
+"zh": "名寄",
+"en": "Nayoro",
+"t": "station"
+},
+{
+"id": "uuwvsw",
+"zh": "函館",
+"en": "Hakodate",
+"t": "area"
+},
+{
+"id": "1tniefv",
+"zh": "函館站",
+"en": "Hakodate Station",
+"t": "start"
+},
+{
+"id": "w3yj9q",
+"zh": "大沼",
+"en": "Onuma",
+"t": "start"
+},
+{
+"id": "psg9k2",
+"zh": "函館七飯",
+"en": "Hakodate Nanae",
+"t": "resort"
+},
+{
+"id": "1xtpvz9",
+"zh": "Niyama 高原",
+"en": "Niyama Kogen",
+"t": "resort"
+},
+{
+"id": "cse311",
+"zh": "官網公告停業，2023-24 雪季起沒有營業。",
+"en": "The resort announced it is closed. It has not opened since the 2023-24 season.",
+"t": "note"
+},
+{
+"id": "1aq6fdp",
+"zh": "Greenpia 大沼",
+"en": "Greenpia Onuma",
+"t": "resort"
+},
+{
+"id": "tun6i9",
+"zh": "森",
+"en": "Mori",
+"t": "station"
+},
+{
+"id": "1hguq9",
+"zh": "長万部",
+"en": "Oshamambe",
+"t": "station"
+},
+{
+"id": "rp03pd",
+"zh": "人比較少，雪道整體偏寬。",
+"en": "Fewer people and generally wide runs.",
+"t": "gt"
+},
+{
+"id": "c0bsbq",
+"zh": "知恵袋回答",
+"en": "Yahoo! Chiebukuro answer",
+"t": "src"
+},
+{
+"id": "1nfeicv",
+"zh": "Noya32 在這裡練平花的影片",
+"en": "Video of Noya32 practising ground tricks here",
+"t": "src"
+},
+{
+"id": "vgmvew",
+"zh": "East、Isola 山區",
+"en": "East and Isola mountain areas",
+"t": "course"
+},
+{
+"id": "1ufh5jv",
+"zh": "中緩坡多、雪面比較不容易亂。專程來練平花的人不多。",
+"en": "Many gentle to medium slopes, and the surface stays smooth longer. Few people come here just for ground tricks.",
+"t": "gt"
+},
+{
+"id": "4503ny",
+"zh": "知恵袋回答（另一位）",
+"en": "Yahoo! Chiebukuro answer (another person)",
+"t": "src"
+},
+{
+"id": "hcqix2",
+"zh": "余市區",
+"en": "Yoichi area",
+"t": "course"
+},
+{
+"id": "1l9kvi4",
+"zh": "余市區有又寬又長的緩坡。",
+"en": "The Yoichi area has long, wide, gentle runs.",
+"t": "gt"
+},
+{
+"id": "1tezfax",
+"zh": "ASHITA10ki 部落格",
+"en": "ASHITA10ki blog",
+"t": "src"
+},
+{
+"id": "hoquvi",
+"zh": "約 6 公里初級長雪道、Olympia 區",
+"en": "Beginner run of about 6 km, Olympia zone",
+"t": "course"
+},
+{
+"id": "1ohbb10",
+"zh": "Olympia 區有夜滑。",
+"en": "The Olympia zone has night skiing.",
+"t": "gt"
+},
+{
+"id": "157osb1",
+"zh": "練平花的人多，程度也高。",
+"en": "Many people practise ground tricks here, and the level is high.",
+"t": "gt"
+},
+{
+"id": "rmtd7k",
+"zh": "高手多，雪道整體偏寬。",
+"en": "Many skilled riders and generally wide runs.",
+"t": "gt"
+},
+{
+"id": "ww2c1h",
+"zh": "SURF&SNOW 評論",
+"en": "SURF&SNOW review",
+"t": "src"
+},
+{
+"id": "1xav6sq",
+"zh": "雪面好練。",
+"en": "The snow surface is good for practice.",
+"t": "gt"
+},
+{
+"id": "k3jbu5",
+"zh": "坡度剛好，纜車快。",
+"en": "Good slope and fast lifts.",
+"t": "gt"
+},
+{
+"id": "lc1w25",
+"zh": "留壽都官方滑雪學校",
+"en": "Rusutsu official snowsports school",
+"t": "coach"
+},
+{
+"id": "1yzzt1u",
+"zh": "平花入門班：Ollie、Nollie、按壓、180、Pivot。13 歲以上，要能在中級雪道順利轉彎。每班最多 4 人，要先預約。",
+"en": "Ground-trick beginner class: ollie, nollie, press, 180, pivot. Age 13+, and you must turn comfortably on intermediate runs. Up to 4 people per class, booking required.",
+"t": "coach"
+},
+{
+"id": "y26xff",
+"zh": "有教練專長平花，預約時先說要學平花。每組最多 5 人，旺季較貴。",
+"en": "Has instructors who specialise in ground tricks; say so when booking. Up to 5 people per group. Peak season costs more.",
+"t": "coach"
+},
+{
+"id": "1ji1a1w",
+"zh": "JD 二世谷中文滑雪學校",
+"en": "JD Niseko Chinese ski school",
+"t": "coach"
+},
+{
+"id": "bcvp3e",
+"zh": "中高階課包含單板公園和平花的基礎入門。",
+"en": "Intermediate and advanced lessons include an introduction to snowboard park and ground tricks.",
+"t": "coach"
+},
+{
+"id": "1qw1x1s",
+"zh": "北海道寶島旅行社：留壽都單板私人課",
+"en": "Hokkaido Takarajima: Rusutsu private snowboard lesson",
+"t": "coach"
+},
+{
+"id": "1aq33b",
+"zh": "進階單板課，可以指定練平花、刻滑或粉雪。",
+"en": "Advanced snowboard lesson. You can ask for ground tricks, carving or powder.",
+"t": "coach"
+},
+{
+"id": "1ls5abn",
+"zh": "Tabirai：Kiroro 單板私人課",
+"en": "Tabirai: Kiroro private snowboard lesson",
+"t": "coach"
+},
+{
+"id": "h6z0h3",
+"zh": "進階單板課，可以指定練平花、刻滑或粉雪。前一天 21:00 前預約。",
+"en": "Advanced snowboard lesson. You can ask for ground tricks, carving or powder. Book by 21:00 the day before.",
+"t": "coach"
+},
+{
+"id": "1pgb3m7",
+"zh": "每組最多 4 人。留壽都和 Kiroro 沒有半天課。",
+"en": "Up to 4 people per group. No half-day lessons at Rusutsu or Kiroro.",
+"t": "coach"
+},
+{
+"id": "1r9znnk",
+"zh": "有教練持自由式和公園教學證照，要學平花請先問。",
+"en": "Some instructors hold freestyle and park teaching certificates. Ask first if you want ground tricks.",
+"t": "coach"
+},
+{
+"id": "1ar47jg",
+"zh": "另有三天公園訓練營，練跳台、箱子和桿。",
+"en": "Also runs a three-day park camp for jumps, boxes and rails.",
+"t": "coach"
+},
+{
+"id": "1ym4ot6",
+"zh": "Crazy Snow 瘋雪",
+"en": "Crazy Snow",
+"t": "coach"
+},
+{
+"id": "haf80f",
+"zh": "這是旺季價，淡季較便宜。留壽都和 Kiroro 另外加價。",
+"en": "This is the peak-season price; low season is cheaper. Rusutsu and Kiroro cost extra.",
+"t": "coach"
+},
+{
+"id": "trlusu",
+"zh": "SNOWMAN 滑雪學校",
+"en": "SNOWMAN ski school",
+"t": "coach"
+},
+{
+"id": "1rbzee5",
+"zh": "團體班只收完全初學者，12 月中到 3 月上旬不開。",
+"en": "Group classes are for complete beginners only and do not run from mid-December to early March.",
+"t": "coach"
+},
+{
+"id": "1qg9vea",
+"zh": "每組最多 6 人。",
+"en": "Up to 6 people per group.",
+"t": "coach"
+},
+{
+"id": "qc6cfs",
+"zh": "比羅夫官方滑雪學校",
+"en": "Hirafu official ski school",
+"t": "coach"
+},
+{
+"id": "18xkkcz",
+"zh": "英文只有私人課。",
+"en": "English is available for private lessons only.",
+"t": "coach"
+},
+{
+"id": "r7weak",
+"zh": "安努普利官方滑雪學校",
+"en": "Annupuri official snow school",
+"t": "coach"
+},
+{
+"id": "rp6swn",
+"zh": "Moiwa 官方滑雪學校",
+"en": "Moiwa official ski school",
+"t": "coach"
+},
+{
+"id": "je990g",
+"zh": "手稻官方滑雪學校",
+"en": "Teine official ski school",
+"t": "coach"
+},
+{
+"id": "1ha6yr9",
+"zh": "札幌國際官方滑雪學校",
+"en": "Sapporo Kokusai official ski school",
+"t": "coach"
+},
+{
+"id": "adjnu2",
+"zh": "富良野滑雪學校",
+"en": "Furano ski school",
+"t": "coach"
+},
+{
+"id": "1egf403",
+"zh": "神居合作滑雪學校名單",
+"en": "Kamui list of partner ski schools",
+"t": "coach"
+},
+{
+"id": "9o90it",
+"zh": "線上買平均便宜 5%，只收信用卡，付款後不能退。多日券要連續天數。",
+"en": "Online is about 5% cheaper on average. Credit card only, no refunds after payment. Multi-day tickets are for days in a row.",
+"t": "ticket"
+},
+{
+"id": "182hmy4",
+"zh": "安努普利＋Village",
+"en": "Annupuri + Village",
+"t": "area"
+},
+{
+"id": "109an2r",
+"zh": "比羅夫＋花園",
+"en": "Hirafu + Hanazono",
+"t": "area"
+},
+{
+"id": "z618ed",
+"zh": "町營小雪場，營業日先看官網。",
+"en": "Small town-run ski area. Check the opening days on the official site first.",
+"t": "ticket"
+},
+{
+"id": "12gv5or",
+"zh": "二世谷四區的票不能用在這裡。",
+"en": "Tickets for the four Niseko areas do not work here.",
+"t": "ticket"
+},
+{
+"id": "ofuor4",
+"zh": "線上價要先下載留壽都官方 app 才買得到，便宜很多。長者和兒童票要上傳年齡證件。買了不能退。",
+"en": "The online price is much cheaper but needs the official Rusutsu app. Senior and child tickets need a photo of an ID showing age. No refunds.",
+"t": "ticket"
+},
+{
+"id": "s3o4p1",
+"zh": "線上價是官網寫的 95 折算出來的。只能在官網或簽約網站買，其他地方買的票不能用。",
+"en": "The online price is calculated from the 5% discount on the official site. Buy only on the official site or its partner sites; tickets from elsewhere will not work.",
+"t": "ticket"
+},
+{
+"id": "omnimk",
+"zh": "下午 2 點後有 ¥4,000 的票。",
+"en": "There is a ¥4,000 ticket for after 14:00.",
+"t": "ticket"
+},
+{
+"id": "tjpsv7",
+"zh": "線上買完會收到 QR code，到場在取票機換卡。買了不能退。",
+"en": "After buying online you get a QR code. Exchange it for a card at the pickup machine. No refunds.",
+"t": "ticket"
+},
+{
+"id": "u4055s",
+"zh": "3/8 起約打 9 折。",
+"en": "About 10% off from 3/8.",
+"t": "ticket"
+},
+{
+"id": "1en7qyo",
+"zh": "滑雪的人只能搭雙人吊椅，不含纜車。3 月只有週末和假日營業。",
+"en": "Skiers and snowboarders can use only the pair lift, not the ropeway. In March it opens only on weekends and holidays.",
+"t": "ticket"
+},
+{
+"id": "17ac305",
+"zh": "這季上山的纜車廂停駛。",
+"en": "The gondola to the top is closed this season.",
+"t": "ticket"
+},
+{
+"id": "dlte7l",
+"zh": "Seibu Prince 會員免費加入，1 日券便宜 ¥1,500，同行最多 5 人一起算。線上買了不能退。",
+"en": "Seibu Prince membership is free and takes ¥1,500 off a 1-day ticket, for up to 5 people together. No refunds for online tickets.",
+"t": "ticket"
+},
+{
+"id": "euffe3",
+"zh": "官網 11/27 公告線上售票暫停，先到現場買。恢復後線上是 ¥9,200。",
+"en": "The official site announced on 11/27 that online sales are paused, so buy on site. The online price is ¥9,200 once sales restart.",
+"t": "ticket"
+},
+{
+"id": "mbqgy1",
+"zh": "下午 1 點後有 ¥5,300 的票。",
+"en": "There is a ¥5,300 ticket for after 13:00.",
+"t": "ticket"
+},
+{
+"id": "mlz6wp",
+"zh": "這是纜車來回一趟的價錢，不是 1 日券。",
+"en": "This is the price of one round trip on the ropeway, not a 1-day ticket.",
+"t": "ticket"
+},
+{
+"id": "19z8blq",
+"zh": "1 日券含纜車來回。",
+"en": "The 1-day ticket includes a round trip on the ropeway.",
+"t": "ticket"
+},
+{
+"id": "1y1rt1s",
+"zh": "1 日券附溫泉入浴券。",
+"en": "The 1-day ticket includes a hot spring bath ticket.",
+"t": "ticket"
+},
+{
+"id": "yxb8fw",
+"zh": "1 日券不能滑夜場。",
+"en": "The 1-day ticket does not cover night skiing.",
+"t": "ticket"
+},
+{
+"id": "dd8djp",
+"zh": "官網網頁沒寫票價，線上購票頁看得到。",
+"en": "The official pages do not list prices. See the online ticket page.",
+"t": "ticket"
+},
+{
+"id": "n:Ageimo",
+"zh": "揚げいも",
+"en": "fried potato",
+"ja": "あげいも",
+"t": "name"
+},
+{
+"id": "n:Alpen",
+"zh": "阿爾卑斯",
+"en": "Alps",
+"ja": "アルペン",
+"t": "name"
+},
+{
+"id": "n:Banzai",
+"zh": "萬歲",
+"en": "banzai, hurrah",
+"ja": "バンザイ",
+"t": "name"
+},
+{
+"id": "n:Beginners access",
+"zh": "初學者連通道",
+"en": "beginner access trail",
+"ja": "初心者連絡",
+"t": "name"
+},
+{
+"id": "n:Boomerang",
+"zh": "迴力鏢",
+"en": "boomerang",
+"ja": "ブーメラン",
+"t": "name"
+},
+{
+"id": "n:Boyo",
+"zh": "望洋（看海）",
+"en": "sea view",
+"ja": "望洋",
+"t": "name"
+},
+{
+"id": "n:Center",
+"zh": "中央",
+"en": "center",
+"ja": "センター",
+"t": "name"
+},
+{
+"id": "n:Challenge",
+"zh": "挑戰",
+"en": "challenge",
+"ja": "チャレンジ",
+"t": "name"
+},
+{
+"id": "n:Champion",
+"zh": "冠軍",
+"en": "champion",
+"ja": "チャンピオン",
+"t": "name"
+},
+{
+"id": "n:Colly's Folly",
+"zh": "Colly 的傻事",
+"en": "Colly's silly idea",
+"ja": "コリーズフォリー",
+"t": "name"
+},
+{
+"id": "n:Cruiser",
+"zh": "巡航",
+"en": "cruiser, relaxed ride",
+"ja": "クルーザー",
+"t": "name"
+},
+{
+"id": "n:Crystal Garden",
+"zh": "水晶花園",
+"en": "crystal garden",
+"ja": "クリスタルガーデン",
+"t": "name"
+},
+{
+"id": "n:Dabesa",
+"zh": "北海道腔「是吧」",
+"en": "\"right?\" in Hokkaido dialect",
+"ja": "だべさ",
+"t": "name"
+},
+{
+"id": "n:Don't Blink",
+"zh": "別眨眼",
+"en": "don't blink",
+"ja": "ドントブリンク",
+"t": "name"
+},
+{
+"id": "n:Dynamic",
+"zh": "動感",
+"en": "dynamic",
+"ja": "ダイナミック",
+"t": "name"
+},
+{
+"id": "n:Enchantment",
+"zh": "魔法",
+"en": "enchantment",
+"ja": "エンチャントメント",
+"t": "name"
+},
+{
+"id": "n:Family",
+"zh": "家庭",
+"en": "family",
+"ja": "ファミリー",
+"t": "name"
+},
+{
+"id": "n:Final Fling",
+"zh": "最後一搏",
+"en": "final fling, last bit of fun",
+"ja": "ファイナルフリング",
+"t": "name"
+},
+{
+"id": "n:Fukayuki-rinkan",
+"zh": "深雪林間",
+"en": "deep snow through the forest",
+"ja": "深雪林間",
+"t": "name"
+},
+{
+"id": "n:Furiko",
+"zh": "鐘擺",
+"en": "pendulum",
+"ja": "振子",
+"t": "name"
+},
+{
+"id": "n:Green",
+"zh": "綠色",
+"en": "green",
+"ja": "グリーン",
+"t": "name"
+},
+{
+"id": "n:Hinode Ski Run",
+"zh": "日出雪道",
+"en": "sunrise ski run",
+"ja": "ヒノデスキーラン",
+"t": "name"
+},
+{
+"id": "n:Holiday",
+"zh": "假日",
+"en": "holiday",
+"ja": "ホリデー",
+"t": "name"
+},
+{
+"id": "n:Jagaimo",
+"zh": "馬鈴薯",
+"en": "potato",
+"ja": "じゃがいも",
+"t": "name"
+},
+{
+"id": "n:Joppin",
+"zh": "門鎖（北海道腔）",
+"en": "door lock in Hokkaido dialect",
+"ja": "じょっぴん",
+"t": "name"
+},
+{
+"id": "n:Juicy Fruit",
+"zh": "多汁水果",
+"en": "juicy fruit",
+"ja": "ジューシーフルーツ",
+"t": "name"
+},
+{
+"id": "n:Jumbo",
+"zh": "巨大",
+"en": "jumbo, huge",
+"ja": "ジャンボ",
+"t": "name"
+},
+{
+"id": "n:Junior",
+"zh": "少年",
+"en": "junior",
+"ja": "ジュニア",
+"t": "name"
+},
+{
+"id": "n:Junkyard",
+"zh": "廢車場",
+"en": "junkyard",
+"ja": "ジャンクヤード",
+"t": "name"
+},
+{
+"id": "n:King area access pass",
+"zh": "King 區連通道",
+"en": "King area access trail",
+"ja": "キングエリア連絡",
+"t": "name"
+},
+{
+"id": "n:Kogen",
+"zh": "高原",
+"en": "highland",
+"ja": "高原",
+"t": "name"
+},
+{
+"id": "n:Koguma",
+"zh": "小熊",
+"en": "little bear",
+"ja": "こぐま",
+"t": "name"
+},
+{
+"id": "n:Kokutai",
+"zh": "國民體育大會",
+"en": "national sports festival",
+"ja": "国体",
+"t": "name"
+},
+{
+"id": "n:Konayuki",
+"zh": "粉雪",
+"en": "powder snow",
+"ja": "粉雪",
+"t": "name"
+},
+{
+"id": "n:Konbu",
+"zh": "昆布",
+"en": "kelp",
+"ja": "昆布",
+"t": "name"
+},
+{
+"id": "n:Large",
+"zh": "大型",
+"en": "large",
+"ja": "ラージ",
+"t": "name"
+},
+{
+"id": "n:Legend of Shinya",
+"zh": "Shinya 傳說",
+"en": "legend of Shinya",
+"ja": "レジェンドオブシンヤ",
+"t": "name"
+},
+{
+"id": "n:Make Sense",
+"zh": "有道理",
+"en": "makes sense",
+"ja": "メイクセンス",
+"t": "name"
+},
+{
+"id": "n:Mango Salad",
+"zh": "芒果沙拉",
+"en": "mango salad",
+"ja": "マンゴーサラダ",
+"t": "name"
+},
+{
+"id": "n:Merchen",
+"zh": "童話",
+"en": "fairy tale",
+"ja": "メルヘン",
+"t": "name"
+},
+{
+"id": "n:Miharashi",
+"zh": "展望",
+"en": "scenic view",
+"ja": "見晴",
+"t": "name"
+},
+{
+"id": "n:Misoshiru",
+"zh": "味噌湯",
+"en": "miso soup",
+"ja": "みそしる",
+"t": "name"
+},
+{
+"id": "n:Namara",
+"zh": "超級（北海道腔）",
+"en": "\"very\" in Hokkaido dialect",
+"ja": "なまら",
+"t": "name"
+},
+{
+"id": "n:Nekko no Kabe",
+"zh": "樹根之牆",
+"en": "wall of tree roots",
+"ja": "ネッコの壁",
+"t": "name"
+},
+{
+"id": "n:Next Stage",
+"zh": "下一階段",
+"en": "next stage",
+"ja": "ネクストステージ",
+"t": "name"
+},
+{
+"id": "n:Ni-kabe",
+"zh": "第二面牆",
+"en": "second wall",
+"ja": "二壁",
+"t": "name"
+},
+{
+"id": "n:Onsenzawa",
+"zh": "溫泉澤",
+"en": "hot-spring stream",
+"ja": "温泉沢",
+"t": "name"
+},
+{
+"id": "n:Panorama",
+"zh": "全景",
+"en": "panorama",
+"ja": "パノラマ",
+"t": "name"
+},
+{
+"id": "n:Paradise",
+"zh": "天堂",
+"en": "paradise",
+"ja": "パラダイス",
+"t": "name"
+},
+{
+"id": "n:Parallel",
+"zh": "平行",
+"en": "parallel",
+"ja": "パラレル",
+"t": "name"
+},
+{
+"id": "n:Pure Magic",
+"zh": "純粹魔法",
+"en": "pure magic",
+"ja": "ピュアマジック",
+"t": "name"
+},
+{
+"id": "n:Renraku",
+"zh": "連絡",
+"en": "connecting trail",
+"ja": "連絡",
+"t": "name"
+},
+{
+"id": "n:Rinkan",
+"zh": "林間",
+"en": "through the forest",
+"ja": "林間",
+"t": "name"
+},
+{
+"id": "n:Ritz Ski Run",
+"zh": "麗思雪道",
+"en": "Ritz ski run",
+"ja": "リッツスキーラン",
+"t": "name"
+},
+{
+"id": "n:S-ji",
+"zh": "S 形",
+"en": "S-shaped",
+"ja": "S字",
+"t": "name"
+},
+{
+"id": "n:Sennoki",
+"zh": "刺楸樹",
+"en": "castor aralia tree",
+"ja": "センノキ",
+"t": "name"
+},
+{
+"id": "n:Setsuzoku",
+"zh": "銜接",
+"en": "link trail",
+"ja": "接続",
+"t": "name"
+},
+{
+"id": "n:Shaky Knees",
+"zh": "膝蓋發抖",
+"en": "shaky knees",
+"ja": "シェイキーニーズ",
+"t": "name"
+},
+{
+"id": "n:Shirakaba",
+"zh": "白樺",
+"en": "white birch",
+"ja": "白樺",
+"t": "name"
+},
+{
+"id": "n:Silver",
+"zh": "銀色",
+"en": "silver",
+"ja": "シルバー",
+"t": "name"
+},
+{
+"id": "n:Silver Dream",
+"zh": "銀色之夢",
+"en": "silver dream",
+"ja": "シルバードリーム",
+"t": "name"
+},
+{
+"id": "n:Snorkel",
+"zh": "呼吸管",
+"en": "snorkel",
+"ja": "シュノーケル",
+"t": "name"
+},
+{
+"id": "n:Stairway to Heaven",
+"zh": "天堂階梯",
+"en": "stairway to heaven",
+"ja": "ステアウェイトゥヘブン",
+"t": "name"
+},
+{
+"id": "n:Stomping Ground",
+"zh": "老地方",
+"en": "favourite spot",
+"ja": "ストンピンググラウンド",
+"t": "name"
+},
+{
+"id": "n:Super",
+"zh": "超級",
+"en": "super",
+"ja": "スーパー",
+"t": "name"
+},
+{
+"id": "n:Superstition",
+"zh": "迷信",
+"en": "superstition",
+"ja": "スーパースティション",
+"t": "name"
+},
+{
+"id": "n:Ukairo",
+"zh": "迂迴路",
+"en": "detour",
+"ja": "迂回路",
+"t": "name"
+},
+{
+"id": "n:Unforgettable",
+"zh": "難忘",
+"en": "unforgettable",
+"ja": "アンフォゲッタブル",
+"t": "name"
+},
+{
+"id": "n:Utopia",
+"zh": "烏托邦",
+"en": "utopia",
+"ja": "ユートピア",
+"t": "name"
+},
+{
+"id": "n:Wonderland",
+"zh": "仙境",
+"en": "wonderland",
+"ja": "ワンダーランド",
+"t": "name"
+},
+{
+"id": "n:Yard Sale",
+"zh": "散落一地",
+"en": "yard sale, a fall that scatters your gear",
+"ja": "ヤードセール",
+"t": "name"
+},
+{
+"id": "n:Youtei Sunset",
+"zh": "羊蹄夕陽",
+"en": "Mt. Yotei sunset",
+"ja": "羊蹄サンセット",
+"t": "name"
+},
+{
+"id": "n:Zangi",
+"zh": "北海道炸雞",
+"en": "Hokkaido fried chicken",
+"ja": "ザンギ",
+"t": "name"
+},
+{
+"id": "n:Ace Family Quad",
+"zh": "Ace 家庭四人吊椅",
+"en": "Ace Family 4-seat chairlift",
+"ja": "エースファミリークワッド",
+"t": "name"
+},
+{
+"id": "n:King Holiday Pair",
+"zh": "King 假日雙人吊椅",
+"en": "King Holiday 2-seat chairlift",
+"ja": "キングホリデーペア",
+"t": "name"
+},
+{
+"id": "n:Ace Gondola",
+"zh": "Ace 車廂纜車",
+"en": "Ace gondola",
+"ja": "エースゴンドラ",
+"t": "name"
+},
+{
+"id": "n:Ace Quad #3",
+"zh": "Ace 第 3 四人吊椅",
+"en": "Ace 4-seat chairlift no. 3",
+"ja": "エース第3クワッド",
+"t": "name"
+},
+{
+"id": "n:Ace Pair #4",
+"zh": "Ace 第 4 雙人吊椅",
+"en": "Ace 2-seat chairlift no. 4",
+"ja": "エース第4ペア",
+"t": "name"
+},
+{
+"id": "n:Wonderland Chair A",
+"zh": "仙境吊椅 A",
+"en": "Wonderland chairlift A",
+"ja": "ワンダーランドチェアA",
+"t": "name"
+},
+{
+"id": "n:King Single #4",
+"zh": "King 第 4 單人吊椅",
+"en": "King 1-seat chairlift no. 4",
+"ja": "キング第4シングル",
+"t": "name"
+},
+{
+"id": "n:Hanazono Hooded Quad #3",
+"zh": "花園第 3 有罩四人吊椅",
+"en": "Hanazono covered 4-seat chairlift no. 3",
+"ja": "花園第3フード付クワッド",
+"t": "name"
+},
+{
+"id": "n:Hanazono Quad #2",
+"zh": "花園第 2 四人吊椅",
+"en": "Hanazono 4-seat chairlift no. 2",
+"ja": "花園第2クワッド",
+"t": "name"
+},
+{
+"id": "n:Hanazono Hooded #1",
+"zh": "花園第 1 有罩吊椅",
+"en": "Hanazono covered chairlift no. 1",
+"ja": "花園第1フード付リフト",
+"t": "name"
+},
+{
+"id": "n:King Sixpack #3",
+"zh": "King 第 3 六人吊椅",
+"en": "King 6-seat chairlift no. 3",
+"ja": "キング第3シックスパック",
+"t": "name"
+},
+{
+"id": "n:Swinging Monkey",
+"zh": "盪來盪去的猴子",
+"en": "swinging monkey",
+"ja": "スウィンギングモンキー",
+"t": "name"
+},
+{
+"id": "n:Niseko Gondola",
+"zh": "二世谷車廂纜車",
+"en": "Niseko gondola",
+"ja": "ニセコゴンドラ",
+"t": "name"
+},
+{
+"id": "n:Jumbo Hooded Quad #1",
+"zh": "Jumbo 第 1 有罩四人吊椅",
+"en": "Jumbo covered 4-seat chairlift no. 1",
+"ja": "ジャンボ第1フード付クワッド",
+"t": "name"
+},
+{
+"id": "n:Country Road Chair",
+"zh": "鄉村路吊椅",
+"en": "Country Road chairlift",
+"ja": "カントリーロードチェア",
+"t": "name"
+},
+{
+"id": "n:Jumbo Pair #4",
+"zh": "Jumbo 第 4 雙人吊椅",
+"en": "Jumbo 2-seat chairlift no. 4",
+"ja": "ジャンボ第4ペア",
+"t": "name"
+},
+{
+"id": "n:Shin Mori-no Gondola",
+"zh": "新森林車廂纜車",
+"en": "new forest gondola",
+"ja": "新森のゴンドラ",
+"t": "name"
+},
+{
+"id": "n:King Gondola",
+"zh": "King 車廂纜車",
+"en": "King gondola",
+"ja": "キングゴンドラ",
+"t": "name"
+},
+{
+"id": "n:Community Chair",
+"zh": "社區吊椅",
+"en": "Community chairlift",
+"ja": "コミュニティチェア",
+"t": "name"
+},
+{
+"id": "n:Wonderland Chair B",
+"zh": "仙境吊椅 B",
+"en": "Wonderland chairlift B",
+"ja": "ワンダーランドチェアB",
+"t": "name"
+},
+{
+"id": "n:Jumbo Pair #3",
+"zh": "Jumbo 第 3 雙人吊椅",
+"en": "Jumbo 2-seat chairlift no. 3",
+"ja": "ジャンボ第3ペア",
+"t": "name"
+},
+{
+"id": "n:Annupuri Gondola",
+"zh": "安努普利車廂纜車",
+"en": "Annupuri gondola",
+"ja": "アンヌプリゴンドラ",
+"t": "name"
+},
+{
+"id": "n:Jumbo Pair #2",
+"zh": "Jumbo 第 2 雙人吊椅",
+"en": "Jumbo 2-seat chairlift no. 2",
+"ja": "ジャンボ第2ペア",
+"t": "name"
+},
+{
+"id": "n:Banzai Chair",
+"zh": "萬歲吊椅",
+"en": "Banzai chairlift",
+"ja": "バンザイチェア",
+"t": "name"
+},
+{
+"id": "n:Dream Quad #1",
+"zh": "夢想第 1 四人吊椅",
+"en": "Dream 4-seat chairlift no. 1",
+"ja": "ドリーム第1クワッド",
+"t": "name"
+},
+{
+"id": "n:Village Express",
+"zh": "Village 快速吊椅",
+"en": "Village express chairlift",
+"ja": "ビレッジエクスプレス",
+"t": "name"
+},
+{
+"id": "n:Upper Village Gondola",
+"zh": "上 Village 車廂纜車",
+"en": "Upper Village gondola",
+"ja": "アッパービレッジゴンドラ",
+"t": "name"
+},
+{
+"id": "n:Symphony Gondola",
+"zh": "交響曲車廂纜車",
+"en": "Symphony gondola",
+"ja": "シンフォニーゴンドラ",
+"t": "name"
+}
+]

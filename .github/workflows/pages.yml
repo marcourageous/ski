@@ -1,0 +1,53 @@
+# Every pull request is built and tested. Merging to main publishes the site.
+name: site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: npm ci && pip install -q -r requirements.txt
+      - run: npm run build
+      - run: npm test -- all
+      - name: Add the public statistics key
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          STATS_KEY: ${{ vars.STATS_KEY }}
+        run: npm run build
+      - run: cp -r ground-tricks dist/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+          retention-days: 14
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
