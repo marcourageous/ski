@@ -1,31 +1,71 @@
-# Backup reader for the lift status of Hokkaido resorts. The app only uses it when the main copy is old.
+# Reads the lift status of 22 resorts every 5 minutes and stores it on the "status" branch as one commit.
+# Each run starts the next one. The "status-timer" environment holds it for 4 minutes without using a machine.
+# The schedule only restarts the chain, in the morning or after a failure.
 name: lift status
 on:
   workflow_dispatch:
   schedule:
-    # 06:00-21:59 Japan time
-    - cron: "4,14,24,34,44,54 21-23 * * *"
-    - cron: "4,14,24,34,44,54 0-12 * * *"
+    # 06:07-21:37 Japan time, November to May
+    - cron: "7,37 21-23 * 1-5,10-12 *"
+    - cron: "7,37 0-12 * 1-5,11,12 *"
+    # GitHub turns schedules off after 60 quiet days. This keeps them on through the summer.
+    - cron: "0 3 1 * *"
 permissions:
   contents: write
-concurrency:
-  group: status
-  cancel-in-progress: true
+  actions: write
+  issues: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
 jobs:
-  read:
+  plan:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      open: ${{ steps.p.outputs.open }}
+    steps:
+      - id: p
+        run: |
+          gh workflow enable status.yml || true
+          hour=$((10#$(TZ=Asia/Tokyo date +%H))); month=$((10#$(TZ=Asia/Tokyo date +%m))); open=true
+          if [ "$hour" -lt 6 ] || [ "$hour" -ge 22 ]; then open=false; fi
+          if [ "$month" -ge 6 ] && [ "$month" -le 10 ]; then open=false; fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$open" = true ]; then
+            for s in waiting in_progress queued pending; do
+              n=$(gh api "repos/$GH_REPO/actions/workflows/status.yml/runs?status=$s&per_page=20" --jq "[.workflow_runs[]|select(.id!=$GITHUB_RUN_ID)]|length")
+              if [ "$n" -gt 0 ]; then open=false; echo "The chain is already running."; fi
+            done
+          fi
+          echo "open=$open" | tee -a "$GITHUB_OUTPUT"
+  read:
+    needs: plan
+    if: needs.plan.outputs.open == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: status-timer
+    concurrency: status-read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: |
+      - name: Read the resorts
+        run: |
           mkdir out
-          curl -sf https://raw.githubusercontent.com/${{ github.repository }}/status/status.js -o out/status.js || true
+          if git fetch -q --depth 1 origin status; then git show FETCH_HEAD:status.js > out/status.js; fi
           node collector/collect.mjs out
-          cd out
+      - name: Save
+        working-directory: out
+        run: |
           git init -q -b status
           git add status.js
-          git -c user.name=Jarvis -c user.email=jarvis@users.noreply.github.com commit -q -m "status"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" status
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "status"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO.git" status
+      - name: Open an issue when a resort cannot be read all day
+        run: node collector/unread.mjs out/status.js
+      - name: Start the next run
+        if: always()
+        run: |
+          # Without the timer this would loop with no pause, so stop. See CONTRIBUTING.md.
+          n=$(gh api "repos/$GH_REPO/environments/status-timer" --jq '[.protection_rules[]?|select(.type=="wait_timer" and .wait_timer>0)]|length')
+          if [ "$n" -gt 0 ]; then gh workflow run status.yml --ref "$GITHUB_REF_NAME"; else echo "::warning::Add a wait timer to the status-timer environment."; fi

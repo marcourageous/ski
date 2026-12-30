@@ -1,0 +1,13 @@
+name: 功能壞掉 / Bug
+description: 按了沒反應、畫面跑掉、路線怪怪的 / Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: 發生什麼事、怎麼重現 / What happened and how to repeat it }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: 手機和瀏覽器 / Phone and browser }
+  - type: markdown
+    attributes: { value: "截圖前請先遮住你的位置和住處。 / Hide your location and address in screenshots." }

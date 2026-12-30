@@ -1,0 +1,101 @@
+Ageimo|揚げいも|fried potato|あげいも
+Alpen|阿爾卑斯|Alps|アルペン
+Banzai|萬歲|banzai, hurrah|バンザイ
+Beginners access|初學者連通道|beginner access trail|初心者連絡
+Boomerang|迴力鏢|boomerang|ブーメラン
+Boyo|望洋（看海）|sea view|望洋
+Center|中央|center|センター
+Challenge|挑戰|challenge|チャレンジ
+Champion|冠軍|champion|チャンピオン
+Colly's Folly|Colly 的傻事|Colly's silly idea|コリーズフォリー
+Cruiser|巡航|cruiser, relaxed ride|クルーザー
+Crystal Garden|水晶花園|crystal garden|クリスタルガーデン
+Dabesa|北海道腔「是吧」|"right?" in Hokkaido dialect|だべさ
+Don't Blink|別眨眼|don't blink|ドントブリンク
+Dynamic|動感|dynamic|ダイナミック
+Enchantment|魔法|enchantment|エンチャントメント
+Family|家庭|family|ファミリー
+Final Fling|最後一搏|final fling, last bit of fun|ファイナルフリング
+Fukayuki-rinkan|深雪林間|deep snow through the forest|深雪林間
+Furiko|鐘擺|pendulum|振子
+Green|綠色|green|グリーン
+Hinode Ski Run|日出雪道|sunrise ski run|ヒノデスキーラン
+Holiday|假日|holiday|ホリデー
+Jagaimo|馬鈴薯|potato|じゃがいも
+Joppin|門鎖（北海道腔）|door lock in Hokkaido dialect|じょっぴん
+Juicy Fruit|多汁水果|juicy fruit|ジューシーフルーツ
+Jumbo|巨大|jumbo, huge|ジャンボ
+Junior|少年|junior|ジュニア
+Junkyard|廢車場|junkyard|ジャンクヤード
+King area access pass|King 區連通道|King area access trail|キングエリア連絡
+Kogen|高原|highland|高原
+Koguma|小熊|little bear|こぐま
+Kokutai|國民體育大會|national sports festival|国体
+Konayuki|粉雪|powder snow|粉雪
+Konbu|昆布|kelp|昆布
+Large|大型|large|ラージ
+Legend of Shinya|Shinya 傳說|legend of Shinya|レジェンドオブシンヤ
+Make Sense|有道理|makes sense|メイクセンス
+Mango Salad|芒果沙拉|mango salad|マンゴーサラダ
+Merchen|童話|fairy tale|メルヘン
+Miharashi|展望|scenic view|見晴
+Misoshiru|味噌湯|miso soup|みそしる
+Namara|超級（北海道腔）|"very" in Hokkaido dialect|なまら
+Nekko no Kabe|樹根之牆|wall of tree roots|ネッコの壁
+Next Stage|下一階段|next stage|ネクストステージ
+Ni-kabe|第二面牆|second wall|二壁
+Onsenzawa|溫泉澤|hot-spring stream|温泉沢
+Panorama|全景|panorama|パノラマ
+Paradise|天堂|paradise|パラダイス
+Parallel|平行|parallel|パラレル
+Pure Magic|純粹魔法|pure magic|ピュアマジック
+Renraku|連絡|connecting trail|連絡
+Rinkan|林間|through the forest|林間
+Ritz Ski Run|麗思雪道|Ritz ski run|リッツスキーラン
+S-ji|S 形|S-shaped|S字
+Sennoki|刺楸樹|castor aralia tree|センノキ
+Setsuzoku|銜接|link trail|接続
+Shaky Knees|膝蓋發抖|shaky knees|シェイキーニーズ
+Shirakaba|白樺|white birch|白樺
+Silver|銀色|silver|シルバー
+Silver Dream|銀色之夢|silver dream|シルバードリーム
+Snorkel|呼吸管|snorkel|シュノーケル
+Stairway to Heaven|天堂階梯|stairway to heaven|ステアウェイトゥヘブン
+Stomping Ground|老地方|favourite spot|ストンピンググラウンド
+Super|超級|super|スーパー
+Superstition|迷信|superstition|スーパースティション
+Ukairo|迂迴路|detour|迂回路
+Unforgettable|難忘|unforgettable|アンフォゲッタブル
+Utopia|烏托邦|utopia|ユートピア
+Wonderland|仙境|wonderland|ワンダーランド
+Yard Sale|散落一地|yard sale, a fall that scatters your gear|ヤードセール
+Youtei Sunset|羊蹄夕陽|Mt. Yotei sunset|羊蹄サンセット
+Zangi|北海道炸雞|Hokkaido fried chicken|ザンギ
+Ace Family Quad|Ace 家庭四人吊椅|Ace Family 4-seat chairlift|エースファミリークワッド
+King Holiday Pair|King 假日雙人吊椅|King Holiday 2-seat chairlift|キングホリデーペア
+Ace Gondola|Ace 車廂纜車|Ace gondola|エースゴンドラ
+Ace Quad #3|Ace 第 3 四人吊椅|Ace 4-seat chairlift no. 3|エース第3クワッド
+Ace Pair #4|Ace 第 4 雙人吊椅|Ace 2-seat chairlift no. 4|エース第4ペア
+Wonderland Chair A|仙境吊椅 A|Wonderland chairlift A|ワンダーランドチェアA
+King Single #4|King 第 4 單人吊椅|King 1-seat chairlift no. 4|キング第4シングル
+Hanazono Hooded Quad #3|花園第 3 有罩四人吊椅|Hanazono covered 4-seat chairlift no. 3|花園第3フード付クワッド
+Hanazono Quad #2|花園第 2 四人吊椅|Hanazono 4-seat chairlift no. 2|花園第2クワッド
+Hanazono Hooded #1|花園第 1 有罩吊椅|Hanazono covered chairlift no. 1|花園第1フード付リフト
+King Sixpack #3|King 第 3 六人吊椅|King 6-seat chairlift no. 3|キング第3シックスパック
+Swinging Monkey|盪來盪去的猴子|swinging monkey|スウィンギングモンキー
+Niseko Gondola|二世谷車廂纜車|Niseko gondola|ニセコゴンドラ
+Jumbo Hooded Quad #1|Jumbo 第 1 有罩四人吊椅|Jumbo covered 4-seat chairlift no. 1|ジャンボ第1フード付クワッド
+Country Road Chair|鄉村路吊椅|Country Road chairlift|カントリーロードチェア
+Jumbo Pair #4|Jumbo 第 4 雙人吊椅|Jumbo 2-seat chairlift no. 4|ジャンボ第4ペア
+Shin Mori-no Gondola|新森林車廂纜車|new forest gondola|新森のゴンドラ
+King Gondola|King 車廂纜車|King gondola|キングゴンドラ
+Community Chair|社區吊椅|Community chairlift|コミュニティチェア
+Wonderland Chair B|仙境吊椅 B|Wonderland chairlift B|ワンダーランドチェアB
+Jumbo Pair #3|Jumbo 第 3 雙人吊椅|Jumbo 2-seat chairlift no. 3|ジャンボ第3ペア
+Annupuri Gondola|安努普利車廂纜車|Annupuri gondola|アンヌプリゴンドラ
+Jumbo Pair #2|Jumbo 第 2 雙人吊椅|Jumbo 2-seat chairlift no. 2|ジャンボ第2ペア
+Banzai Chair|萬歲吊椅|Banzai chairlift|バンザイチェア
+Dream Quad #1|夢想第 1 四人吊椅|Dream 4-seat chairlift no. 1|ドリーム第1クワッド
+Village Express|Village 快速吊椅|Village express chairlift|ビレッジエクスプレス
+Upper Village Gondola|上 Village 車廂纜車|Upper Village gondola|アッパービレッジゴンドラ
+Symphony Gondola|交響曲車廂纜車|Symphony gondola|シンフォニーゴンドラ

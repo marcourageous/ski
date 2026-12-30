@@ -1,0 +1,38 @@
+[
+{"id":"yotei","n":"二世谷","b":[["hf", "比羅夫"]],"r":[
+{"k": "ns", "n": "二世谷四區", "p": [42.862, 140.68], "m": {"hf": 0}, "u": "https://www.niseko.ne.jp/en/niseko-lift-status/", "j": ["16217", "俱知安", 8], "jo": "016000"},
+{"k": "as", "n": "旭之丘", "p": [42.9008, 140.7312], "m": {"hf": 20}, "u": "https://www.town.kutchan.hokkaido.jp/culture-sports/sports-shisetsu/asahigaoka-ski/", "sm": 1, "se": ["2026-12-25", "2027-03-07"], "nt": "倶知安的小雪場，位置低、風比較小。", "en": "Asahigaoka", "j": ["16217", "俱知安", 2], "jo": "016000", "nb": 1},
+{"k": "mo", "n": "Moiwa", "p": [42.8554, 140.6314], "m": {"hf": 25}, "u": "https://niseko-moiwa.jp/", "nt": "就在安努普利旁邊，風大時常一起停。纜車票和四區不同。", "en": "Niseko Moiwa", "j": ["16206", "蘭越", 9], "jo": "016000"},
+{"k": "ru", "n": "留壽都", "p": [42.7309, 140.9196], "m": {"hf": 55}, "u": "https://rusutsu.com/en/lift-and-trail-status/", "en": "Rusutsu", "j": ["16286", "喜茂別", 7], "jo": "016000"},
+{"k": "ki", "n": "Kiroro", "p": [43.077, 140.985], "m": {"hf": 65}, "u": "https://www.kiroro.co.jp/", "bu": "https://www.kiroro.co.jp/dashboard/", "y": 392, "j": ["16126", "赤井川", 13], "jo": "016000"},
+{"k": "ar", "n": "朝里川溫泉", "p": [43.1384, 141.0292], "m": {"hf": 95}, "u": "https://asari-ski.com/", "en": "Asari", "j": ["16091", "小樽", 5], "jo": "016000"},
+{"k": "ko", "n": "札幌國際", "p": [43.073, 141.0702], "m": {"hf": 100}, "u": "https://www.sapporo-kokusai.jp/slopes/", "se": ["2026-11-20", "2027-05-05"], "en": "Sapporo Kokusai", "j": ["16091", "小樽", 13], "jo": "016000"},
+{"k": "ba", "n": "盤溪", "p": [43.027, 141.2772], "m": {"hf": 115}, "u": "https://www.bankei.co.jp/", "sm": 1, "y": 404, "nt": "札幌市區旁的小雪場。", "en": "Bankei", "j": ["14163", "札幌", 6], "jo": "016000"},
+{"k": "te", "n": "手稻", "p": [43.0866, 141.2042], "m": {"hf": 115}, "u": "https://sapporo-teine.com/snow/gelande-report", "en": "Sapporo Teine", "j": ["14163", "札幌", 11], "jo": "016000"}]},
+{"id":"sapporo","n":"札幌・小樽","b":[["sp", "札幌站"], ["ot", "小樽站"]],"r":[
+{"k": "te", "n": "手稻", "p": [43.0866, 141.2042], "m": {"sp": 35, "ot": 40}, "u": "https://sapporo-teine.com/snow/gelande-report", "en": "Sapporo Teine", "j": ["14163", "札幌", 11], "jo": "016000"},
+{"k": "ko", "n": "札幌國際", "p": [43.073, 141.0702], "m": {"sp": 65, "ot": 40}, "u": "https://www.sapporo-kokusai.jp/slopes/", "se": ["2026-11-20", "2027-05-05"], "en": "Sapporo Kokusai", "j": ["16091", "小樽", 13], "jo": "016000"},
+{"k": "ki", "n": "Kiroro", "p": [43.077, 140.985], "m": {"sp": 65, "ot": 30}, "u": "https://www.kiroro.co.jp/", "bu": "https://www.kiroro.co.jp/dashboard/", "y": 392, "j": ["16126", "赤井川", 13], "jo": "016000"},
+{"k": "ar", "n": "朝里川溫泉", "p": [43.1384, 141.0292], "m": {"sp": 60, "ot": 20}, "u": "https://asari-ski.com/", "en": "Asari", "j": ["16091", "小樽", 5], "jo": "016000"},
+{"k": "ba", "n": "盤溪", "p": [43.027, 141.2772], "m": {"sp": 20, "ot": 45}, "u": "https://www.bankei.co.jp/", "sm": 1, "y": 404, "nt": "札幌市區旁的小雪場。", "en": "Bankei", "j": ["14163", "札幌", 6], "jo": "016000"},
+{"k": "on", "n": "Onze", "p": [43.1439, 141.1277], "m": {"sp": 30, "ot": 20}, "u": "https://onze.jp/", "sm": 1, "nt": "看得到海的小雪場。", "en": "Snow Cruise Onze", "j": ["16091", "小樽", 10], "jo": "016000"},
+{"k": "tg", "n": "小樽天狗山", "p": [43.1736, 140.9713], "m": {"sp": 50, "ot": 5}, "u": "https://tenguyama.ckk.chuo-bus.co.jp/", "sm": 1, "nt": "小樽市區旁的小雪場。", "en": "Tenguyama", "j": ["16091", "小樽", 4], "jo": "016000"},
+{"k": "mw", "n": "藻岩山", "p": [43.0156, 141.3271], "m": {"sp": 20, "ot": 55}, "u": "https://sapporo-moiwa.jp/skiareainformation/", "sm": 1, "nt": "札幌市區的小雪場。", "en": "Sapporo Moiwayama", "j": ["14163", "札幌", 5], "jo": "016000"},
+{"k": "ra", "n": "Mt. Racey 夕張", "p": [43.0463, 141.9796], "m": {"sp": 75, "ot": 110}, "u": "https://yubari-resort.co.jp/weather_traffic/", "y": 396, "lt": 1, "nt": "2026/12/26 官方狀態：上山的纜車廂停駛，能滑的範圍比較小。", "en": "Mount Racey", "j": ["15442", "夕張", 2], "jo": "016000"},
+{"k": "ru", "n": "留壽都", "p": [42.7309, 140.9196], "m": {"sp": 85, "ot": 95}, "u": "https://rusutsu.com/en/lift-and-trail-status/", "en": "Rusutsu", "j": ["16286", "喜茂別", 7], "jo": "016000"},
+{"k": "ns", "n": "二世谷四區", "p": [42.862, 140.68], "m": {"sp": 105, "ot": 75}, "u": "https://www.niseko.ne.jp/en/niseko-lift-status/", "j": ["16217", "俱知安", 8], "jo": "016000"}]},
+{"id":"central","n":"富良野・旭川・Tomamu","b":[["fu", "富良野"], ["as", "旭川站"], ["to", "Tomamu"]],"r":[
+{"k": "fu", "n": "富良野", "p": [43.3327, 142.3394], "m": {"fu": 10, "as": 80, "to": 85}, "u": "https://www.princehotels.co.jp/ski/furano/winter/", "se": ["2026-11-28", "2027-05-05"], "en": "Furano", "j": ["12626", "富良野", 5], "jo": "012000", "bu": "https://furapuri.com/ski/"},
+{"k": "tm", "n": "Tomamu", "p": [43.0701, 142.6183], "m": {"fu": 80, "as": 150, "to": 15}, "u": "https://www.snowtomamu.jp/winter/ski/ski-slope/condition/", "en": "Hoshino Tomamu", "j": ["12691", "幾寅", 12], "jo": "012000"},
+{"k": "km", "n": "神居", "p": [43.7009, 142.199], "m": {"fu": 70, "as": 40, "to": 145}, "u": "https://www.kamui-skilinks.com/today/", "se": ["2026-12-12", "2027-03-31"], "en": "Kamui Ski Links", "j": ["15161", "深川", 10], "jo": "012000"},
+{"k": "sa", "n": "Sahoro", "p": [43.1761, 142.7957], "m": {"fu": 65, "as": 140, "to": 50}, "u": "https://sahoro-resort.com/winter/ski", "y": 381, "j": ["20356", "新得", 12], "jo": "014030"},
+{"k": "ad", "n": "旭岳", "p": [43.6565, 142.8127], "m": {"fu": 85, "as": 85, "to": 160}, "u": "https://asahidake.hokkaido.jp/ja/", "ex": 1, "nt": "只有纜車上山，多半是沒整理的雪，要會看地形、有雪崩裝備。不適合初中級。", "en": "Asahidake", "j": ["12471", "層雲峽", 14], "jo": "012000"},
+{"k": "kd", "n": "黑岳", "p": [43.7064, 142.9327], "m": {"fu": 140, "as": 85, "to": 170}, "u": "https://www.rinyu.co.jp/kurodake/", "ex": 1, "se": ["2026-12-01", "2027-05-05"], "nt": "坡陡、多半是沒整理的雪。不適合初中級。", "en": "Kurodake", "j": ["12471", "層雲峽", 5], "jo": "012000"},
+{"k": "pp", "n": "比布", "p": [43.934, 142.5015], "m": {"fu": 105, "as": 45, "to": 185}, "u": "https://pippu.ski/", "sm": 1, "en": "Pippu", "j": ["12301", "和寒", 13], "jo": "012000"},
+{"k": "cm", "n": "Canmore", "p": [43.7309, 142.5408], "m": {"fu": 70, "as": 35, "to": 145}, "u": "https://www.canmore-ski.jp/", "sm": 1, "nt": "旭川市郊的小雪場。", "j": ["12501", "東神楽", 10], "jo": "012000", "nb": 1},
+{"k": "ny", "n": "名寄 Piyashiri", "p": [44.4089, 142.5139], "m": {"fu": 190, "as": 130, "to": 265}, "u": "https://www.nayoro.co.jp/piyashiri/", "en": "Nayoro Piyashiri", "j": ["12181", "名寄", 6], "jo": "012000"}]},
+{"id":"donan","n":"函館","b":[["hk", "函館站"], ["on", "大沼"]],"r":[
+{"k": "nn", "n": "函館七飯", "p": [41.9731, 140.7571], "m": {"hk": 45, "on": 15}, "u": "https://hakodate-nanae.jp/gelande/", "se": ["2026-12-12", "2027-03-31"], "en": "Hakodate Nanae", "j": ["23191", "大沼", 4], "jo": "017000"},
+{"k": "nv", "n": "Niyama 高原", "p": [41.9366, 140.6291], "m": {"hk": 25, "on": 10}, "u": "http://niyama.grow8.com/ski/index.html", "sm": 1, "en": "Niyama Kogen", "j": ["23191", "大沼", 8], "jo": "017000", "se": ["2022-12-01", "2023-03-31"], "nb": 1, "nt": "官網公告停業，2023-24 雪季起沒有營業。"},
+{"k": "gp", "n": "Greenpia 大沼", "p": [42.0082, 140.598], "m": {"hk": 60, "on": 35}, "u": "https://www.gp-onuma.com/", "sm": 1, "en": "Greenpia Onuma", "j": ["23166", "森", 7], "jo": "017000", "bu": "https://www.gp-onuma.com/ski/", "se": ["2026-12-29", "2027-03-07"]},
+{"k": "pr", "n": "Pirika", "p": [42.4616, 140.2037], "m": {"hk": 105, "on": 80}, "u": "https://kurplazapirika.net/ski/", "sm": 1, "j": ["23031", "長万部", 15], "jo": "017000", "bu": "https://kurplazapirika.net/news/33445/"}]}]

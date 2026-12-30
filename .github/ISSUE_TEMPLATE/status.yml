@@ -1,0 +1,18 @@
+name: 纜車狀態或時間不對 / Wrong lift status or hours
+description: 地圖寫的和官網不一樣 / The map does not match the resort's own site
+labels: [data]
+body:
+  - type: input
+    id: resort
+    attributes: { label: 雪場和纜車 / Resort and lift }
+    validations: { required: true }
+  - type: textarea
+    id: diff
+    attributes: { label: 地圖寫什麼、官網寫什麼 / What the map says and what the resort says }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: 官網連結 / Official link }
+  - type: input
+    id: time
+    attributes: { label: 你看到的日期和時間 / Date and time you saw it }
