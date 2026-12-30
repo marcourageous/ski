@@ -455,7 +455,7 @@
  "enll97": "nog niet geladen",
  "b9ba9o": "Het wegennetwerk kon niet worden geladen, dus de rijdtijden zijn geschat op basis van de rechte lijnafstand.",
  "qc15ze": "Tik hierop om het als bestemming in te stellen",
- "11y0hke": "Berekend vanaf {0}, voor 9:00 tot 16:00. Windstoten zijn Open-Meteo-voorspellingen, {1}; bovenaan kan het winderiger zijn. Alleen items gemarkeerd als \"Officieel\" zijn de werkelijke liftstatus van vandaag, zichtbaar vanaf 8:30. Voor de andere is opening niet bevestigd; bekijk de officiële pagina. Rijtijden zijn schattingen en worden langer bij zware sneeuw. {2}",
+ "seh38n": "Berekend vanaf {0}, voor {1}:00 tot {2}:00. Windstoten zijn Open-Meteo-voorspellingen, {3}; bovenaan kan het winderiger zijn. Alleen items gemarkeerd als \"Officieel\" zijn de werkelijke liftstatus van vandaag, zichtbaar vanaf 8:30. Voor de andere is opening niet bevestigd; bekijk de officiële pagina. Rijtijden zijn schattingen en worden langer bij zware sneeuw. {4}",
  "hqjehe": "Wind in {0} controleren…",
  "tsrai8": "Poedersneeuwniveau {0} van 5",
  "1wrcj06": "Wordt boven 0 °C en de sneeuw wordt nat en zwaar",

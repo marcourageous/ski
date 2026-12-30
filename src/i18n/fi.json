@@ -472,7 +472,7 @@
  "5wuqwn": "ladataan {0}",
  "enll97": "ei vielä ladattu",
  "b9ba9o": "Tiereverkkoa ei saatu ladattua, joten ajonopeudet on arvioitu suorasuuntaisesta etäisyydestä.",
- "11y0hke": "Laskettu lähtien kohdasta {0}, kellonvälillä 9–16. Puuskat ovat Open-Meteo-enustetta, {1}; huipulla tuuli voi olla voimakkaampaa. Vain \"Official\"‑merkinnöllä on päivän varsinainen hiihtoliikkeen tila, ja sen näkee vasta klo 8:30 jälkeen. Muista ei ole vahvistettua aukioloa — tarkista virallinen sivu. Ajonopeudet ovat arvioita ja pitenevät runsaassa lumessa. {2}",
+ "seh38n": "Laskettu lähtien kohdasta {0}, kellonvälillä {1}–{2}. Puuskat ovat Open-Meteo-enustetta, {3}; huipulla tuuli voi olla voimakkaampaa. Vain \"Official\"‑merkinnöllä on päivän varsinainen hiihtoliikkeen tila, ja sen näkee vasta klo 8:30 jälkeen. Muista ei ole vahvistettua aukioloa — tarkista virallinen sivu. Ajonopeudet ovat arvioita ja pitenevät runsaassa lumessa. {4}",
  "1sma7ki": "Tarkistetaan tuulet hiihtokeskuksissa…",
  "hqjehe": "Tarkistetaan tuulet kohteessa {0}…",
  "tsrai8": "Powder-taso {0}/5",

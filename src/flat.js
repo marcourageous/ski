@@ -76,6 +76,8 @@ function installBoard(k,rows){
  if(!boardPaint.scheduled){boardPaint.scheduled=true;requestAnimationFrame(()=>{boardPaint.scheduled=false;boardPaint()})}
  return ok
 }
+// True until the first read of this visit has an answer, so opening the page never says "no live status" while it is still asking.
+const firstRead=()=>navigator.onLine!==false&&pollLifts.ok===undefined;
 function pollLifts(force=false){
  if(pollLifts.job)return pollLifts.job;
  // Short enough that a manual reload never makes the next minute's read skip past the 90 s limit.

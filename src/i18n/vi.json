@@ -919,7 +919,7 @@
  "12t44r3": "Chính thức: mở {0}/{1} cáp treo, có {2} cáp treo tầng trên{3}",
  "kro6t3": "{0}: gió giật cực đại mỗi giờ (km/h)",
  "1e4nvlb": "Đỏ, từ {0} trở lên: thường đóng. Cam, từ {1} trở lên: cáp treo tầng trên có thể ngừng chạy.",
- "11y0hke": "Tính từ {0}, từ 9:00 đến 16:00. Gust là dự báo của Open-Meteo, {1}; trên đỉnh có thể gió mạnh hơn. Chỉ mục nào có ghi \"Chính thức\" mới là trạng thái cáp treo thực tế trong ngày, xem sau 8:30 hôm nay. Các mục còn lại chưa xác nhận đã mở hay chưa; hãy xem trang chính thức. Thời gian lái xe là ước tính và sẽ lâu hơn khi tuyết dày. {2}",
+ "seh38n": "Tính từ {0}, từ {1}:00 đến {2}:00. Gust là dự báo của Open-Meteo, {3}; trên đỉnh có thể gió mạnh hơn. Chỉ mục nào có ghi \"Chính thức\" mới là trạng thái cáp treo thực tế trong ngày, xem sau 8:30 hôm nay. Các mục còn lại chưa xác nhận đã mở hay chưa; hãy xem trang chính thức. Thời gian lái xe là ước tính và sẽ lâu hơn khi tuyết dày. {4}",
  "tsrai8": "Mức tuyết bột {0}/5",
  "100epie": "Hôm trước gió mạnh nên phần lớn cáp treo có thể đóng, trên cao vẫn còn tuyết chưa ai trượt",
  "2ks30q": "Đường trượt hôm nay chưa được san ủi",

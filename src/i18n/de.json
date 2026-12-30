@@ -465,7 +465,7 @@
  "enll97": "noch nicht geladen",
  "b9ba9o": "Das Straßennetz konnte diesmal nicht gelesen werden, daher werden die Fahrzeiten aus der Luftliniendistanz geschätzt.",
  "qc15ze": "Tippe auf eines, um es als Ziel festzulegen",
- "11y0hke": "Berechnet ab {0}, für 9:00 bis 16:00. Böen sind Open-Meteo-Prognosen, {1}; am Gipfel kann es wüster sein. Nur Einträge mit „Offiziell\" zeigen den tatsächlichen Liftpstatus des Tages, sichtbar erst nach 8:30 Uhr. Bei den anderen ist die Öffnung nicht bestätigt – prüfe die offizielle Seite. Fahrzeiten sind Schätzungen und dauern bei starkem Schnee länger. {2}",
+ "seh38n": "Berechnet ab {0}, für {1}:00 bis {2}:00. Böen sind Open-Meteo-Prognosen, {3}; am Gipfel kann es wüster sein. Nur Einträge mit „Offiziell\" zeigen den tatsächlichen Liftpstatus des Tages, sichtbar erst nach 8:30 Uhr. Bei den anderen ist die Öffnung nicht bestätigt – prüfe die offizielle Seite. Fahrzeiten sind Schätzungen und dauern bei starkem Schnee länger. {4}",
  "1sma7ki": "Wind an jedem Resort wird geprüft…",
  "hqjehe": "Wind in {0} wird geprüft…",
  "tsrai8": "Powder-Level {0} von 5",

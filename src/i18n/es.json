@@ -944,7 +944,7 @@
  "17g68wa": "Oficial: {0}/{1} remontes abiertos, todos los superiores cerrados, solo la parte baja",
  "12t44r3": "Oficial: {0}/{1} remontes abiertos, {2} de ellos son superiores{3}",
  "1e4nvlb": "Rojo, {0} o más: probablemente cerrado. Naranja, {1} o más: los remontes superiores podrían parar.",
- "11y0hke": "Calculado desde {0}, para las 9:00 a las 16:00. Las rachas son previsiones de Open-Meteo, {1}; en la cumbre puede haber más viento. Solo lo marcado como «Oficial» es el estado real de los remontes del día; se muestra hoy después de las 8:30. En los demás no está confirmado si abren; consulta la página oficial. Los tiempos en coche son estimados y aumentan con nevadas fuertes. {2}",
+ "seh38n": "Calculado desde {0}, para las {1}:00 a las {2}:00. Las rachas son previsiones de Open-Meteo, {3}; en la cumbre puede haber más viento. Solo lo marcado como «Oficial» es el estado real de los remontes del día; se muestra hoy después de las 8:30. En los demás no está confirmado si abren; consulta la página oficial. Los tiempos en coche son estimados y aumentan con nevadas fuertes. {4}",
  "tsrai8": "Nivel de nieve polvo {0} de 5",
  "100epie": "El viento fuerte del día anterior probablemente dejó remontes cerrados, así que arriba puede quedar nieve sin pisar",
  "j0i9te": "{0}: casi nada de nieve polvo",

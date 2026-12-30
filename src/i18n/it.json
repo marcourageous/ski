@@ -948,7 +948,7 @@
  "17g68wa": "Ufficiale: {0}/{1} impianti aperti, tutti gli impianti alti chiusi, solo il basso",
  "12t44r3": "Ufficiale: {0}/{1} impianti aperti, di cui {2} sugli impianti alti{3}",
  "1e4nvlb": "Rosso, {0} o più: probabilmente chiuso. Arancione, {1} o più: gli impianti alti potrebbero fermarsi.",
- "11y0hke": "Calcolato da {0}, dalle 9:00 alle 16:00. Le raffiche sono le previsioni di Open-Meteo, {1}; la cima potrebbe avere vento più forte. Solo le voci contrassegnate come \"Ufficiale\" riflettono lo stato reale degli impianti della giornata, visibile oggi dopo le 8:30. Per le altre, l'apertura non è confermata; controlla la pagina ufficiale. I tempi in auto sono stime e si allungano con forti nevicate. {2}",
+ "seh38n": "Calcolato da {0}, dalle {1}:00 alle {2}:00. Le raffiche sono le previsioni di Open-Meteo, {3}; la cima potrebbe avere vento più forte. Solo le voci contrassegnate come \"Ufficiale\" riflettono lo stato reale degli impianti della giornata, visibile oggi dopo le 8:30. Per le altre, l'apertura non è confermata; controlla la pagina ufficiale. I tempi in auto sono stime e si allungano con forti nevicate. {4}",
  "100epie": "Vento forte probabilmente ha tenuto gli impianti chiusi il giorno prima, quindi in alto potrebbe restare neve intonsa",
  "j0i9te": "{0}: poca neve fresca",
  "1kpfj8n": "{0}: migliore neve fresca a {1}",
