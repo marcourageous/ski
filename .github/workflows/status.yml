@@ -51,18 +51,18 @@ jobs:
           node-version: 22
       - name: Read the resorts
         run: |
-          mkdir out
-          if git fetch -q --depth 1 origin status; then git show FETCH_HEAD:status.js > out/status.js; fi
-          node collector/collect.mjs out
+          mkdir -p "$RUNNER_TEMP/status"
+          if git fetch -q --depth 1 origin status; then git show FETCH_HEAD:status.js > "$RUNNER_TEMP/status/status.js"; fi
+          node collector/collect.mjs "$RUNNER_TEMP/status"
       - name: Save
-        working-directory: out
+        working-directory: ${{ runner.temp }}/status
         run: |
           git init -q -b status
           git add status.js
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "status"
           git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO.git" status
       - name: Open an issue when a resort cannot be read all day
-        run: node collector/unread.mjs out/status.js
+        run: node collector/unread.mjs "$RUNNER_TEMP/status/status.js"
       - name: Start the next run
         if: always()
         run: |
