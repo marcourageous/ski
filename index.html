@@ -1048,7 +1048,9 @@ function hHours(k,d=0){
  // A lift marked as stopped still keeps its posted hours after closing time.
  const D=last(L.filter(v=>hm(v[3])<=1025)),N=L.filter(v=>hm(v[3])>1025),on=N.filter(v=>v[1]!="X");
  // Every night lift stopped by the resort: no night skiing. None listed: trust the season plan.
- return {d:D||p?.d||"",n:on.length?last(on):N.length?"":p?.n||""}
+ // Lifts that run on into the evening also serve the day session.
+ const day=on.length&&p?.d&&(!D||hm(p.d)>hm(D))?p.d:D||p?.d||"";
+ return {d:day,n:on.length?last(on):N.length?"":p?.n||""}
 }
 function hLine(k,d=0){
  const h=hHours(k,d);if(!h)return "";

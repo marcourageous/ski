@@ -1,5 +1,5 @@
 const scope=self.registration.scope;
-const prefix="niseko-"+encodeURIComponent(scope)+"-", C=prefix+"e94c3a649c";
+const prefix="niseko-"+encodeURIComponent(scope)+"-", C=prefix+"6a3c760b21";
 const core=["./","index.html","manifest.json","icon.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(core)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>
