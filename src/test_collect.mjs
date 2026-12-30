@@ -1,5 +1,5 @@
 // node src/test_collect.mjs：每種官網格式用小樣本檢查；網站改版時 collect.mjs 會報錯，不會亂猜
-import{S,kokSnow}from"../collector/collect.mjs";const N="2026-12-26 11:00";let bad=0;const t=(k,h,w,now=N)=>{let o;try{o=S[k][1](h,now)}catch(e){o={err:e.message}}const g=o.err?"ERR":[o.on,o.w,o.all].join();if(g!=w)bad++;console.log(g==w?"PASS":"FAIL",k,g,o.at||o.err||"")};
+import fs from"node:fs";import{S,kokSnow}from"../collector/collect.mjs";const N="2026-12-26 11:00";let bad=0;const t=(k,h,w,now=N)=>{let o;try{o=S[k][1](h,now)}catch(e){o={err:e.message}}const g=o.err?"ERR":[o.on,o.w,o.all].join();if(g!=w)bad++;console.log(g==w?"PASS":"FAIL",k,g,o.at||o.err||"")};
 const y=(...a)=>JSON.stringify({results:a.map((s,i)=>({name:"L"+i,status:s,updateDate:"2026-12-26T00:30:00.000000Z"}))});
 t("ki",y("OPERATING","OPERATION_SLOWED","STANDBY","SUSPENDED","TODAY_CLOSED"),"2,1,5");t("ki",'{"results":[]}',"ERR");
 t("ki",y("NEW_STATUS"),"ERR");
@@ -50,4 +50,7 @@ rows("sa",old(""),"A|X||| / 第4リフト(休止)|X|||");rows("sa",old("12:00"),
 const bulletin="INFORMATION 2026年12月27日14時 現在 WEATHER 天気 <b>30</b>cm SNOWFALL 昨晩からの降雪 -12°c パウダー SNOW CONDITIONS 雪質 200cm SNOW ACCUMULATION 山頂積雪";
 const report=kokSnow(bulletin);
 if(report?.cm!==30||report.q!=="パウダー"||report.t!==Date.parse("2026-12-27T05:00Z")||kokSnow(bulletin.replace("30","0"))?.cm!==0||kokSnow(bulletin.replace("30","--"))?.cm!==null||kokSnow(bulletin.replace("14時","29時"))||kokSnow("<script>"+bulletin+"</script>"))bad++;
+// 代讀的輸出要放在 repo 外面。放進 repo 已有的資料夾（例如 out/）時 mkdir 會失敗，整次就不讀了
+const wf=fs.readFileSync(".github/workflows/status.yml","utf8"),clash=[...wf.matchAll(/^\s*mkdir\s+([^\s"$-]\S*)/gm)].map(m=>m[1]).filter(d=>fs.existsSync(d));
+if(clash.length||!wf.includes('collect.mjs "$RUNNER_TEMP/')){bad++;console.log("FAIL 代讀資料夾",clash.join())}else console.log("PASS 代讀資料夾");
 console.log(bad?"FAIL "+bad:"ALL PASS");process.exit(bad?1:0);
