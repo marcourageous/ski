@@ -3834,6 +3834,12 @@
 "t": "ui"
 },
 {
+"id": "1xys5fr",
+"zh": "選",
+"en": "Pick",
+"t": "ui"
+},
+{
 "id": "nuh9uq",
 "zh": "到 Google 地圖找",
 "en": "Search in Google Maps",
@@ -3858,9 +3864,9 @@
 "t": "ui"
 },
 {
-"id": "1xys5fr",
-"zh": "選",
-"en": "Pick",
+"id": "ysaoso",
+"zh": "線上查詢沒有完全回應，找不到不代表沒有這個地點。稍後再試，或貼座標。",
+"en": "Online search didn’t fully respond, so a missing result doesn’t mean the place doesn’t exist. Try again later, or paste coordinates.",
 "t": "ui"
 },
 {

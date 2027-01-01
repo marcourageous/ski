@@ -1409,5 +1409,6 @@
  "e1plaj": "Ei iltahiihtoa",
  "1h3115f": "· Virallinen: {0}/{1} hissiä auki",
  "1x7c4mk": "Päivä- ja ilta-ajat ovat viimeinen hissi, tarkistettu virallisilta sivuilta 2026-12-30. Tämä päivä seuraa virallista sivua.",
- "1u6tp76": "Tallennamme myös katsotun hiihtokeskuksen, sovelluksen version ja jakolinkin koodin. Jos selain pyytää, ettei sitä seurata, mitään ei lähetetä oletuksena."
+ "1u6tp76": "Tallennamme myös katsotun hiihtokeskuksen, sovelluksen version ja jakolinkin koodin. Jos selain pyytää, ettei sitä seurata, mitään ei lähetetä oletuksena.",
+ "ysaoso": "Verkkohaku ei vastannut kokonaan. Vaikka paikkaa ei löydy, se voi silti olla olemassa. Yritä myöhemmin uudelleen tai liitä koordinaatit."
 }

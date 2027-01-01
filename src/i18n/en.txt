@@ -1129,3 +1129,4 @@ e1plaj|No night skiing
 1h3115f|· Official: {0}/{1} lifts open
 1x7c4mk|Day and night times are the last lift, checked on each official site on 2026-12-30. Today follows the official site.
 1u6tp76|We also record which ski area you viewed, the app version and the share-link code. If your browser asks not to be tracked, nothing is sent by default.
+ysaoso|Online search didn’t fully respond, so a missing result doesn’t mean the place doesn’t exist. Try again later, or paste coordinates.
