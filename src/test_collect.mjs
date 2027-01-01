@@ -47,6 +47,8 @@ const kos=c=>`<svg><g id="スカイキャビン8" data-name="x" class="${c}"><po
 rows("ko",kos("service"),"スカイキャビン8|R|9:00|15:20|");rows("ko",kos("suspend"),"スカイキャビン8|T|9:00|15:20|");rows("ko",kos("stop"),"スカイキャビン8|X|9:00|15:20|");
 rows("mo",mo(0,1,4),"クワッドリフト|R|9:00|15:00| / 第1ペアリフト|D|8:30|15:30| / 第2ペアリフト|T|8:30|15:30|");
 rows("fu",JSON.stringify({info:{data:"2026年12月26日(土)<br />"},lgrs:[0,1,2,3,4].map((status,i)=>({name:"L"+i,status,operating_hours:"9:00-15:20"}))}),"L0|R|9:00|15:20| / L1|X|9:00|15:20| / L2|T|9:00|15:20|w / L3|X|9:00|15:20| / L4|X|9:00|15:20|");
+// 2027 年元旦起，富良野把個位數的月日寫成「 1月 1日」
+{const at=S.fu[1](JSON.stringify({info:{data:"2027年 1月 1日(金)<br />"},lgrs:[{name:"A",status:0,operating_hours:"8:30-15:20"}]}),"2027-01-01 10:00").at,g=at=="2027-01-01 00:00";if(!g)bad++;console.log(g?"PASS":"FAIL","fu 日期中間有空格",g?"":at)}
 rows("fu",JSON.stringify({info:{},lgrs:[{name:"A",status:9,operating_hours:""}]}),"ERR 沒看過的狀態");
 const mw=(s,w)=>`<span class="update-date">2026.12.26.</span><span class="update-clock"><span class="update-time">10:31</span><h3 class="white">運行状況/運行時間</h3> <ul><li> <p class="left">第4トリプルリフト</p> <p class="time">9:00〜20:30</p> <p class="right">${s}</p> <p class="text-area">${w}</p> </li></ul>`;
 rows("mw",mw("○ 運行中","-"),"第4トリプルリフト|R|9:00|20:30|");rows("mw",mw("× 一時運休中","強風のため朝一より一時運休"),"第4トリプルリフト|T|9:00|20:30|w");rows("mw",mw("× 運休中","-"),"第4トリプルリフト|X|9:00|20:30|");
