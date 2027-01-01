@@ -1470,7 +1470,7 @@
  "y463w7": "Position : {0}. Vous avez peut-être bougé.",
  "g7nu1k": "Blessé ou bloqué",
  "dgzmwr": "Pisteurs de {0}",
- "8irpaw": "{0} : aucun numéro officiel des pisteurs ici. Appelez le 119. ",
+ "1u8zzdr": "{0} : aucun numéro officiel des pisteurs ici. Appelez le 119. {1}",
  "19xggoj": "Cette application n’alerte personne. Appelez maintenant.",
  "m8vb7v": "Pisteurs secouristes",
  "948u7n": "Pas de réponse, ou impossible d’appeler ?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Ceci n’est pas un appel aux secours.</b> Votre ami peut ne pas le voir, et personne ne sera envoyé pour vous aider.",
  "ynq9wh": "Partager le message",
  "kib3mu": "Urgence : qui appeler",
- "tih3pe": "Numéros à utiliser au Japon"
+ "tih3pe": "Numéros à utiliser au Japon",
+ "1qyqkxa": "Numéro d’urgence de {0}",
+ "j8345j": "Accident hors du domaine skiable : appelez le 110 (police).",
+ "1um5ib1": "Postes de secours : ",
+ "tylk39": "Standard de la station, pas les pisteurs"
 }

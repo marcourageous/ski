@@ -1467,7 +1467,7 @@
  "y463w7": "Posisi {0}. Anda mungkin sudah berpindah.",
  "g7nu1k": "Cedera atau terjebak",
  "dgzmwr": "Patroli ski {0}",
- "8irpaw": "{0}: tidak ada nomor resmi patroli ski di sini. Telepon 119. ",
+ "1u8zzdr": "{0}: tidak ada nomor resmi patroli ski di sini. Telepon 119. {1}",
  "19xggoj": "Aplikasi ini tidak memberi tahu siapa pun. Telepon sekarang.",
  "m8vb7v": "Patroli ski",
  "948u7n": "Tidak dijawab, atau tidak bisa menelepon?",
@@ -1480,5 +1480,9 @@
  "yd8mdw": "<b>Ini bukan permintaan penyelamatan.</b> Teman Anda mungkin tidak melihatnya, dan tidak ada yang akan dikirim untuk menolong Anda.",
  "ynq9wh": "Bagikan pesan",
  "kib3mu": "Darurat: siapa yang ditelepon",
- "tih3pe": "Nomor telepon untuk dipakai di Jepang"
+ "tih3pe": "Nomor telepon untuk dipakai di Jepang",
+ "1qyqkxa": "Nomor darurat {0}",
+ "j8345j": "Kecelakaan di luar batas area ski: telepon 110 (polisi).",
+ "1um5ib1": "Pos patroli atau P3K: ",
+ "tylk39": "Telepon utama resor, bukan patroli ski"
 }

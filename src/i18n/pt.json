@@ -1470,7 +1470,7 @@
  "y463w7": "Posição de {0}. Você pode ter se deslocado.",
  "g7nu1k": "Ferido ou preso",
  "dgzmwr": "Patrulha de {0}",
- "8irpaw": "{0}: não há aqui um número oficial da patrulha. Ligue 119. ",
+ "1u8zzdr": "{0}: não há aqui um número oficial da patrulha. Ligue 119. {1}",
  "19xggoj": "Este app não avisa ninguém. Ligue agora.",
  "m8vb7v": "Patrulha de esqui",
  "948u7n": "Ninguém atende ou não consegue ligar?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Isto não é um pedido de resgate.</b> Seu amigo pode não ver, e ninguém será enviado para ajudar você.",
  "ynq9wh": "Compartilhar mensagem",
  "kib3mu": "Emergência: para quem ligar",
- "tih3pe": "Telefones para usar no Japão"
+ "tih3pe": "Telefones para usar no Japão",
+ "1qyqkxa": "Número de emergência de {0}",
+ "j8345j": "Acidente fora dos limites da estação: ligue 110 (polícia).",
+ "1um5ib1": "Postos da patrulha ou de primeiros socorros: ",
+ "tylk39": "Telefone geral da estação, não é a patrulha"
 }

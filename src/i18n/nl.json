@@ -1470,7 +1470,7 @@
  "y463w7": "Positie van {0}. Je bent misschien al ergens anders.",
  "g7nu1k": "Gewond of vast",
  "dgzmwr": "Pistewacht {0}",
- "8irpaw": "{0}: hier is geen officieel nummer van de pistewacht. Bel 119. ",
+ "1u8zzdr": "{0}: hier is geen officieel nummer van de pistewacht. Bel 119. {1}",
  "19xggoj": "Deze app waarschuwt niemand. Bel nu.",
  "m8vb7v": "Pistewacht",
  "948u7n": "Geen gehoor, of kun je niet bellen?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Dit is geen hulpoproep.</b> Je vriend ziet het misschien niet, en er wordt niemand gestuurd om je te helpen.",
  "ynq9wh": "Bericht delen",
  "kib3mu": "Noodgeval: wie bellen",
- "tih3pe": "Telefoonnummers voor gebruik in Japan"
+ "tih3pe": "Telefoonnummers voor gebruik in Japan",
+ "1qyqkxa": "Noodnummer {0}",
+ "j8345j": "Ongeval buiten het skigebied: bel 110 (politie).",
+ "1um5ib1": "Posten van pistewacht of eerste hulp: ",
+ "tylk39": "Algemeen nummer van het skigebied, niet de pistewacht"
 }

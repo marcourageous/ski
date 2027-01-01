@@ -1470,7 +1470,7 @@
  "y463w7": "Posizione di {0}. Potresti esserti spostato.",
  "g7nu1k": "Ferito o bloccato",
  "dgzmwr": "Soccorso piste {0}",
- "8irpaw": "{0}: qui non c’è un numero ufficiale del soccorso piste. Chiama il 119. ",
+ "1u8zzdr": "{0}: qui non c’è un numero ufficiale del soccorso piste. Chiama il 119. {1}",
  "19xggoj": "Questa app non avvisa nessuno. Chiama subito.",
  "m8vb7v": "Soccorso piste",
  "948u7n": "Non rispondono o non puoi chiamare?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Questa non è una richiesta di soccorso.</b> L’amico potrebbe non vederla e nessuno verrà mandato ad aiutarti.",
  "ynq9wh": "Condividi messaggio",
  "kib3mu": "Emergenza: chi chiamare",
- "tih3pe": "Numeri da usare in Giappone"
+ "tih3pe": "Numeri da usare in Giappone",
+ "1qyqkxa": "Numero di emergenza di {0}",
+ "j8345j": "Incidente fuori dai confini del comprensorio: chiama il 110 (polizia).",
+ "1um5ib1": "Postazioni di soccorso: ",
+ "tylk39": "Centralino del comprensorio, non il soccorso piste"
 }

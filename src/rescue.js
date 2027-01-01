@@ -28,8 +28,22 @@ function powderSafety(k){
 // Shown on the home page and the emergency page, never folded away.
 const unofficial=()=>`<div class="note"><b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。<a href="https://github.com/marcourageous/ski/issues/new/choose" target="_blank" rel="noopener">回報錯誤 ↗</a></div>`;
 // This page must never look like help is on the way. The app alerts nobody: calling, or asking someone on the spot, does.
-// Official patrol numbers only. Niseko and Moiwa: Niseko Rules 2026-27 sheet. Kamui: "パトロール直通" on its own site. Checked 2027-01-01.
-const PATROL={mo:"0136-59-2511",km:"0166-72-2311"};
+// Numbers and places only from each resort's own site, map or safety sheet. Checked 2027-01-01; recheck every season.
+// p patrol room or direct patrol line. e the number the resort itself prints for accidents. o main line, which is not patrol.
+// st patrol or first-aid stations, as written on the resort's map. Numbers seen only on travel sites are left out.
+// Moiwa: Niseko Rules 2026-27. Kamui: "パトロール直通", /today/. Kiroro: Ski Guide 2026-27 "緊急連絡番号 … パトロール室".
+// Furano: 2026-27 map "Ski Patrol (direct)". Tomamu: 2026-27 map "非常時の緊急連絡". Pippu: course guide "スキー場内での事故の際は".
+// Kurodake: 2025 map, "スキー場管理区域外での緊急通報先は警察へ 110".
+const PATROL={
+ mo:{p:"0136-59-2511"},km:{p:"0166-72-2311"},ki:{p:"0135-34-7175"},fu:{p:"080-8299-1223",o:"0167-22-1119"},
+ tm:{e:"0167-58-1220",o:"0167-58-1111"},pp:{e:"0166-85-3056",st:"Center House"},
+ ru:{o:"0136-46-3331",st:"Mt. Isola (top) · Isola No.4 Quad (base) · Steamboat · Isola 2000 · Lone Pine · Highland Lodge"},
+ te:{o:"011-682-6000",st:"Mt. Teine (top) · Highland Patrol Center · Olympia Patrol Station"},
+ ko:{o:"011-598-4511",st:"Ski Center"},sa:{o:"0156-64-4121",st:"Gondola Station 1F"},ra:{o:"0123-57-7766",st:"Center House"},
+ ar:{o:"0134-54-0101",st:"Rental House"},gp:{o:"01374-5-2277",st:"Lift ticket building"},kd:{o:"01658-5-3031",out:1},
+ on:{o:"0134-62-2228"},ba:{o:"011-641-0071"},mw:{o:"050-3662-8715"},tg:{o:"0134-33-7381"},cm:{o:"0166-82-5001"},ad:{o:"0166-68-9111"},
+ nn:{o:"0138-67-3355"},pr:{o:"0137-83-7111"},ny:{o:"01654-2-1180"},as:{o:"0136-23-2743"}
+};
 const callA=(n,t)=>`<a class="call" href="tel:${n.replace(/-/g,"")}">${t}<span>${n}</span></a>`;
 // No server, auto-dial, storage or implicit location sharing. Each open starts a new draft.
 let rescue=null;
@@ -66,7 +80,8 @@ function sosText(r){
 function sosLocals(k){
  if(k==="ns")return `<div class="patrols">${callA("0136-22-3760","比羅夫 Grand Hirafu")}${callA("0136-23-0104","花園 Hanazono")}${callA("0136-44-2211","Niseko Village")}${callA("0136-58-2080","安努普利")}</div><p class="mut"><a target="_blank" rel="noopener noreferrer" href="https://www.town.niseko.lg.jp/resources/output/contents/image/release/3161/60219/nisekorules2026-2027%28J-E%29ura.jpg">Niseko Rules 2026–27</a></p>`;
  const r=rR(k);if(!r)return "";
- return PATROL[k]?`<div class="patrols">${callA(PATROL[k],`${esc(r.n)} 巡邏隊`)}</div>`:`<p>${esc(r.n)}：這裡沒有官方的巡邏隊電話，請打 119。<a target="_blank" rel="noopener noreferrer" href="${esc(r.u)}">雪場官網 ↗</a></p>`;
+ const x=PATROL[k]||{},own=x.p||x.e,n=esc(r.n),web=`<a target="_blank" rel="noopener noreferrer" href="${esc(r.u)}">雪場官網 ↗</a>`;
+ return `${own?`<div class="patrols">${callA(own,x.p?`${n} 巡邏隊`:`${n} 緊急聯絡電話`)}</div>`:`<p>${n}：這裡沒有官方的巡邏隊電話，請打 119。${web}</p>`}${x.out?`<p>${"雪場範圍外出事：打 110 報警。"}</p>`:""}${x.st?`<p><b>${"巡邏站、救護室："}</b><bdi dir="ltr">${x.st}</bdi></p>`:""}${x.o?`<div class="mainLine">${callA(x.o,"雪場總機，不是巡邏隊")}</div>`:""}`;
 }
 // Standing in a resort: show that resort's patrol first.
 function sosHere(){

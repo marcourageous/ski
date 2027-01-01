@@ -1186,7 +1186,7 @@ mlje1|<b>An unofficial personal project, not an app by any resort or rescue serv
 y463w7|Position from {0}. You may have moved.
 g7nu1k|Hurt or trapped
 dgzmwr|{0} ski patrol
-8irpaw|{0}: no official ski patrol number here. Call 119. 
+1u8zzdr|{0}: no official ski patrol number here. Call 119. {1}
 19xggoj|This app does not alert anyone. Call now.
 m8vb7v|Ski patrol
 948u7n|No answer, or can't call?
@@ -1200,3 +1200,7 @@ yd8mdw|<b>This is not a rescue request.</b> Your friend may not see it, and nobo
 ynq9wh|Share message
 kib3mu|Emergency: who to call
 tih3pe|Phone numbers for use in Japan
+1qyqkxa|{0} emergency number
+j8345j|Accident outside the ski area boundary: call 110 (police).
+1um5ib1|Patrol or first-aid stations: 
+tylk39|Resort main line, not ski patrol

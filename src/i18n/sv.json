@@ -1470,7 +1470,7 @@
  "y463w7": "Position: {0}. Du kan ha förflyttat dig.",
  "g7nu1k": "Skadad eller fast",
  "dgzmwr": "Skidpatrull {0}",
- "8irpaw": "{0}: här finns inget officiellt nummer till skidpatrullen. Ring 119. ",
+ "1u8zzdr": "{0}: här finns inget officiellt nummer till skidpatrullen. Ring 119. {1}",
  "19xggoj": "Den här appen larmar ingen. Ring nu.",
  "m8vb7v": "Skidpatrull",
  "948u7n": "Inget svar, eller kan du inte ringa?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Det här är inget nödanrop.</b> Din vän kanske inte ser det, och ingen skickas för att hjälpa dig.",
  "ynq9wh": "Dela meddelande",
  "kib3mu": "Nödläge: vem du ringer",
- "tih3pe": "Telefonnummer för samtal i Japan"
+ "tih3pe": "Telefonnummer för samtal i Japan",
+ "1qyqkxa": "Nödnummer {0}",
+ "j8345j": "Olycka utanför skidområdet: ring 110 (polisen).",
+ "1um5ib1": "Skidpatrull eller första hjälpen: ",
+ "tylk39": "Skidortens växel, inte skidpatrullen"
 }
