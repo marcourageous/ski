@@ -1470,7 +1470,7 @@
  "y463w7": "Posición de {0}. Puede que te hayas movido.",
  "g7nu1k": "Herido o atrapado",
  "dgzmwr": "Patrulla de {0}",
- "8irpaw": "{0}: aquí no hay un número oficial de la patrulla. Llama al 119. ",
+ "1u8zzdr": "{0}: aquí no hay un número oficial de la patrulla. Llama al 119. {1}",
  "19xggoj": "Esta app no avisa a nadie. Llama ahora.",
  "m8vb7v": "Patrulla de esquí",
  "948u7n": "¿No contestan o no puedes llamar?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Esto no es una petición de rescate.</b> Puede que tu amigo no lo vea, y nadie irá a ayudarte por esto.",
  "ynq9wh": "Compartir mensaje",
  "kib3mu": "Emergencia: a quién llamar",
- "tih3pe": "Teléfonos para usar en Japón"
+ "tih3pe": "Teléfonos para usar en Japón",
+ "1qyqkxa": "Número de emergencia de {0}",
+ "j8345j": "Accidente fuera de los límites de la estación: llama al 110 (policía).",
+ "1um5ib1": "Puestos de patrulla o primeros auxilios: ",
+ "tylk39": "Centralita de la estación, no la patrulla"
 }

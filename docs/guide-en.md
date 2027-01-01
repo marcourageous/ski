@@ -61,7 +61,7 @@ The red button on the left, in both views. **The app alerts nobody and can't res
 3. **No signal at all?** In Japan, iPhone 14 or later can text emergency services by satellite, outdoors with a clear view of the sky.
 4. The page shows your position and when it was taken, so you can read it out on the phone.
 
-Only official ski patrol numbers are listed: Niseko's four areas, Moiwa and Kamui. Everywhere else, call 119.
+Only numbers published by the resorts are listed: Niseko's four areas, Moiwa, Kiroro, Furano, Tomamu, Kamui and Pippu. Everywhere else, call 119. The page also gives the resort's main line, which is not ski patrol, and patrol station locations where the official map shows them.
 
 At the bottom you can send your position to a friend. **That is not a rescue request.** They may not see it, and nobody will be sent to help you.
 

@@ -1467,7 +1467,7 @@
  "y463w7": "Pozycja: {0}. Od tego czasu możesz być gdzie indziej.",
  "g7nu1k": "Uraz lub uwięzienie",
  "dgzmwr": "Patrol: {0}",
- "8irpaw": "{0}: nie ma tu oficjalnego numeru patrolu. Dzwoń pod 119. ",
+ "1u8zzdr": "{0}: nie ma tu oficjalnego numeru patrolu. Dzwoń pod 119. {1}",
  "19xggoj": "Ta aplikacja nikogo nie powiadamia. Dzwoń teraz.",
  "m8vb7v": "Patrol narciarski",
  "948u7n": "Nikt nie odbiera albo nie możesz dzwonić?",
@@ -1480,5 +1480,9 @@
  "yd8mdw": "<b>To nie jest wezwanie pomocy.</b> Znajomy może tego nie zobaczyć i nikt nie zostanie wysłany, by ci pomóc.",
  "ynq9wh": "Udostępnij wiadomość",
  "kib3mu": "Nagły wypadek: do kogo dzwonić",
- "tih3pe": "Numery do użycia w Japonii"
+ "tih3pe": "Numery do użycia w Japonii",
+ "1qyqkxa": "Numer alarmowy: {0}",
+ "j8345j": "Wypadek poza granicami ośrodka: dzwoń pod 110 (policja).",
+ "1um5ib1": "Punkty patrolu lub pierwszej pomocy: ",
+ "tylk39": "Centrala ośrodka, nie patrol"
 }

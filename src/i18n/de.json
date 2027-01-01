@@ -1470,7 +1470,7 @@
  "y463w7": "Position von {0}. Du bist vielleicht schon woanders.",
  "g7nu1k": "Verletzt oder eingeschlossen",
  "dgzmwr": "Pistenwacht {0}",
- "8irpaw": "{0}: Hier ist keine offizielle Nummer der Pistenwacht bekannt. 119 anrufen. ",
+ "1u8zzdr": "{0}: Hier ist keine offizielle Nummer der Pistenwacht bekannt. 119 anrufen. {1}",
  "19xggoj": "Diese App alarmiert niemanden. Jetzt anrufen.",
  "m8vb7v": "Pistenwacht",
  "948u7n": "Keine Verbindung oder kein Anruf möglich?",
@@ -1483,5 +1483,9 @@
  "yd8mdw": "<b>Das ist kein Notruf.</b> Deine Freunde sehen es vielleicht nicht, und niemand wird dir dadurch zu Hilfe geschickt.",
  "ynq9wh": "Nachricht teilen",
  "kib3mu": "Notfall: Wen anrufen",
- "tih3pe": "Telefonnummern für Anrufe in Japan"
+ "tih3pe": "Telefonnummern für Anrufe in Japan",
+ "1qyqkxa": "Notfallnummer {0}",
+ "j8345j": "Unfall außerhalb des Skigebiets: 110 (Polizei) anrufen.",
+ "1um5ib1": "Pistenwacht oder Erste Hilfe: ",
+ "tylk39": "Zentrale des Skigebiets, nicht die Pistenwacht"
 }

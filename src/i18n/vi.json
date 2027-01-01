@@ -1467,7 +1467,7 @@
  "y463w7": "Vị trí {0}. Có thể bạn đã di chuyển.",
  "g7nu1k": "Bị thương hoặc mắc kẹt",
  "dgzmwr": "Đội tuần tra {0}",
- "8irpaw": "{0}: ở đây không có số chính thức của đội tuần tra. Hãy gọi 119. ",
+ "1u8zzdr": "{0}: ở đây không có số chính thức của đội tuần tra. Hãy gọi 119. {1}",
  "19xggoj": "Ứng dụng này không báo cho ai cả. Hãy gọi ngay.",
  "m8vb7v": "Đội tuần tra trượt tuyết",
  "948u7n": "Không ai nghe máy, hoặc không gọi được?",
@@ -1480,5 +1480,9 @@
  "yd8mdw": "<b>Đây không phải là yêu cầu cứu hộ.</b> Bạn của bạn có thể không thấy, và sẽ không có ai được cử đến giúp bạn.",
  "ynq9wh": "Chia sẻ tin nhắn",
  "kib3mu": "Khẩn cấp: gọi cho ai",
- "tih3pe": "Số điện thoại dùng tại Nhật Bản"
+ "tih3pe": "Số điện thoại dùng tại Nhật Bản",
+ "1qyqkxa": "Số khẩn cấp của {0}",
+ "j8345j": "Tai nạn ngoài ranh giới khu trượt: gọi 110 (cảnh sát).",
+ "1um5ib1": "Trạm tuần tra hoặc sơ cứu: ",
+ "tylk39": "Tổng đài khu trượt tuyết, không phải đội tuần tra"
 }

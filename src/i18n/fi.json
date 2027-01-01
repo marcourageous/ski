@@ -1467,7 +1467,7 @@
  "y463w7": "Sijainti: {0}. Olet ehkä liikkunut sen jälkeen.",
  "g7nu1k": "Loukkaantunut tai jumissa",
  "dgzmwr": "Rinnepartio: {0}",
- "8irpaw": "{0}: rinnepartion virallista numeroa ei ole tässä. Soita 119. ",
+ "1u8zzdr": "{0}: rinnepartion virallista numeroa ei ole tässä. Soita 119. {1}",
  "19xggoj": "Tämä sovellus ei hälytä ketään. Soita nyt.",
  "m8vb7v": "Rinnepartio",
  "948u7n": "Ei vastausta tai et voi soittaa?",
@@ -1480,5 +1480,9 @@
  "yd8mdw": "<b>Tämä ei ole avunpyyntö pelastajille.</b> Ystäväsi ei ehkä näe viestiä, eikä ketään lähetetä auttamaan sinua.",
  "ynq9wh": "Jaa viesti",
  "kib3mu": "Hätätilanne: kenelle soittaa",
- "tih3pe": "Japanissa käytettävät numerot"
+ "tih3pe": "Japanissa käytettävät numerot",
+ "1qyqkxa": "Hätänumero: {0}",
+ "j8345j": "Onnettomuus hiihtoalueen ulkopuolella: soita 110 (poliisi).",
+ "1um5ib1": "Rinnepartion tai ensiavun pisteet: ",
+ "tylk39": "Hiihtokeskuksen vaihde, ei rinnepartio"
 }
