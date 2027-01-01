@@ -13,7 +13,7 @@ function routeRisk(m){
 function holdRoute(reason){
  st.route=null;st.ftp=null;st.sel=null;st.onl=null;
  const msg=reason=="fix"?"定位過舊或誤差太大。":reason=="edge"?"定位靠近禁區示意邊界，無法判斷在哪一側。":reason=="far"?"無法確認到雪道的安全路徑。":"位置落在圖示禁區，禁止進入。";
- sheet(`<div data-peek><div class="hd"><div><h2>暫停從這裡帶路</h2><p>${msg}</p>${reason==="edge"?'<span class="bad">禁止進入</span>':""}</div>${X}</div><p>以現場標誌和巡邏隊指示為準。不要跨繩或抄近路。</p><div class="acts"><button class="bt p" data-a="help">求助 SOS</button><button class="bt" data-a="retryFix">重新定位</button><button class="bt" data-a="pk" data-w="a">選已確認的起點</button></div></div>`);
+ sheet(`<div data-peek><div class="hd"><div><h2>暫停從這裡帶路</h2><p>${msg}</p>${reason==="edge"?'<span class="bad">禁止進入</span>':""}</div>${X}</div><p>以現場標誌和巡邏隊指示為準。不要跨繩或抄近路。</p><div class="acts"><button class="bt p" data-a="help">緊急電話</button><button class="bt" data-a="retryFix">重新定位</button><button class="bt" data-a="pk" data-w="a">選已確認的起點</button></div></div>`);
  if(!st.rq)st.rq={a:"me",b:"poi:park",mode:"any",max:2,t:jst(),back:false};
  draw();
 }
@@ -25,6 +25,12 @@ function checkRouteFix(){
 function powderSafety(k){
  return `<div class="snowSafety">只滑開放雪道，勿跨繩。${k==="ns"?'<a target="_blank" rel="noopener noreferrer" href="https://www.niseko.ne.jp/en/niseko-avalanche-report/">官方雪崩公告與 Gate ↗</a>':"新雪評分不代表安全。"}</div>`;
 }
+// Shown on the home page and the emergency page, never folded away.
+const unofficial=()=>`<div class="note"><b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。<a href="https://github.com/marcourageous/ski/issues/new/choose" target="_blank" rel="noopener">回報錯誤 ↗</a></div>`;
+// This page must never look like help is on the way. The app alerts nobody: calling, or asking someone on the spot, does.
+// Official patrol numbers only. Niseko and Moiwa: Niseko Rules 2026-27 sheet. Kamui: "パトロール直通" on its own site. Checked 2027-01-01.
+const PATROL={mo:"0136-59-2511",km:"0166-72-2311"};
+const callA=(n,t)=>`<a class="call" href="tel:${n.replace(/-/g,"")}">${t}<span>${n}</span></a>`;
 // No server, auto-dial, storage or implicit location sharing. Each open starts a new draft.
 let rescue=null;
 function sosTimeOK(m){
@@ -32,7 +38,7 @@ function sosTimeOK(m){
 }
 function fixText(m){
  if(!sosTimeOK(m))return "尚未定位";
- return `<div class="meta"><strong>上次定位</strong><time>${stamp(m.at)}</time><bdi dir="ltr">±${Math.ceil(m.acc)} m</bdi></div><bdi dir="ltr">${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}</bdi>${recent(m.at,RESCUE_AGE)?"":" · 已過期"}`;
+ return `<div class="meta"><strong>上次定位</strong><time>${stamp(m.at)}</time><bdi dir="ltr">±${Math.ceil(m.acc)} m</bdi></div><bdi class="xy" dir="ltr">${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}</bdi>${recent(m.at,RESCUE_AGE)?"":`<div class="bad">${ago(m.at)}的位置，你可能已經移動。</div>`}`;
 }
 const sosJapanese=[
  String.raw`道に迷いました。助けが必要です。 / I am lost. Please help.`,
@@ -40,14 +46,17 @@ const sosJapanese=[
  String.raw`車が動きません。ロードサービスをお願いします。 / My vehicle is stuck. I need roadside assistance.`,
  String.raw`助けが必要です。 / Please help me.`
 ];
-const sosLabels=()=>["迷路","雪難求救","車輛拋錨"];
+const sosLabels=()=>["迷路","受傷或受困","車輛拋錨"];
 function sosText(r){
  const m=r.fix,note=r.note.trim();
  const parts=[sosJapanese[r.kind]];
  if(note)parts.push(note);
- if(sosTimeOK(m)&&recent(m.at,RESCUE_AGE)){
+ // A friend may be able to call. 119 only works from inside Japan.
+ if(r.kind<2)parts.push(String.raw`日本にいる方は119番に通報してください。 / If you are in Japan, please call 119 for me.`);
+ if(sosTimeOK(m)){
   const a=m.lat.toFixed(5),b=m.lon.toFixed(5);
   parts.push(`GPS ±${Math.ceil(m.acc)} m · ${stamp(m.at)}`,`${a}, ${b}`);
+  if(!recent(m.at,RESCUE_AGE))parts.push(String.raw`最後に確認した位置です。移動した可能性があります。 / Last known position. I may have moved.`);
   if(m.acc>RESCUE_ACC)parts.push(String.raw`位置は不正確です。 / Low accuracy`);
   parts.push("https://maps.google.com/?q="+a+","+b);
  }else parts.push(String.raw`現在地未確認 / Location unknown`);
@@ -55,36 +64,45 @@ function sosText(r){
  return parts.join("\n");
 }
 function sosLocals(k){
- if(k==="ns")return `<details><summary>人在二世谷？查看四區緊急電話</summary><a class="call" href="tel:0136223760">比羅夫 Grand Hirafu<span>0136-22-3760</span></a><a class="call" href="tel:0136230104">花園 Hanazono<span>0136-23-0104</span></a><a class="call" href="tel:0136442211">Niseko Village<span>0136-44-2211</span></a><a class="call" href="tel:0136582080">安努普利<span>0136-58-2080</span></a><a target="_blank" rel="noopener noreferrer" href="https://www.town.niseko.lg.jp/resources/output/contents/image/release/3161/60219/nisekorules2026-2027%28J-E%29ura.jpg">Niseko Rules 2026–27</a></details>`;
- const r=rR(k);
- return r?`<p class="mut">${esc(r.n)} · 尚無核實的巡邏隊電話。<a target="_blank" rel="noopener noreferrer" href="${esc(r.u)}">雪場官網 ↗</a></p>`:"";
+ if(k==="ns")return `<div class="patrols">${callA("0136-22-3760","比羅夫 Grand Hirafu")}${callA("0136-23-0104","花園 Hanazono")}${callA("0136-44-2211","Niseko Village")}${callA("0136-58-2080","安努普利")}</div><p class="mut"><a target="_blank" rel="noopener noreferrer" href="https://www.town.niseko.lg.jp/resources/output/contents/image/release/3161/60219/nisekorules2026-2027%28J-E%29ura.jpg">Niseko Rules 2026–27</a></p>`;
+ const r=rR(k);if(!r)return "";
+ return PATROL[k]?`<div class="patrols">${callA(PATROL[k],`${esc(r.n)} 巡邏隊`)}</div>`:`<p>${esc(r.n)}：這裡沒有官方的巡邏隊電話，請打 119。<a target="_blank" rel="noopener noreferrer" href="${esc(r.u)}">雪場官網 ↗</a></p>`;
 }
-function sosPanel(){
+// Standing in a resort: show that resort's patrol first.
+function sosHere(){
+ const m=st.me;if(!m||st.pin||!sosTimeOK(m)||!recent(m.at,36e5))return "";
+ const k=mdOn({latitude:m.lat,longitude:m.lon,accuracy:m.acc});
+ return k&&(k==="ns"||rR(k))?k:"";
+}
+function sosPanel(k){
  const m=st.pin;
- const fix=m&&!RZ&&[m.x,m.y].every(Number.isFinite)?`<div class="meta">手動標記</div><bdi dir="ltr">${(D.o[0]-m.y/D.o[3]).toFixed(5)}, ${(D.o[1]+m.x/D.o[2]).toFixed(5)}</bdi>`:fixText(st.me);
- return `<div class="quickCall"><a class="call" href="tel:119">救護車・消防<span>119</span></a><a class="call" href="tel:110">警察・事故<span>110</span></a></div>
+ const fix=m&&!RZ&&[m.x,m.y].every(Number.isFinite)?`<div class="meta">手動標記</div><bdi class="xy" dir="ltr">${(D.o[0]-m.y/D.o[3]).toFixed(5)}, ${(D.o[1]+m.x/D.o[2]).toFixed(5)}</bdi>`:fixText(st.me);
+ return `<div class="sosTop">這個 App 不會通知任何人。請現在打電話。</div>
+ <div class="quickCall"><a class="call" href="tel:119">救護車・消防<span>119</span></a><a class="call" href="tel:110">警察・事故<span>110</span></a></div>
+ <div id="snowHelp"><label>雪場巡邏隊<select id="resortHelp">${pmAllR().map(r=>`<option value="${r.k}" ${r.k===k?"selected":""}>${esc(r.n)}</option>`).join("")}</select></label><div id="localHelp">${sosLocals(k)}</div></div>
+ <h3>打不通，或不能打？</h3><ul class="sosNo"><li><b>請纜車人員或附近任何人幫你打。</b>有些旅遊用 eSIM 只能上網，打不了 119。</li><li><b>完全沒有訊號：</b>iPhone 14 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。<a href="https://support.apple.com/101573" target="_blank" rel="noopener noreferrer">Apple ↗</a></li></ul>
+ <h3>告訴救援人員你在哪</h3><p>先打電話，不用等定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。</p>
+ <div class="fix"><div id="fix">${fix}</div><div class="mut" id="fixMsg" role="status"></div></div>
+ <div class="acts sosBtns"><button class="bt" data-a="sos">重新定位</button></div>
+ <details class="fo" data-k="jaf"><summary>車子拋錨，沒有人受傷</summary><div id="roadHelp">${callA("0570-00-8139","JAF")}<a href="https://jaf.or.jp/common/call-road-service/web" target="_blank" rel="noopener noreferrer">JAF 線上請求道路救援 ↗</a><p class="mut">通話及救援可能收費。有人受傷請先打 119。</p></div></details>`;
+}
+// Last and plain: a message to a friend is a backup, not a way to be rescued.
+const sosFriend=()=>`<h3>告訴朋友我在哪</h3><div class="note red"><b>這不是求救。</b>朋友可能沒看到，也不會有人因此出動。</div>
  <div class="helpModes">${sosLabels().map((s,i)=>`<button class="bt" data-a="sosMode" data-v="${i}" aria-pressed="false">${s}</button>`).join("")}</div>
- <div id="roadHelp" hidden><a class="call" href="tel:0570008139">JAF<span>0570-00-8139</span></a><a href="https://jaf.or.jp/common/call-road-service/web" target="_blank" rel="noopener noreferrer">JAF 線上請求道路救援 ↗</a><p class="mut">通話及救援可能收費。有人受傷請先打 119。</p></div>
- <div class="fix"><div id="fix">${fix}${m||sosTimeOK(st.me)?'<div class="mut">尚未加入訊息</div>':""}</div><div class="mut" id="fixMsg" role="status"></div></div>
- <div class="acts sosBtns"><button class="bt" data-a="sos">加入目前座標</button><button class="bt p" data-a="sosDraft">預覽求救訊息</button></div>
  <div id="rescueDraft" hidden>
  <input id="helpLandmark" autocomplete="off" maxlength="130" placeholder="地標、纜車塔號或車牌（選填）" aria-label="地標、纜車塔號或車牌（選填）">
  <div class="helpText" id="helpText" dir="auto"></div>
  <p class="mut">請選聯絡人並在訊息 App 送出。分享不會自動報警，請確認對方回覆。</p>
- <div class="acts sosBtns"><button class="bt p" data-a="sosShare">分享求救訊息</button><button class="bt" data-a="sosCopy">複製訊息</button></div>
+ <div class="acts sosBtns"><button class="bt" data-a="sosShare">分享訊息</button><button class="bt" data-a="sosCopy">複製訊息</button></div>
  <div id="helpStatus" role="status"></div>
  <a class="call" href="sms:">開啟簡訊，貼上並送出 ↗</a>
  </div>`;
-}
 function lost(){
  closeTools();rTk++;rP=null;JY.seq++;st.route=null;st.ftp=null;st.sel=RZ?{t:"lost"}:null;
- const k=$("body").querySelector("[data-resort-help]")?.dataset?.resortHelp||RZ?.k||(st.tab==="go"&&st.g.t)||"ns";
+ const k=$("body").querySelector("[data-resort-help]")?.dataset?.resortHelp||RZ?.k||sosHere()||(st.tab==="go"&&st.g.t)||"ns";
  rescue={kind:null,note:"",fix:null,k};
- const resorts=pmAllR();
- sheet(`<div data-peek><div class="hd"><div><h2>需要幫忙嗎？</h2><div class="mut">日本境內 · 不會自動撥號或傳訊</div></div>${X}</div>${sosPanel()}</div>
- <p class="mut">情況緊急請直接撥號，不用等定位。無通訊訊號時請向附近的人求助。</p>
- <div id="snowHelp"><label>查詢雪場聯絡方式<select id="resortHelp">${resorts.map(r=>`<option value="${r.k}" ${r.k===k?"selected":""}>${esc(r.n)}</option>`).join("")}</select></label><div id="localHelp">${sosLocals(k)}</div>
- <p>不要鑽繩子，不要往樹林或山谷切。向救援人員說明看得到的雪道名稱或纜車塔號碼。</p></div>`,{sos:true});
+ sheet(`<div data-peek><div class="hd"><div><h2>緊急狀況：打給誰</h2><div class="mut">日本境內的電話</div></div>${X}</div>${sosPanel(k)}</div>
+ ${sosFriend()}${unofficial()}`,{sos:true});
  if(innerWidth<760){$("sheet").classList.add("full");setMini(false)}
  const r=rescue;
  $("resortHelp").onchange=e=>{$("localHelp").innerHTML=sosLocals(e.target.value)};
@@ -100,21 +118,22 @@ function chooseHelp(i){
  const r=rescue;if(!r||![0,1,2,3].includes(i))return;
  if(i===r.kind)return;
  r.kind=i;
- $("roadHelp").hidden=i!==2;$("snowHelp").hidden=i===2;
  $("rescueDraft").hidden=false;
  $("body").querySelectorAll?.('[data-a="sosMode"]').forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.v===i)));
  renderHelp(r);
  if(innerWidth<760){$("sheet").classList.add("full");setMini(false)}
+ // Choosing what happened is the go-ahead to look up the position. Nothing leaves the phone until they share it.
+ if(!r.fix)sosLocate();
 }
 function sosLocate(){
  const out=$("fix"),msg=$("fixMsg"),r=rescue;
  if(!r||!out||!msg||out.busy)return;
  const btn=$("body").querySelector('[data-a="sos"]');
  const finish=message=>{out.busy=false;if(btn)btn.disabled=false;msg.textContent=message};
- const fail=()=>finish("定位沒成功");
- r.fix=null;renderHelp(r);
- if(!isSecureContext||!navigator.geolocation){out.innerHTML="尚未定位";return fail()}
- out.innerHTML="尚未定位";out.busy=true;if(btn)btn.disabled=true;
+ // An old position with its time is better than none.
+ const fail=()=>{if(!r.fix&&!st.pin&&sosTimeOK(st.me)){const{lat,lon,acc,at}=st.me;r.fix={lat,lon,acc,at};renderHelp(r)}if(r.fix)out.innerHTML=fixText(r.fix);finish("定位沒成功")};
+ if(!isSecureContext||!navigator.geolocation)return fail();
+ out.busy=true;if(btn)btn.disabled=true;
  msg.textContent="正在找你的位置…";
  try{
   navigator.geolocation.getCurrentPosition(pos=>{
@@ -126,17 +145,18 @@ function sosLocate(){
   },fail,{enableHighAccuracy:true,maximumAge:0,timeout:15000});
  }catch(e){fail()}
 }
-function expireHelp(){
- const r=rescue;
- if(!r?.fix||sosTimeOK(r.fix)&&recent(r.fix.at,RESCUE_AGE))return false;
- r.fix=null;$("fix").innerHTML="尚未定位";$("fixMsg").textContent="座標過期，已從訊息移除。請重新定位。";renderHelp(r);$("helpStatus").textContent=$("fixMsg").textContent;return true;
+// The position stays, but its age is always in view.
+function ageHelp(){
+ const r=rescue,out=$("fix");if(!r?.fix||!out||out.busy)return;
+ out.innerHTML=fixText(r.fix);
+ if(r.kind!=null&&$("helpText").textContent!==sosText(r))renderHelp(r);
 }
 async function sendHelp(copy){
  const r=rescue;if(!r||r.kind==null)return;
- if(expireHelp()){$("fixMsg").scrollIntoView?.({block:"nearest"});return}
- const text=sosText(r),status=$("helpStatus");
- if(text!==$("helpText").textContent){renderHelp(r);return}
  if(r.busy)return;
+ ageHelp();
+ const text=sosText(r),status=$("helpStatus");
+ if(text!==$("helpText").textContent)renderHelp(r);
  r.busy=true;
  let msg;
  try{

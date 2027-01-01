@@ -3,7 +3,7 @@
 // 返回時把原本那張卡整張放回去，捲到哪、填了什麼都在。手機的返回手勢走瀏覽器紀錄，一張卡一筆
 const NV={s:[],p:null,h:0,w:0};
 // 同一張卡裡換條件，不算新的一頁
-const NVS=new Set("bk mx md gd gm gb gr kf tw rf fdc cls camsel ya yd yp ys yx fd fp fnow fnext fre fbad big wbk hf hs hx hg tre rv onl zz lg sosMode sosDraft sosShare sosCopy".split(" "));
+const NVS=new Set("bk mx md gd gm gb gr kf tw rf fdc cls camsel ya yd yp ys yx fd fp fnow fnext fre fbad big wbk hf hs hx hg tre rv onl zz lg sosMode sosShare sosCopy".split(" "));
 const navSelId=()=>{const s=st.sel;return s?s.t+":"+(s.i??s.p?.id??s.g?.k??""):""};
 const navIn=a=>{const e=$("body");return e.childNodes?!!e.querySelector(`[${a}]`):e.innerHTML.includes(a)},navHas=a=>navIn(`data-a="${a}"`);
 function navKey(full){
@@ -61,7 +61,9 @@ const MDF={plan:["go","plan","pow","wb","tick","coach","flat","new"],slope:["map
 const MDN=()=>({go:"去哪滑",plan:"行程表",pow:"找粉雪",wb:"手寫看板",tick:"雪票",coach:"找教練",flat:"找平花",new:"第一次滑雪",maps:"纜車・雪道",wc:"廁所",food:"美食",rest:"休息逛逛",bus:"接駁車",cam:"影像",up:"上層停駛"});
 // 自己選的只記今天，明天早上又從「出門前」開始
 let MD="plan";try{const o=JSON.parse(localStorage.getItem("nskMd")||"{}");if(o.d==day()&&MDF[o.m])MD=o.m}catch(e){}
-function mdSet(m){if(m==MD)return;MD=m;try{localStorage.setItem("nskMd",JSON.stringify({m,d:day()}))}catch(e){}chips();navBar()}
+function mdSet(m){if(m==MD)return;MD=m;try{localStorage.setItem("nskMd",JSON.stringify({m,d:day()}))}catch(e){}chips();navBar();if(m=="slope")goDirect()}
+// 到了雪場就改成直接問官方看板，不等下一分鐘
+function goDirect(){if(navigator.onLine===false)return;Promise.resolve(live.p||pollLifts.job).catch(()=>{}).then(()=>live(true)).then(()=>{updateHome();jRefresh();weatherReady()}).catch(()=>{})}
 // 切換時地點不變：正在看留壽都，就看留壽都的另一面
 function mdGo(m){
  const p=navPlace();mdSet(m);closeTools();

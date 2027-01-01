@@ -23,8 +23,12 @@ function boardState(v,l){
  if(now<o)return run||v.s=="TODAY_CLOSED"&&jpDay(v.t)!==day()?"STANDBY":v.s;
  return now>=c?"TODAY_CLOSED":v.s;
 }
-const boardOk=b=>!!b&&recent(b.at,90000)&&jpDay(b.at)===day();
-const liftFresh=i=>{const b=JBOARD[D.lifts[i]?.r];return !b||recent(b.at,90000)&&b.lift[i]===LV.lift[i]};
+// 22:00-6:00 Japan time nothing runs, so neither the reader nor the phones need to ask every minute.
+const nightly=()=>jst()>=1320||jst()<360;
+// How long a board counts: 90 s when this phone asked the resort, 15 min for the copy GitHub read.
+const boardAge=b=>b.sh||nightly()?9e5:90000;
+const boardOk=b=>!!b&&recent(b.at,boardAge(b))&&jpDay(b.at)===day();
+const liftFresh=i=>{const b=JBOARD[D.lifts[i]?.r];return !b||recent(b.at,boardAge(b))&&b.lift[i]===LV.lift[i]};
 function currentLift(i){
  const b=JBOARD[D.lifts[i]?.r],v=LV.lift[i];
  return b?!!v&&boardOk(b)&&liftFresh(i):current(v);
@@ -55,11 +59,27 @@ const addDay=d=>jpDay(Date.now()+d*864e5),windy=(d,m)=>{const h=hourOf(d,m);retu
 const arr=x=>Array.isArray(x)?x:x&&x.results?arr(x.results):x&&typeof x=="object"?Object.values(x):[];
 const ORIG=D.lifts.map(l=>[l.o,l.c,l.ap]);
 function applyLive(){D.lifts.forEach((l,i)=>{[l.o,l.c,l.ap]=ORIG[i];const v=LV.lift[i];if(currentLift(i)&&clockTime(v.o)&&clockTime(v.c)){l.o=v.o;l.c=v.c;l.ap=0}})}
-const YUKI="https://web-api.yukiyama.biz/web-api/",snowFetch=async u=>{const c=new AbortController(),k=setTimeout(()=>c.abort(),9000);try{const r=await fetch(u,{signal:c.signal,cache:"no-store"});if(!r.ok)throw 0;return await r.json()}finally{clearTimeout(k)}};
+const YUKI="https://web-api.yukiyama.biz/web-api/",snowFetch=async(u,force)=>{
+ if(!force&&!onSnow()&&!nightly()){const s=await shared(u);if(s)return s}
+ const c=new AbortController(),k=setTimeout(()=>c.abort(),9000);try{const r=await fetch(u,{signal:c.signal,cache:"no-store"});if(!r.ok)throw 0;return await r.json()}finally{clearTimeout(k)}};
+// On the slopes, on a route or reading the lift pages: ask the resort's board directly. Planning at home: one shared copy.
+const onSnow=()=>MD=="slope"||!!st.route||st.tab=="maps";
+const SH={d:{},l:0};
+function takeShared(o){for(const k in o||{}){const v=o[k];if(v&&Array.isArray(v.L)&&Number.isFinite(v.t)&&v.t<=Date.now()&&v.t>(SH.d[k]?.t||0))SH.d[k]={t:v.t,L:v.L}}}
+async function shared(u){
+ const m=u.startsWith(YUKI)&&/(?:facilityType=(lift|slope)|latest-(weather)|(news)\/).*skiareaId=(\d+)/.exec(u);if(!m)return null;
+ const k=(m[1]||m[2]||m[3])+"/"+m[4];
+ if(!recent(SH.d[k]?.t,3e5)&&!recent(SH.l,25000)||statusFile.p){SH.l=Date.now();await statusFile()}
+ const v=SH.d[k];
+ return v&&recent(v.t,72e4)?Object.assign([...v.L],{got:v.t}):null
+}
 // The four independent boards must not wait for weather, news or runs.
 function installBoard(k,rows){
  // A failed read must not erase what was read moments ago; that still expires by itself after 90 s.
  if(!rows.length&&boardOk(JBOARD[k]))return false;
+ const at=rows.got||Date.now(),was=JBOARD[k];
+ // The shared copy never replaces something newer, but it shows reading works, so the newer one keeps the longer limit.
+ if(rows.got&&boardOk(was)&&was.at>=at){was.sh=1;return true}
  const next={};
  for(const x of rows){
   const t=Date.parse(x?.updateDate);
@@ -69,7 +89,7 @@ function installBoard(k,rows){
   }
  }
  const ok=Object.keys(next).length>0;
- JBOARD[k]={at:ok?Date.now():0,lift:next};
+ JBOARD[k]={at:ok?at:0,lift:next,sh:rows.got?1:0};
  D.lifts.forEach((l,i)=>{if(l.r===k)delete LV.lift[i]});
  Object.assign(LV.lift,next);
  applyLive();
@@ -81,16 +101,16 @@ const firstRead=()=>navigator.onLine!==false&&pollLifts.ok===undefined;
 function pollLifts(force=false){
  if(pollLifts.job)return pollLifts.job;
  // Short enough that a manual reload never makes the next minute's read skip past the 90 s limit.
- if(!force&&recent(pollLifts.last,25000))return Promise.resolve(pollLifts.ok);
+ if(!force&&recent(pollLifts.last,nightly()?6e5:25000))return Promise.resolve(pollLifts.ok);
  pollLifts.last=Date.now();pollLifts.n=(pollLifts.n||0)+1;
  const jobs=Object.entries(AID).map(async([k,id])=>{
   let rows=[];
-  try{rows=arr(await snowFetch(YUKI+"latest-facility/backward?facilityType=lift&lang=ja&skiareaId="+id))}catch{}
+  try{rows=arr(await snowFetch(YUKI+"latest-facility/backward?facilityType=lift&lang=ja&skiareaId="+id,force))}catch{}
   return installBoard(k,rows)
  });
  return pollLifts.job=Promise.all(jobs).then(a=>{pollLifts.bad=Object.keys(AID).filter((k,i)=>!a[i]);return pollLifts.ok=!pollLifts.bad.length}).finally(()=>pollLifts.job=null)
 }
-async function live(force){if(!force&&navigator.onLine===false)return false;if(!force&&recent(LV.t,12e4)&&Object.keys(JBOARD).length)return pollLifts();if(live.p)return live.p;return live.p=(async()=>{const B=YUKI,get=snowFetch;
+async function live(force){if(!force&&navigator.onLine===false)return false;if(!force&&recent(LV.rt,nightly()?6e5:12e4)&&Object.keys(JBOARD).length)return pollLifts();if(live.p)return live.p;return live.p=(async()=>{let oldest=Date.now();const B=YUKI,get=async u=>{const j=await snowFetch(u,force);if(j?.got)oldest=Math.min(oldest,j.got);return j};
  const nr={},nw={},lifts=pollLifts(force);let news="";const jobs=[];
  for(const[k,id]of Object.entries(AID)){
   jobs.push(get(B+"latest-facility/backward?facilityType=slope&lang=en&skiareaId="+id).then(j=>arr(j).forEach(x=>{if(x.name)nr[k+nk(x.name)]={t:Date.parse(x.updateDate),s:x.status,c:clockTime(x.end_time),g:x.groomed=="あり"?1:x.groomed=="なし"?0:null}})));
@@ -101,7 +121,7 @@ async function live(force){if(!force&&navigator.onLine===false)return false;if(!
  // Weather and lift feeds can succeed independently. Retain only timestamped, same-day reports for the powder layer.
  for(const k of Object.keys(AID))if(!nw[k]?.length&&Array.isArray(LV.wx?.[k]))nw[k]=LV.wx[k].filter(x=>recent(x.t,12*36e5)&&jpDay(x.t)===day());
  const ok=await lifts;
- Object.assign(LV,{run:nr,wx:nw,news,t:Date.now(),day:day(),err:0});
+ Object.assign(LV,{run:nr,wx:nw,news,t:Math.min(oldest,Date.now()),rt:Date.now(),day:day(),err:0});
  try{localStorage.setItem("nskL",JSON.stringify({...LV,lift:{}}))}catch(e){}
  applyLive();live.p=null;draw();return ok})()}
 try{const o=JSON.parse(localStorage.getItem("nskL")||"null");if(o&&o.lift){Object.assign(LV,o,{lift:{}})}}catch(e){}

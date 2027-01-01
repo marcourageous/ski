@@ -4,7 +4,7 @@ const jOfficial="https://www.niseko.ne.jp/en/niseko-lift-status/",jTimes="https:
 // Only live requests populate this board. The published state and its last change are distinct.
 const JBOARD={};
 function jRead(){
- const times=[...jToday()].map(k=>JBOARD[k].at).filter(x=>recent(x,90000)&&jpDay(x)==day());
+ const times=[...jToday()].map(k=>JBOARD[k]).filter(boardOk).map(b=>b.at);
  return times.length?stamp(Math.min(...times)).slice(11,16):"";
 }
 const jSec=()=>{const t=[...jToday()].map(k=>JBOARD[k].at);return t.length?new Date(Math.min(...t)+324e5).toISOString().slice(11,19):""};
@@ -45,7 +45,7 @@ function jSummary(){
  if(!posted&&!allLive())return null;
  const areas=jToday(),rows=D.lifts.map((l,i)=>jPublished(l,i,areas)).filter(x=>x.i!==19);
  if(rows.some(x=>!x.known)){
-  const invalid=rows.some(x=>!x.known&&recent(JBOARD[x.l.r]?.at,90000)&&x.v&&!Object.hasOwn(LST,x.v.s));
+  const invalid=rows.some(x=>!x.known&&boardOk(JBOARD[x.l.r])&&x.v&&!Object.hasOwn(LST,x.v.s));
   return invalid?{invalid:true}:null
  }
  const on=rows.filter(x=>x.yes);

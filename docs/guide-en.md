@@ -48,16 +48,22 @@ Go back one step with "‹ Back" or your phone's back gesture. The × closes eve
 - Grey: closed
 - Dashed: official status can't be read, check on site
 
+In the “At the resort” view, Niseko's status comes straight from the resort every minute. The “Before you go” view uses a shared copy read every 5 minutes, so it can be about 10 minutes behind. Tap ↻ to ask the resort directly. After 15 minutes without a reading, the app says it doesn't know.
+
 **Run colours:** light blue is easy, blue is intermediate, dark blue is advanced. The number after a name is the average slope. Tap a run to see its steepest part. Red areas are off limits. Keep out.
 
-## SOS
+## Emergency
 
-The red button on the left, in both views.
+The red button on the left, in both views. **The app alerts nobody and can't rescue anyone.** It only shows who to call.
 
-- **In an emergency, call right away.** Ambulance and fire 119, police 110. Don't wait for a GPS fix.
-- You can also pick lost, mountain emergency or car trouble. The app writes a message in Japanese and English. Add your position, then share it.
-- **The app never calls or sends anything by itself.** You choose who gets it, send it, and make sure they reply.
-- Emergency numbers for Niseko's four areas are on the same page.
+1. **Call.** Ambulance and fire 119, police 110, or the resort's ski patrol. Don't wait for a GPS fix.
+2. **No answer, or can't call?** Ask lift staff or anyone nearby to call for you. Some travel eSIMs are data-only and can't call 119, so check before your trip.
+3. **No signal at all?** In Japan, iPhone 14 or later can text emergency services by satellite, outdoors with a clear view of the sky.
+4. The page shows your position and when it was taken, so you can read it out on the phone.
+
+Only official ski patrol numbers are listed: Niseko's four areas, Moiwa and Kamui. Everywhere else, call 119.
+
+At the bottom you can send your position to a friend. **That is not a rescue request.** They may not see it, and nobody will be sent to help you.
 
 ## Map gestures
 

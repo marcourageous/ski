@@ -402,9 +402,9 @@
 "t": "ui"
 },
 {
-"id": "1opvvol",
-"zh": "迷路或受傷，按紅色「求助 SOS」，照步驟做。",
-"en": "Lost or hurt? Tap the red SOS button.",
+"id": "11qgmja",
+"zh": "迷路或受傷：打 119，或按紅色「緊急電話」找巡邏隊號碼。",
+"en": "Lost or hurt: call 119, or tap the red Emergency button for ski patrol numbers.",
 "t": "ui"
 },
 {
@@ -441,12 +441,6 @@
 "id": "w8awnu",
 "zh": "上層停駛",
 "en": "Upper lifts closed",
-"t": "ui"
-},
-{
-"id": "m7exy1",
-"zh": "山上以現場標誌和巡邏隊指示為準。",
-"en": "On the mountain, follow the signs and ski patrol.",
 "t": "ui"
 },
 {
@@ -6222,9 +6216,9 @@
 "t": "ui"
 },
 {
-"id": "1fyape7",
-"zh": "求助 SOS",
-"en": "SOS Help",
+"id": "whhvrc",
+"zh": "緊急電話",
+"en": "Emergency",
 "t": "ui"
 },
 {
@@ -6258,15 +6252,27 @@
 "t": "ui"
 },
 {
+"id": "mlje1",
+"zh": "<b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。",
+"en": "<b>An unofficial personal project, not an app by any resort or rescue service.</b> Information can be wrong or out of date. Always follow the signs, staff and ski patrol on site. ",
+"t": "ui"
+},
+{
+"id": "1pv0wmq",
+"zh": "回報錯誤 ↗",
+"en": "Report a mistake ↗",
+"t": "ui"
+},
+{
 "id": "1qm031c",
 "zh": "尚未定位",
 "en": "No location yet",
 "t": "ui"
 },
 {
-"id": "1y2t44f",
-"zh": "· 已過期",
-"en": "· Expired",
+"id": "y463w7",
+"zh": "{0}的位置，你可能已經移動。",
+"en": "Position from {0}. You may have moved.",
 "t": "ui"
 },
 {
@@ -6282,21 +6288,15 @@
 "t": "ui"
 },
 {
-"id": "ry7v3v",
-"zh": "雪難求救",
-"en": "Snow SOS",
+"id": "g7nu1k",
+"zh": "受傷或受困",
+"en": "Hurt or trapped",
 "t": "ui"
 },
 {
 "id": "6jv0q1",
 "zh": "車輛拋錨",
 "en": "Breakdown",
-"t": "ui"
-},
-{
-"id": "1pohua5",
-"zh": "人在二世谷？查看四區緊急電話",
-"en": "In Niseko? Emergency numbers for the four areas",
 "t": "ui"
 },
 {
@@ -6312,15 +6312,21 @@
 "t": "ui"
 },
 {
-"id": "13rrzop",
-"zh": "{0} · 尚無核實的巡邏隊電話。",
-"en": "{0} · Patrol number unverified.",
+"id": "dgzmwr",
+"zh": "{0} 巡邏隊",
+"en": "{0} ski patrol",
 "t": "ui"
 },
 {
-"id": "1bllwrd",
-"zh": "尚未加入訊息",
-"en": "Not included in the message yet",
+"id": "8irpaw",
+"zh": "{0}：這裡沒有官方的巡邏隊電話，請打 119。",
+"en": "{0}: no official ski patrol number here. Call 119. ",
+"t": "ui"
+},
+{
+"id": "19xggoj",
+"zh": "這個 App 不會通知任何人。請現在打電話。",
+"en": "This app does not alert anyone. Call now.",
 "t": "ui"
 },
 {
@@ -6336,6 +6342,48 @@
 "t": "ui"
 },
 {
+"id": "m8vb7v",
+"zh": "雪場巡邏隊",
+"en": "Ski patrol",
+"t": "ui"
+},
+{
+"id": "948u7n",
+"zh": "打不通，或不能打？",
+"en": "No answer, or can't call?",
+"t": "ui"
+},
+{
+"id": "15tuieg",
+"zh": "<b>請纜車人員或附近任何人幫你打。</b>有些旅遊用 eSIM 只能上網，打不了 119。",
+"en": "<b>Ask lift staff or anyone nearby to call for you.</b> Some travel eSIMs are data-only and cannot call 119.",
+"t": "ui"
+},
+{
+"id": "11ubmu9",
+"zh": "<b>完全沒有訊號：</b>iPhone 14 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。",
+"en": "<b>No signal at all:</b> in Japan, iPhone 14 or later can text emergency services by satellite. You must be outdoors with a clear view of the sky. Not available on iPhones bought in mainland China and some other countries. Those bought in Hong Kong or Macao need iPhone 16e or later.",
+"t": "ui"
+},
+{
+"id": "11eserr",
+"zh": "告訴救援人員你在哪",
+"en": "Tell rescuers where you are",
+"t": "ui"
+},
+{
+"id": "rn1s4s",
+"zh": "先打電話，不用等定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。",
+"en": "Call first. Do not wait for your location. Say the run name or lift tower number you can see. Do not duck under ropes or cut into trees or valleys.",
+"t": "ui"
+},
+{
+"id": "1iv99wb",
+"zh": "車子拋錨，沒有人受傷",
+"en": "Car broken down, nobody hurt",
+"t": "ui"
+},
+{
 "id": "mgpxl5",
 "zh": "JAF 線上請求道路救援 ↗",
 "en": "Request JAF road service online ↗",
@@ -6348,15 +6396,15 @@
 "t": "ui"
 },
 {
-"id": "1yu8m8b",
-"zh": "加入目前座標",
-"en": "Add current location",
+"id": "17d6wd2",
+"zh": "告訴朋友我在哪",
+"en": "Tell a friend where I am",
 "t": "ui"
 },
 {
-"id": "c80tx4",
-"zh": "預覽求救訊息",
-"en": "Preview SOS text",
+"id": "yd8mdw",
+"zh": "<b>這不是求救。</b>朋友可能沒看到，也不會有人因此出動。",
+"en": "<b>This is not a rescue request.</b> Your friend may not see it, and nobody will be sent to help you.",
 "t": "ui"
 },
 {
@@ -6372,9 +6420,9 @@
 "t": "ui"
 },
 {
-"id": "yvrjh4",
-"zh": "分享求救訊息",
-"en": "Share SOS text",
+"id": "ynq9wh",
+"zh": "分享訊息",
+"en": "Share message",
 "t": "ui"
 },
 {
@@ -6390,45 +6438,21 @@
 "t": "ui"
 },
 {
-"id": "1verhrh",
-"zh": "需要幫忙嗎？",
-"en": "Need help?",
+"id": "kib3mu",
+"zh": "緊急狀況：打給誰",
+"en": "Emergency: who to call",
 "t": "ui"
 },
 {
-"id": "gdq39b",
-"zh": "日本境內 · 不會自動撥號或傳訊",
-"en": "Japan · No automatic calls or messages",
-"t": "ui"
-},
-{
-"id": "alapzn",
-"zh": "情況緊急請直接撥號，不用等定位。無通訊訊號時請向附近的人求助。",
-"en": "Urgent? Call now without waiting for GPS. No signal? Ask someone nearby for help.",
-"t": "ui"
-},
-{
-"id": "2u74ig",
-"zh": "查詢雪場聯絡方式",
-"en": "Look up resort contacts",
-"t": "ui"
-},
-{
-"id": "15qpcyb",
-"zh": "不要鑽繩子，不要往樹林或山谷切。向救援人員說明看得到的雪道名稱或纜車塔號碼。",
-"en": "Do not cross ropes or head into trees or valleys. Tell rescuers any visible trail name or tower number.",
+"id": "tih3pe",
+"zh": "日本境內的電話",
+"en": "Phone numbers for use in Japan",
 "t": "ui"
 },
 {
 "id": "1e54b1m",
 "zh": "定位誤差大，請補充地標",
 "en": "Low accuracy. Add a landmark.",
-"t": "ui"
-},
-{
-"id": "1wzp08l",
-"zh": "座標過期，已從訊息移除。請重新定位。",
-"en": "Expired coordinates removed. Locate again.",
 "t": "ui"
 },
 {

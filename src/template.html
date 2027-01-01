@@ -85,6 +85,7 @@ ol{padding-left:22px;margin:8px 0}li{margin:7px 0}a.call{display:flex;justify-co
 #ll small{color:var(--mut);font-size:12.5px}
 .indicator{display:inline-block;width:9px;height:9px;border-radius:50%;background:#d3881c}
 .indicator.live{background:#178250}
+.sosTop{background:#9f1723;color:#fff;border-radius:12px;padding:11px 12px;font-size:18px;font-weight:750;line-height:1.35;margin:8px 0}.patrols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin:6px 0}.patrols .call{border:0;background:#fff0f1;border-radius:10px;padding:5px 10px;flex-direction:column;align-items:flex-start;justify-content:center;font-size:13px;line-height:1.3}.patrols .call span{color:#9f1723;font-size:17px}.sosNo{padding-inline-start:20px;margin:6px 0}.sosNo a{margin-inline-start:.35em;white-space:nowrap}.xy{font-size:18px;font-weight:700}
 .fix{margin-top:9px;padding:10px 12px;border-radius:12px;background:#f0f5fa}
 #fix>bdi{display:block;font-size:19px;font-weight:750;letter-spacing:.015em;font-variant-numeric:tabular-nums}
 .fix .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px}
@@ -181,7 +182,7 @@ html.big .wbz button{min-height:46px;font-size:16px}html.big .wbg{grid-auto-rows
 <div class="top"><div class="sb"><input id="q" type="search" placeholder="找雪場、纜車、雪道、地標" autocomplete="off" aria-label="搜尋"><button class="go" id="bRoute">路線</button></div>
 <div class="chips" id="chips"></div><div class="mdr"><div class="md" id="md" role="group"></div><button class="tp" id="tp"></button></div></div>
 <div class="scale" id="scale"><b></b></div>
-<button class="lost" id="bLost">求助 SOS</button>
+<button class="lost" id="bLost">緊急電話</button>
 <div class="side"><button class="rb" id="bLang" aria-label="語言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.6 6 3.6 9S15 18 12 21c-3-3-3.6-6-3.6-9S9 6 12 3Z"/></svg></button><button class="rb" id="bN" aria-label="轉回正北"><svg viewBox="0 0 28 28" id="ndl"><path d="M14 2L19 14H9Z" fill="#d9292f"/><path d="M14 26L9 14H19Z" fill="#9fb0c0"/><text x="14" y="12.6" font-size="7" font-weight="800" fill="#fff" text-anchor="middle">N</text></svg></button>
 <button class="rb" id="bAll" aria-label="回到全圖"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 <button class="rb gps" id="bGps" aria-label="我在哪裡"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 1.8v3.4M12 18.8v3.4M1.8 12h3.4M18.8 12h3.4"/></svg></button></div>
@@ -471,14 +472,14 @@ function newbie(){st.flt="";st.route=null;st.sel=null;sheet(`<div data-peek><div
 <h3>常聽到的話是什麼意思</h3><p><b>壓雪：</b>雪道被機器壓平，比較好滑，新手選有壓雪的。<br><b>粉雪：</b>剛下的鬆雪，很好玩但新手容易陷住、站不起來。<br><b>夜滑：</b>晚上開燈滑，通常到晚上 7 點左右，人比較少。<br><b>平花：</b>在平緩雪道上做旋轉跳躍的玩法，是進階玩家的，不用管它。<br><b>車廂纜車和吊椅：</b>車廂可以坐進去避風，吊椅是露天的、腳懸空；怕冷或帶小孩先搭車廂。</p>
 <h3>帶小孩、或同行的人不滑雪</h3><p>山下基地有餐廳、咖啡、商店和溫泉，不滑雪的人可以在那裡等，不用上山吹風。帶小孩先找兒童區和教練櫃台，問兒童課程和適合的初級道。</p>
 <div class="acts"><button class="bt p" data-a="nb" data-v="rest">看休息、泡湯的地方</button><button class="bt" data-a="nb" data-v="wc">找廁所</button></div>
-<h3>安全三件事</h3><ol><li>停下來靠雪道邊，不要停在中間或轉彎看不到的地方。</li><li>不要鑽繩子、不要進樹林，回程請確認開放雪道及指標。</li><li>迷路或受傷，按紅色「求助 SOS」，照步驟做。</li></ol>`,{mini:false});tab("new");draw()}
+<h3>安全三件事</h3><ol><li>停下來靠雪道邊，不要停在中間或轉彎看不到的地方。</li><li>不要鑽繩子、不要進樹林，回程請確認開放雪道及指標。</li><li>迷路或受傷：打 119，或按紅色「緊急電話」找巡邏隊號碼。</li></ol>`,{mini:false});tab("new");draw()}
 function nbAct(v){if(v=="coach")return coShow();if(v=="tick")return tkShow();return openPoiFilter(v)}
-function home(){PM.ex=0;if(RZ){if(st.sel){rPage();return rFit()}return rPage()}NV.s=[];NV.p=null;navZ="";st.pws=null;st.route=null;st.sel=null;st.ftp=null;st.fd=0;sheet(`<section data-peek><div class="dash"><time id="japanClock">${stamp(Date.now())}</time><a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態<span aria-hidden="true">↗</span></a></div><div id="ll">${statusSummary()}</div></section>
+function home(){PM.ex=0;if(RZ){if(st.sel){rPage();return rFit()}return rPage()}NV.s=[];NV.p=null;navZ="";st.pws=null;st.route=null;st.sel=null;st.ftp=null;st.fd=0;sheet(`<section data-peek><div class="dash"><time id="japanClock">${stamp(Date.now())}</time><a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態<span aria-hidden="true">↗</span></a></div><div id="ll">${statusSummary()}</div></section>${unofficial()}
  <div class="acts">${MD=="plan"?hBtn():""}<a class="chip" href="${/^zh/.test(LG.c)?"guide.html":"guide-en.html"}" target="_blank" rel="noopener">${"使用說明"}</a></div>
  <p><b style="font-size:16px">點纜車、雪道或小房子看介紹</b></p>
 <details class="fo" data-k="how"><summary>${"怎麼看"}</summary><h3>單手操作</h3><p class="mut">長按地圖：標「我在這裡」。點兩下、第二下按住上下拖：放大縮小。點兩下：放大。兩指：縮放和轉動。</p><h3>怎麼看</h3><div class="legend">${["OPERATING","OPERATION_SLOWED","STANDBY","OPERATION_TEMPORARILY_SUSPENDED","SUSPENDED"].map(k=>`<i class="lz ${k}"></i><span>${k=="SUSPENDED"?"停駛":LST[k]}</span>`).join("")}<i style="background:#e4650f;height:7px"></i><span>粗線：車廂纜車</span><i style="background:#e4650f;height:4px"></i><span>細線：吊椅</span><i style="background:${LC[1]}"></i><span>淺藍 ${lv(1)}（官方綠線）</span><i style="background:${LC[2]}"></i><span>藍 ${lv(2)}（官方紅線）</span><i style="background:${LC[3]}"></i><span>深藍 ${lv(3)}（官方黑線）</span><i style="background:#d9292f44;height:14px"></i><span>紅色塊：禁區，不要進去（範圍約略）</span></div>
 <p class="mut">雪道名後面的數字是平均坡度和長度，點雪道看最陡幾度。</p></details><h3>出門前</h3><div class="note">風大時上層纜車常停。地圖有網路時會自動讀官方狀態，停駛的纜車會變灰，路線會避開。想自己確認可看 <a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態</a>。<span class="shortcut">${"在雪場"} → ${"更多功能"} → ${"上層停駛"}</span></div>
-${bigNote()}${phNote()}<p>${"山上以現場標誌和巡邏隊指示為準。"}</p><details class="fo" data-k="home"><summary>${"說明和資料來源"}</summary><p class="mut">纜車、雪道、道路位置：© OpenStreetMap 貢獻者（ODbL）。雪道名稱、難度、設施：Niseko United 2026-27 官方雪道圖。接駁車：官方 2026-11-28 修訂時刻表。纜車時間：官網 12/25 公告（標「約」的沒有公布）。地形：AWS Terrain Tiles。氣溫：Open-Meteo。影像：各雪場官方 YouTube 直播。樹木和小房子是示意。山上一律以現場標誌和巡邏隊指示為準。</p><p class="mut"><a href="https://github.com/marcourageous/ski" target="_blank" rel="noopener">GitHub · AGPL-3.0</a></p></details>`,{mini:true});draw()}
+${bigNote()}${phNote()}<details class="fo" data-k="home"><summary>${"說明和資料來源"}</summary><p class="mut">纜車、雪道、道路位置：© OpenStreetMap 貢獻者（ODbL）。雪道名稱、難度、設施：Niseko United 2026-27 官方雪道圖。接駁車：官方 2026-11-28 修訂時刻表。纜車時間：官網 12/25 公告（標「約」的沒有公布）。地形：AWS Terrain Tiles。氣溫：Open-Meteo。影像：各雪場官方 YouTube 直播。樹木和小房子是示意。山上一律以現場標誌和巡邏隊指示為準。</p><p class="mut"><a href="https://github.com/marcourageous/ski" target="_blank" rel="noopener">GitHub · AGPL-3.0</a></p></details>`,{mini:true});draw()}
 // Colours of the resort's own status map, so both read the same.
 const LCOL={OPERATING:["#e4650f","#ffc08c"],OPERATION_SLOWED:["#00683a","#d9e021"],STANDBY:["#fbb03b"],OPERATION_TEMPORARILY_SUSPENDED:["#662d91"],TODAY_CLOSED:["#808080"],SUSPENDED:["#808080"]};
 function mapState(l,i,areas){
@@ -692,7 +693,6 @@ $("body").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!
  else if(a=="help")lost();
  else if(a=="retryFix"){if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null}st.me=null;gps()}
  else if(a=="sosMode")chooseHelp(+v);
- else if(a=="sosDraft"){chooseHelp(rescue?.kind??3);$("rescueDraft").scrollIntoView({block:"nearest"})}
  else if(a=="sosShare"||a=="sosCopy")sendHelp(a=="sosCopy");
  else if(a=="gps")gps();else if(a=="mark")mark();else if(a=="markok"){st.pin={x:V.x,y:V.y};endMark();whereCard(st.pin);draw()}else if(a=="mehome")openRoute("me",baseV())});
 $("bRoute").onclick=()=>{PM.ex=0;st.ftp=null;st.fd=0;openRoute()};$("bN").onclick=()=>fly({r:0});$("bAll").onclick=()=>{if(RZ)return rFit();if(pmOn())return pmFit();if(!st.route&&!st.mark){st.sel=null;home()}fit(ALL,{r:0,m:6,up:1})};$("bGps").onclick=gps;$("bLost").onclick=()=>{if(st.sos&&rescue){$("body").scrollTop=0;setMini(false);return}PM.ex=0;lost()};
@@ -706,15 +706,17 @@ addEventListener("offline",()=>{
 addEventListener("online",()=>{if(!document.hidden){OS.t=0;refresh()}});
 for(const n of ["visibilitychange","pageshow","focus","pagehide"])addEventListener(n,()=>{
  if(document.hidden||n=="pagehide"){pmStop();return}
- expireHelp();checkRouteFix();draw();refresh()
+ ageHelp();checkRouteFix();draw();refresh()
 },true);
 $("tp").onclick=()=>{tCard();temp().then(()=>{if($("body").querySelector("[data-a=tre]"))tCard()})};tPill();setInterval(()=>{if(!document.hidden)refresh()},3e5);
 setInterval(()=>{if(!document.hidden&&navigator.onLine!==false){pollLifts();const k=rShown();if(k)rLive(k)}},60000);
 let reportKey=day(),boardKey="";
 setInterval(()=>{
  if(document.hidden)return;
- expireHelp();checkRouteFix();
- const keyNow=day()+jst()+Object.values(JBOARD).map(x=>Number(recent(x.at,90000))).join("");
+ ageHelp();checkRouteFix();
+ // A route opened while planning starts from the shared copy. Ask the resort itself right away.
+ if(navigator.onLine!==false&&onSnow()&&!nightly()&&Object.values(JBOARD).some(b=>b.sh)&&!recent(pollLifts.last,12000))pollLifts(true);
+ const keyNow=day()+jst()+Object.values(JBOARD).map(x=>Number(boardOk(x))).join("");
  if(keyNow!==boardKey){boardKey=keyNow;boardPaint()}
  else if($("japanClock"))updateHome();
  if($("journey")&&document.activeElement?.id!="jorigin"&&jRefresh.minute!=jst()){jRefresh.minute=jst();jRefresh()}
@@ -732,8 +734,8 @@ setInterval(()=>{
  }
 },15000);
 function weatherReady(){wbPaint();if(pmOn())pmExEval();draw()}
-const refresh=()=>{applyLive();updateHome();if(navigator.onLine!==false){pollLifts();gOff().then(weatherReady);temp();gLoad().then(weatherReady);pJma().then(weatherReady)}tPill();if(!recent(LV.t,3e5)&&navigator.onLine!==false)live().then(()=>{updateHome();jRefresh();weatherReady()})};
-for(const[i,t]of[["bRoute","路線"],["bLost","求助 SOS"]])$(i).textContent=t;for(const[i,t]of[["map","二世谷四個雪場地圖"],["q","搜尋"],["bN","轉回正北"],["bAll","回到全圖"],["bGps","我在哪裡"],["grab","展開或收合"],["bLang","語言"]])$(i).setAttribute("aria-label",t);$("q").placeholder="找雪場、纜車、雪道、地標";document.title="二世谷雪場地圖";document.documentElement.lang=LG.c;if(LG.c=="ar"){$("body").dir="rtl";$("chips").dir="rtl";$("nav").dir="rtl";$("md").dir="rtl";$("q").dir="auto"}try{if(localStorage.getItem("nskBig")=="1"){BIG=true;document.documentElement.classList.add("big")}}catch(e){}$("bLang").addEventListener("click",lgPage);
+const refresh=()=>{applyLive();updateHome();if(navigator.onLine!==false){pollLifts();gOff().then(weatherReady);temp();gLoad().then(weatherReady);pJma().then(weatherReady)}tPill();if(!recent(LV.rt,nightly()?6e5:3e5)&&navigator.onLine!==false)live().then(()=>{updateHome();jRefresh();weatherReady()})};
+for(const[i,t]of[["bRoute","路線"],["bLost","緊急電話"]])$(i).textContent=t;for(const[i,t]of[["map","二世谷四個雪場地圖"],["q","搜尋"],["bN","轉回正北"],["bAll","回到全圖"],["bGps","我在哪裡"],["grab","展開或收合"],["bLang","語言"]])$(i).setAttribute("aria-label",t);$("q").placeholder="找雪場、纜車、雪道、地標";document.title="二世谷雪場地圖";document.documentElement.lang=LG.c;if(LG.c=="ar"){$("body").dir="rtl";$("chips").dir="rtl";$("nav").dir="rtl";$("md").dir="rtl";$("q").dir="auto"}try{if(localStorage.getItem("nskBig")=="1"){BIG=true;document.documentElement.classList.add("big")}}catch(e){}$("bLang").addEventListener("click",lgPage);
 $("shot").addEventListener("click",e=>{if(e.target.closest("[data-a=yx]"))plAct("yx")});if(LG.c=="ar")$("shot").dir="rtl";track("open");chips();home();if(lgBad)say("Language file did not load. Reload to try again.");size();refresh();fit(ALL,{now:1,r:0,m:6,up:1});mdStart();
 if("serviceWorker"in navigator&&isSecureContext){
  // 新版在背景抓好了：還沒開始用就直接換，已經在用就問一聲

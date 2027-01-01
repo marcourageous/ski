@@ -1,5 +1,5 @@
 // node src/test_collect.mjs：每種官網格式用小樣本檢查；網站改版時 collect.mjs 會報錯，不會亂猜
-import fs from"node:fs";import{S,W,kokSnow,report as wxReport,jst}from"../collector/collect.mjs";const N="2026-12-26 11:00";let bad=0;const t=(k,h,w,now=N)=>{let o;try{o=S[k][1](h,now)}catch(e){o={err:e.message}}const g=o.err?"ERR":[o.on,o.w,o.all].join();if(g!=w)bad++;console.log(g==w?"PASS":"FAIL",k,g,o.at||o.err||"")};
+import fs from"node:fs";import{nsRows,S,W,kokSnow,report as wxReport,jst}from"../collector/collect.mjs";const N="2026-12-26 11:00";let bad=0;const t=(k,h,w,now=N)=>{let o;try{o=S[k][1](h,now)}catch(e){o={err:e.message}}const g=o.err?"ERR":[o.on,o.w,o.all].join();if(g!=w)bad++;console.log(g==w?"PASS":"FAIL",k,g,o.at||o.err||"")};
 // 官方雪況回報。樣本照 2027-01-01 官網的寫法
 {const D="2027-01-01 11:30",w=(k,html,want,now=D)=>{let g;try{const o=wxReport(k,html,now);g=o&&jst(o.t)+" "+JSON.stringify({sky:o.sky,a:o.a,r:o.r})}catch(e){g="ERR "+e.message}const ok=want instanceof RegExp?want.test(g):g===want;if(!ok)bad++;console.log(ok?"PASS":"FAIL",k,"雪況",ok?"":g)};
 const ru=(t,n="55cm",c="-2℃")=>`<h3>Weather Report</h3><p class="date-time">更新日時 : ${t}</p><ul>`+["ウエストMt.","イーストMt.","Mt.イゾラ"].map(x=>`<li>${x} <ul><li><span class="temperature">${c}</span></li><li><dl><dt>積雪量</dt><dd>${n}</dd></dl> <dl><dt>24時間降雪量</dt><dd>+10cm</dd></dl> <dl><dt>雪質</dt><dd>湿雪</dd></dl> <dl><dt>総降雪量</dt><dd>161cm</dd></dl></li></ul></li>`).join("");
@@ -67,6 +67,13 @@ rows("pr","2026年12月26日 本日9時より今金町ピリカスキー場の�
 rows("pr","2026年12月26日 本日は強風のため営業中止といたします。［お知らせ］","リフト|X|||w");
 rows("nn",`UPDATE:2026/12/2612:00<th>リフト運行状況</th><td class="title lift pair">第１ペアリフト</td> <td>9:00〜16:00</td> <td>○</td><td class="title lift pair">第１ペアリフト(ナイター)</td> <td>17:00〜20:30</td> <td>○</td></table>`,"第1ペアリフト|R|9:00|20:30|");
 rows("kd",`<div class="day">2026年12月26日（土）</div> <div class="time">7:00更新</div><div class="name">ロープウェイ</div><div class="status">運休(強風)<BR>CLOSED</div>`,"ロープウェイ|X|||w");
+// 黑岳：要讀官網寫的時間，過了最後一班上山（不是下山）就算收班
+const kdh=`<div class="day">2026年12月26日（土）</div> <div class="time">12:00更新</div><div class="name">ロープウェイ</div>\n<div class="status">運行<BR>OPEN</div>\n<div class="time"><span class="small">8:00～15:00(上り最終14:20)</span></div></div><div class="name">リフト</div><div class="status">運行<BR>OPEN</div><div class="time"><span class="small">9:00～14:20</span></div>`;
+rows("kd",kdh,"ロープウェイ|R|8:00|14:20| / リフト|R|9:00|14:20|");
+for(const[h,w]of[["14:10","2"],["14:30","0"]]){const g=String(S.kd[1](kdh,"2026-12-26 "+h).on);if(g!=w)bad++;console.log(g==w?"PASS":"FAIL","kd "+h+" 開幾條",g==w?"":g)}
+// 二世谷共用一份：欄位名字跟官方看板一樣，新聞只留接駁車停駛那一句
+{const q=(k,o)=>{try{return JSON.stringify(nsRows(k,JSON.stringify(o)))}catch(e){return "ERR"}},x={id:250,name:"A",status:"OPERATING",updateDate:"2026-12-20T00:30:00Z",start_time:"8:30",end_time:null,comment:"x"};
+ for(const[n,g,w]of[["lift",q("lift",{results:[x]}),'[{"id":250,"name":"A","status":"OPERATING","updateDate":"2026-12-20T00:30:00Z","start_time":"8:30"}]'],["lift 空的",q("lift",{results:[]}),"ERR"],["格式變了",q("slope",{}),"ERR"],["news",q("news",{0:{id:1,message:"Hello. Shuttle bus is suspended today. Bye"},1:{id:2,message:"Snow"}}),'[{"message":"Shuttle bus is suspend"}]']]){if(g!=w)bad++;console.log(g==w?"PASS":"FAIL","二世谷 "+n,g==w?"":g)}}
 // 共用看板：不是今天寫的「今天收班」，還沒開門＝準備中，否則＝停駛；休止不算進總數
 const old=(h,s="TODAY_CLOSED")=>JSON.stringify({results:[{name:"A",status:s,updateDate:"2026-12-20T00:30:00Z",start_time:h,end_time:h&&"15:00"},{name:"第4リフト（休止）",status:"SUSPENDED",updateDate:"2026-12-20T00:30:00Z"}]});
 rows("sa",old(""),"A|X||| / 第4リフト(休止)|X|||");rows("sa",old("12:00"),"A|B|12:00|15:00| / 第4リフト(休止)|X|||");t("sa",old("9:00","OPERATING"),"1,0,1");
