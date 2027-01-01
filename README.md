@@ -25,11 +25,11 @@ Set "My place" and the app opens on the board of your nearest ski area. Without 
 - **去哪滑**：今天哪個雪場開、日場和夜滑到幾點。陣風 50 km/h 以上不推薦，改列附近的替代雪場。
 - **纜車狀態**：23 個雪場的官方逐條狀態，顏色和斑馬紋跟官網一樣。旭之丘和 Canmore 的官網沒有逐條狀態。
 - **路線**：二世谷四區的滑行、步行和接駁車路線，寫出最晚幾點要出發。
-- **找平花、找粉雪、雪票、教練、美食、求助 SOS**。
+- **找平花、找粉雪、雪票、教練、美食、緊急電話**。
 
 ## English
 
-A single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and an SOS helper. It runs on GitHub alone. No server or home computer is involved.
+A single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and who to call in an emergency. It runs on GitHub alone. No server or home computer is involved.
 
 ## 怎麼運作
 
@@ -38,7 +38,9 @@ A single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of t
 原始碼 main ──合併後────▶ 建置、測試 ────────▶ GitHub Pages ──▶ 手機
 ```
 
-- 二世谷四區、Kiroro、Sahoro、Mt. Racey、盤溪：手機也會直接讀官方看板。
+- 二世谷四區：在雪場時，手機每分鐘直接讀官方看板；在家看的是 GitHub 代讀的共用檔，人再多也不會塞爆雪場的看板。
+- Kiroro、Sahoro、Mt. Racey、盤溪：共用檔太舊時，手機會直接讀官方看板。
+- 超過 15 分鐘沒讀到的狀態不算數，寫「未確認」。
 - 其他雪場的官網不允許別的網頁讀取，所以由 [`lift status`](.github/workflows/status.yml) 代讀。
 - 風和雪的預報是 Open-Meteo，不是實測。
 

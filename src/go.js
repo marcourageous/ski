@@ -57,7 +57,9 @@ function takeWx(W){
  for(const k of WBX){const v=Object.hasOwn(W,k)?W[k]:null;if(!v||!recent(v.t,1296e5)||v.t<(OS.wx[k]?.t||0)||!Array.isArray(v.r)||!v.r.length||v.r.length>4)continue;
   OS.wx[k]={t:v.t,d:v.d?1:0,u:v.u?1:0,sky:s(v.sky,16),a:cell(v.a),r:v.r.map(x=>({...cell(x),p:[0,1,2].includes(x?.p)?x.p:2,n:s(x?.n,16),j:s(x?.j,16)}))}}
 }
-function gTake(o){takeSnow("ko",o?.snow?.ko);takeWx(o?.wx);if(!o||!o.r)return;for(const k in o.r){const x=o.r[k];if(x?.invalid===true&&recent(x.got)&&x.got>=((OS.r[k]||{}).got||0)){OS.r[k]={invalid:true,got:x.got};continue}if(x&&gInt(x.all)&&Object.hasOwn(x,"on")&&Number.isInteger(x.on)&&x.on>=0&&x.on<=x.all&&recent(x.got)&&x.got>((OS.r[k]||{}).got||0))OS.r[k]={on:gInt(x.on),w:gInt(x.w),all:gInt(x.all),at:gStr(x.at),p:x.p?1:0,y:x.y?1:0,got:+x.got,L:gRows(x.L)}}}
+// Lift status GitHub read for the other resorts counts for 15 minutes. After that it is unknown, never "still open".
+const GOT=9e5;
+function gTake(o){takeShared(o?.ns);takeSnow("ko",o?.snow?.ko);takeWx(o?.wx);if(!o||!o.r)return;for(const k in o.r){const x=o.r[k];if(x?.invalid===true&&recent(x.got,GOT)&&x.got>=((OS.r[k]||{}).got||0)){OS.r[k]={invalid:true,got:x.got};continue}if(x&&gInt(x.all)&&Object.hasOwn(x,"on")&&Number.isInteger(x.on)&&x.on>=0&&x.on<=x.all&&recent(x.got,GOT)&&x.got>((OS.r[k]||{}).got||0))OS.r[k]={on:gInt(x.on),w:gInt(x.w),all:gInt(x.all),at:gStr(x.at),p:x.p?1:0,y:x.y?1:0,got:+x.got,L:gRows(x.L)}}}
 // One official lift: [name, state, from, to, reason]. A list with one unreadable row is not trusted at all.
 const LK={R:"OPERATING",D:"OPERATION_SLOWED",B:"STANDBY",T:"OPERATION_TEMPORARILY_SUSPENDED",C:"TODAY_CLOSED",X:"SUSPENDED"},gNoCount=/エスカレ|ロープリフト|休止/;
 function gRows(L){
@@ -78,7 +80,7 @@ function gCount(L,now){
 // What to show per lift: the page was just read, and it is about today.
 function gBoard(k){
  const x=OS.r[k];
- if(!x?.L?.length||!recent(x.got))return null;
+ if(!x?.L?.length||!recent(x.got,GOT))return null;
  if(!x.at)return x.y?x:null;
  return x.y?recent(gAt(x),30*864e5)&&x:x.at.slice(0,10)==day()&&x;
 }
@@ -86,7 +88,7 @@ const gJ=t=>new Date(t+324e5).toISOString().slice(0,16).replace("T"," "),gAt=x=>
 // got: when the page was read. at: what the page says about itself: the time of today's notice, only
 // today's date (00:00) or, on a live board (y), the last time anything changed. Some live boards say nothing.
 const gNew=x=>{
- if(!x||!recent(x.got))return false;
+ if(!x||!recent(x.got,GOT))return false;
  if(x.y&&!x.at)return true;
  if(!/^\d{4}-\d\d-\d\d (?:[01]\d|2[0-3]):[0-5]\d$/.test(x.at)||gAt(x)>Date.now())return false;
  if(x.y)return recent(gAt(x),30*864e5);
@@ -122,7 +124,8 @@ async function gOff(){
 }
 // GitHub reads the resorts' pages (.github/workflows/status.yml). A fork on GitHub Pages reads its own copy.
 const SU=(()=>{const l=globalThis.location,m=/^([\w-]+)\.github\.io$/.exec(l?.hostname||""),p=(l?.pathname||"").split("/")[1];return`https://raw.githubusercontent.com/${m&&p?m[1]+"/"+p:"marcourageous/ski"}/status/status.js`})();
-async function statusFile(){
+const statusFile=()=>statusFile.p||(statusFile.p=statusRead().finally(()=>statusFile.p=null));
+async function statusRead(){
  const c=new AbortController(),k=setTimeout(()=>c.abort(),7000);
  try{const r=await fetch(SU+"?"+Math.floor(Date.now()/3e4),{signal:c.signal,cache:"no-store"});if(!r.ok)return false;gTake(JSON.parse((await r.text()).match(/^skiStatus\((.*)\);?\s*$/s)[1]));return true}catch(e){return false}finally{clearTimeout(k)}
 }
@@ -148,7 +151,7 @@ function gSt(o,r,d,now){
  // Gusts of 50 or more all day: say plainly that it is open, but never recommend it.
  const gusty=o.s===0&&Number.isFinite(o.mx),gust=gusty?gKm(o):o.why;
  const bad=OS.r[r.k];
- if(!d&&now>=510&&now<930&&((r.k=="ns"&&D.lifts.some((l,i)=>unknownLift(i)))||(bad?.invalid&&recent(bad.got))))
+ if(!d&&now>=510&&now<930&&((r.k=="ns"&&D.lifts.some((l,i)=>unknownLift(i)))||(bad?.invalid&&recent(bad.got,GOT))))
   return {...o,s:-1,soft:0,invalid:true,why:"沒有即時狀態"};
  const summary=r.k=="ns"&&!d&&now>=510&&now<930?jSummary():null;
  if(summary){

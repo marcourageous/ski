@@ -4,7 +4,10 @@
 // L 每條：[官網寫的名字, 狀態, 開始, 結束, 原因]，狀態 R 運行、D 減速、B 準備中、T 暫停、C 今天收班、X 停駛；原因 w＝風
 // 官網有些狀態只畫在動畫線條上（class），沒有文字，所以要讀 class。沒看過的狀態一律報錯，不猜。
 import fs from"node:fs";import path from"node:path";import{fileURLToPath,pathToFileURL}from"node:url";
-const UA={"User-Agent":"Mozilla/5.0 (ski-map status reader)"};
+// Says who is asking, so a resort can contact the project instead of guessing.
+const UA={"User-Agent":`Mozilla/5.0 (compatible; ski-map status reader; +https://github.com/${process.env.GITHUB_REPOSITORY||"marcourageous/ski"})`};
+// One short hiccup should not turn a resort into "unknown", so try twice.
+const grab=async u=>{for(let i=0;;i++)try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);return await r.text()}catch(e){if(i)throw e;await new Promise(r=>setTimeout(r,2500))}};
 export const jst=(t=Date.now())=>new Date(t+324e5).toISOString().slice(0,16).replace("T"," ");
 const strip=s=>s.replace(/<!--[\s\S]*?-->/g,""),txt=s=>strip(s).replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
 const stamp=(s,re)=>{const m=s.match(re);if(!m)return"";const[,y,mo,d,h="00",mi="00"]=m;return`${y}-${mo.padStart(2,"0")}-${d.padStart(2,"0")} ${h.padStart(2,"0")}:${mi.padStart(2,"0")}`};
@@ -72,7 +75,7 @@ te:["https://sapporo-teine.com/snow/gelande-report",(t,now)=>{const s=strip(t);r
 km:["https://www.kamui-skilinks.com/today/",(t,now)=>{const s=t.replace(/<!-- -->/g,"");return board(all(s,/today-page__lift-name">([^<]+)<\/span><span class="today-page__lift-status[^>]*>.*?<\/span>([^<]+)(?:<span class="today-page__lift-hours">([^<]*))?/g,m=>row(m[1],word(m[2]),hours(m[3]||""))),now,stamp(s,/mountain-stamp"[^>]*>(\d{4})\.(\d+)\.(\d+)\s+(\d+):(\d+)/))}],
 tm:["https://www.snowtomamu.jp/winter/ski/ski-slope/condition/",(t,now)=>{const s=strip(t),seen=new Set(),st=c=>/temp|suspend/.test(c)?"T":/schedule|survey|wait|prepar/.test(c)?"B":/stop|close/.test(c)?"X":/slow/.test(c)?"D":/run|open/.test(c)?"R":"?";
  return board(all(cut(s,'class="lift-map"',"\u0000"),/class="lift-name \w+ ([\w-]+)[^"]*"[^>]*>([^<]*)/g,m=>row(m[2],st(m[1]),tmHours(name(m[2]),now.slice(5,10)))).filter(r=>!seen.has(r[0])&&seen.add(r[0])),now,stamp(s,/js-lift-updated">\s*(\d{4})\.(\d+)\.(\d+)\s+(\d+):(\d+)/))}],
-kd:["https://www.rinyu.co.jp/kurodake/",(t,now)=>{const s=strip(t),d=s.match(/class="day">(\d{4})年\s*(\d+)月\s*(\d+)日[\s\S]*?class="time">(\d+):(\d+)/);return board(all(s,/class="name">(ロープウェイ|リフト)<\/div>\s*<div class="status">([\s\S]*?)<\/div>/g,m=>row(m[1],word(txt(m[2])),["",""],wind(m[2]))),now,d?stamp(d.slice(1).join(" "),/(\d+) (\d+) (\d+) (\d+) (\d+)/):"")}],
+kd:["https://www.rinyu.co.jp/kurodake/",(t,now)=>{const s=strip(t),d=s.match(/class="day">(\d{4})年\s*(\d+)月\s*(\d+)日[\s\S]*?class="time">(\d+):(\d+)/);return board(all(s,/class="name">(ロープウェイ|リフト)<\/div>\s*<div class="status">([\s\S]*?)<\/div>(?:\s*<div class="time">([\s\S]*?)<\/div>)?/g,m=>{const h=hours(txt(m[3]||"")),u=/最終\s*(\d{1,2}):(\d{2})/.exec(txt(m[3]||"").normalize("NFKC"));if(u&&h[0])h[1]=hm(u[1],u[2]);return row(m[1],word(txt(m[2])),h,wind(m[2]))}),now,d?stamp(d.slice(1).join(" "),/(\d+) (\d+) (\d+) (\d+) (\d+)/):"")}],
 ad:["https://asahidake.hokkaido.jp/ja/",(t,now)=>{const s=strip(t),m=s.match(/class="statusTxt">([\s\S]*?)<\/p>/);if(!m)throw Error("格式變了");
  const u=txt(m[1]),a=u.split("※")[0],k=/終了/.test(a)?"C":/運休|中止/.test(a)?"X":/見合|調整/.test(a)?"T":/待|予定/.test(a)?"B":/運行/.test(a)?"R":"?",f=txt((s.match(/class="firstTime">([\s\S]*?)<\/td>/)||[])[1]||"").match(/(\d+):(\d+)/),l=txt((s.match(/class="lastTime">([\s\S]*?)<\/td>/)||[])[1]||"").match(/(\d+):(\d+)/);
  const at=stamp(s,/dateTxt">\s*(\d{4})\/(\d+)\/(\d+)/),next=at.slice(0,10)>now.slice(0,10);
@@ -138,9 +141,29 @@ export function report(k,text,now=jst()){
  return{t,...(o.day?{d:1}:{}),...(k=="fu"?{}:{u:1}),...(o.sky?{sky:o.sky}:{}),...(Object.keys(a).length?{a}:{}),r}
 }
 const wx={};
-async function read(u){const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);return r.text()}
-async function one(k,now){const[u,f]=S[k],r=await fetch(u+(k=="fu"?"?c="+Date.now():""),{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();if(typeof W[k]=="function")try{wx[k]=report(k,t,now)}catch{wx[k]=null}return f(t,now)}
-async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.js");let old={},snow={},oldWx={};try{const saved=JSON.parse(fs.readFileSync(f,"utf8").match(/^skiStatus\((.*)\);?\s*$/s)[1]);old=saved.r||{};oldWx=saved.wx||{};if(saved.snow?.ko&&Number.isFinite(saved.snow.ko.t)&&jst(saved.snow.ko.t).slice(0,10)===now.slice(0,10))snow.ko=saved.snow.ko}catch{}
+// Niseko United and the other resorts on the same board. Phones of people planning at home read this copy;
+// phones on the slopes ask the board themselves. Same field names as the board, so the app treats both alike.
+const YB="https://web-api.yukiyama.biz/web-api/",FIELDS={
+ lift:["id","name","status","updateDate","start_time","end_time"],slope:["name","status","updateDate","end_time","groomed"],
+ weather:["name","snow_accumulation","snow_accumulation_difference","temperature","wind_speed","snow_state","weather","updateDate"]};
+export const nsUrl=(k,id)=>YB+(k=="lift"||k=="slope"?`latest-facility/backward?facilityType=${k}&lang=${k=="lift"?"ja":"en"}&skiareaId=${id}`:k=="weather"?`latest-weather/backward?lang=ja&skiareaId=${id}`:`news/backward?lang=en&limit=2&skiareaId=${id}`);
+export function nsRows(k,text){
+ // The news feed is a plain object of numbered items; the others are {results:[...]}.
+ const j=JSON.parse(text),L=k=="news"&&j&&!j.results?Object.values(j).filter(x=>x?.id):j?.results;if(!Array.isArray(L))throw Error("格式變了");
+ if(k=="news")return L.map(x=>/(shuttle|bus)[^.]*(suspend|cancel)/i.exec(x.message||"")?.[0]).filter(Boolean).map(message=>({message:message.slice(0,300)}));
+ if(k=="lift"&&!L.length)throw Error("找不到纜車表");
+ return L.map(x=>Object.fromEntries(FIELDS[k].filter(f=>x[f]!=null).map(f=>[f,x[f]])))
+}
+const NSK=[390,379,394,393].flatMap(id=>["lift","slope","weather","news"].map(k=>[k,id])).concat([392,381,396,404].map(id=>["weather",id]));
+async function niseko(old={}){
+ const d={},bad=[];
+ // A failed read keeps the last copy with its own time. The app drops it when it is too old.
+ await Promise.all(NSK.map(async([k,id])=>{const n=k+"/"+id;try{d[n]={L:nsRows(k,await grab(nsUrl(k,id))),t:Date.now()}}catch(e){bad.push(n+" "+e.message);if(old[n]&&Date.now()-old[n].t<9e5)d[n]=old[n]}}));
+ return {d,bad}
+}
+async function one(k,now){const[u,f]=S[k],t=await grab(u+(k=="fu"?"?c="+Date.now():""));if(typeof W[k]=="function")try{wx[k]=report(k,t,now)}catch{wx[k]=null}return f(t,now)}
+async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.js");let old={},snow={},oldWx={},oldNs={};try{const saved=JSON.parse(fs.readFileSync(f,"utf8").match(/^skiStatus\((.*)\);?\s*$/s)[1]);old=saved.r||{};oldWx=saved.wx||{};oldNs=saved.ns||{};if(saved.snow?.ko&&Number.isFinite(saved.snow.ko.t)&&jst(saved.snow.ko.t).slice(0,10)===now.slice(0,10))snow.ko=saved.snow.ko}catch{}
+ const nsJob=niseko(oldNs);
  const weather=(async()=>{
   try{
    const r=await fetch("https://www.sapporo-kokusai.jp/",{headers:UA,signal:AbortSignal.timeout(12000)});
@@ -151,10 +174,10 @@ async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.j
   }catch{return "unavailable"}
  })();
  await Promise.all(Object.keys(S).map(async k=>{try{out[k]={...await one(k,now),got:Date.now()}}catch(e){bad.push(k+" "+(e.cause?.code||e.message));if(["沒看過的狀態","缺少更新時間"].includes(e.message))out[k]={invalid:true,got:Date.now()};else if(old[k])out[k]=old[k]}}));
- await Promise.all(Object.keys(W).filter(k=>Array.isArray(W[k])).map(async k=>{try{wx[k]=report(k,await read(W[k][0]),now)}catch{wx[k]=null}}));
+ await Promise.all(Object.keys(W).filter(k=>Array.isArray(W[k])).map(async k=>{try{wx[k]=report(k,await grab(W[k][0]),now)}catch{wx[k]=null}}));
  // 讀不到就留著上一次的，36 小時後丟掉。回報時間照官網寫的，不會看起來像新的
  const keep={},noWx=[];for(const k of Object.keys(W)){const v=wx[k]||oldWx[k];if(!wx[k])noWx.push(k);if(v&&Date.now()-v.t<1296e5)keep[k]=v}
- const koSnow=await weather;
- fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(f+".tmp",`skiStatus(${JSON.stringify({t:Date.now(),r:out,snow,wx:keep})});\n`);fs.renameSync(f+".tmp",f);
- console.log(JSON.stringify({now,koSnow,ok:Object.keys(S).length-bad.length,all:Object.keys(S).length,bad,wx:Object.keys(keep).length,noWx}));if(process.env.V)for(const k in keep)console.log("wx",k,jst(keep[k].t),JSON.stringify(keep[k]));return out}
+ const koSnow=await weather,ns=await nsJob;
+ fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(f+".tmp",`skiStatus(${JSON.stringify({t:Date.now(),r:out,snow,wx:keep,ns:ns.d})});\n`);fs.renameSync(f+".tmp",f);
+ console.log(JSON.stringify({now,koSnow,ok:Object.keys(S).length-bad.length,all:Object.keys(S).length,bad,wx:Object.keys(keep).length,noWx,nsBad:ns.bad}));if(process.env.V)for(const k in keep)console.log("wx",k,jst(keep[k].t),JSON.stringify(keep[k]));return out}
 if(import.meta.url===pathToFileURL(process.argv[1]||"").href)main(process.argv[2]||path.join(path.dirname(fileURLToPath(import.meta.url)),"../status")).then(o=>{if(process.env.V)for(const k in o)console.log(k,JSON.stringify(o[k]))});
