@@ -28,6 +28,7 @@
 - [ ] 逐一打開官網，看纜車狀態的寫法有沒有變。
 - [ ] 重查 `src/hours.json`、`src/regions.json` 的營業期間、`src/tickets.json`。
 - [ ] 重查接駁車時刻表、二世谷四區緊急電話。
+- [ ] 執行 `python src/places.py` 重抓飯店和車站名單；有人回報找不到的中文說法，加進 `src/place_words.json`。
 
 ## 發新版
 
