@@ -26,7 +26,9 @@
 
 - [ ] 用手動執行確認 `lift status` 還開著。
 - [ ] 逐一打開官網，看纜車狀態的寫法有沒有變。
+- [ ] `lift status` 的紀錄裡 `noWx` 是讀不到雪況的雪場。官網改版的話，改 `collector/collect.mjs` 的 `W`，樣本加進 `src/test_collect.mjs`。
 - [ ] 重查 `src/hours.json`、`src/regions.json` 的營業期間、`src/tickets.json`。
+- [ ] 看一遍 `docs/guide.md` 和 `docs/guide-en.md`，跟 App 對得上嗎；按鈕改名要一起改。
 - [ ] 重查接駁車時刻表、二世谷四區緊急電話。
 - [ ] 執行 `python src/places.py` 重抓飯店和車站名單；有人回報找不到的中文說法，加進 `src/place_words.json`。
 

@@ -138,7 +138,7 @@ t("找粉雪：雪量分級、暖和強風會扣、關門的不當首選、沒�
  T.GO.h=null;T.pShow();const f=/讀不到雪的預報/.test(body())&&!/undefined|NaN/.test(body());st.pw=0;st.pd=0;Object.assign(st.g,sv);return a&&b&&near&&lf&&ms&&c&&d&&ok&&f});
 t("找粉雪：測站、氣象廳說明、沒壓雪的雪道會列出來，外來文字不會變成網頁碼",()=>{T.AM.h="2026122811";T.AM.s={16217:[4,10,78]};T.AM.o={"016000":{a:"後志",t:"2026-12-28 10:30",x:"<b>雪",got:FD.t}};LV.day="2026-12-28";LV.t=FD.t;LV.run={Vsuperstition:{t:FD.t,s:"OPEN",c:"",g:0},Hsuper:{t:FD.t,s:"CLOSED",c:"",g:0}};LV.wx={H:[{top:true,d:"<i>18",sn:195,q:"粉雪",t:FD.t-36e5}]};st.pw=1;st.pd=0;T.pShow();const b=body();T.AM.s={};T.AM.o={};LV.run={};LV.wx={};LV.day="";LV.t=0;st.pw=0;reset();return/10 cm/.test(b)&&/&lt;b&gt;雪/.test(b)&&!/<i>18/.test(b)&&/Superstition/.test(b)&&!/Super（/.test(b)});
 t("去哪滑：不在營業期間就說沒營業",()=>{const r={...T.gR()[0],k:"zz",se:["2027-01-10","2027-03-31"]};return T.gEval(r,1,600).cl&&T.gEval(r,1,600).s==0});
-t("上排按鈕跟著畫面切：同時只有一個亮，開卡片就都不亮",()=>{const on=()=>($("chips").innerHTML.match(/data-f="(\w+)" aria-pressed="true"/g)||[]).map(x=>x.match(/"(\w+)"/)[1]).join();const o=[];T.GO.h=null;T.gShow();o.push(on());T.pShow();o.push(on());T.camSheet("all","");T.tab("cam");o.push(on());T.liftCard(2);o.push(on());T.home();o.push(on());return o.join("|")=="go|pow|cam||"&&!/class="chip hot"/.test($("chips").innerHTML)});
+t("上排按鈕跟著畫面切：同時只有一個亮，開卡片就都不亮",()=>{const on=()=>($("chips").innerHTML.match(/data-f="(\w+)" aria-pressed="true"/g)||[]).map(x=>x.match(/"(\w+)"/)[1]).join();const o=[];T.GO.h=null;T.gShow();o.push(on());T.pShow();o.push(on());T.mdSet("slope");T.camSheet("all","");T.tab("cam");o.push(on());T.mdSet("plan");T.liftCard(2);o.push(on());T.home();o.push(on());return o.join("|")=="go|pow|cam||"&&!/class="chip hot"/.test($("chips").innerHTML)});
 t("導航：每個雪場都有 Google 地圖名稱，座標離雪場 3 公里內",()=>Object.keys(T.NAV).length==29&&T.RGS.every(g=>g.r.every(r=>r.k=="ns"||T.NAV[r.k]&&Math.hypot((T.NAV[r.k][1]-r.p[0])*111,(T.NAV[r.k][2]-r.p[1])*81)<3)));
 for(const[q,w]of[["Ki hotel","木ニセコ"],["ki niseko","木ニセコ"],["木二世谷","木ニセコ"],["二世谷希爾頓","Hilton Niseko Village"],["Hiltn Niseko","Hilton Niseko Village"],["柏悅","パークハイアット ニセコHANAZONO"],["二世谷","ニセコ町"],["俱知安","倶知安駅"],["札幌車站","札幌駅"],["札幌格蘭大飯店","札幌グランドホテル"],["新千歲機場","新千歳空港"],["Rusutsu Resort Hotel","ルスツリゾートホテル"],["薄野","すすきの"]])
  t(`我的地點：沒有網路也找得到「${q}」`,()=>{const r=T.plFind(q)[0];return r&&r.n==w&&r.la>41&&r.la<46&&r.lo>139&&r.lo<146});
@@ -151,7 +151,7 @@ t("雪票：清單和每張卡都開得起來，沒合作就不出現優惠",()=
 const plDays=(d0,n)=>Array.from({length:n},(_,i)=>new Date(FD.t+(i+d0)*864e5+324e5).toISOString().slice(0,10)),plFc=()=>{const D7=plDays(-1,7),f=()=>({t:D7.flatMap(d=>Array.from({length:24},(_,h)=>d+"T"+String(h).padStart(2,"0")+":00")),g:Array(168).fill(20),s:Array(168).fill(.6),c:Array(168).fill(-9),cc:Array(168).fill(80),rn:Array(168).fill(0)});T.GO.h={};T.RGS.forEach(g=>g.r.forEach(r=>T.GO.h[r.k]=f()))};
 t("行程表：二世谷排接駁車和最晚離開，其他雪場排車程，超過預報就直說",()=>{plFc();const P=T.PL(),d=plDays(0,20);P.length=0;P.push({o:d[1],k:"ns",a:"A",t:510,n:""},{o:d[2],k:"ru",a:"A",t:510,n:"10:00 上課<b>"},{o:d[12],k:"ki",a:"A",t:510,n:""});const r=P.map(T.plRow);T.plShow();const b=body();T.plShot();const s=$("shot").innerHTML;const fd=st.fd;return r[0].bus&&/接駁車/.test(r[0].go[1])&&/最晚 \d+:\d\d 離開/.test(r[0].back)&&/約 9:25 到/.test(r[1].go[0])&&!r[2].f&&/還沒有預報/.test(s)&&(s.match(/<tr>/g)||[]).length==4&&!/上課<b>/.test(s+b)&&!/undefined|NaN|null/.test(b+s)&&!fd});
 t("行程表：過去的日子不顯示，加一天不會撞日期，改完會排序，亂填不收",()=>{const P=T.PL(),d=plDays(-3,20);P.length=0;P.push({o:d[0],k:"ns",a:"A",t:510,n:""});const a=T.plUp().length==0;T.plAct("ya");T.plAct("ya");const b=T.plUp().length==2&&new Set(P.map(x=>x.o)).size==3;const i=P.length-1;T.plSet(i,"k","zzz");T.plSet(i,"a","Q");T.plSet(i,"t","");const c=P[i].k=="ns"&&P[i].a=="A"&&P[i].t==510;T.plSet(i,"a","Z");T.plSet(i,"t","07:45");return a&&b&&c&&P[i].a=="Z"&&P[i].t==465});
-t("停車場：盤溪標混雜和有位子，昨天的不當即時，明天不顯示，外來文字不變網頁碼",()=>{const n=FD.t-6e5;T.PK.r={ba:[{n:"<i>P1",s:"CONGESTION",t:n},{n:"P4",s:"AVAILABLE",t:n},{n:"P5",s:"FULL",t:FD.t-864e5}]};st.pw=1;st.pd=0;const a=T.pkHtml("ba");st.pd=1;const b=T.pkHtml("ba");st.pd=0;const c=T.pkHtml("ns");T.PK.r={};st.pw=0;return /混雜/.test(a)&&/有位子/.test(a)&&!/滿了/.test(a)&&!/<i>P1/.test(a)&&b==""&&/niseko\.co\.jp\/live/.test(c)&&T.pkHtml("on")==""});
+t("停車場：盤溪標混雜和有位子，昨天的不當即時，明天不顯示，外來文字不變網頁碼",()=>{T.home();const n=FD.t-6e5;T.PK.r={ba:[{n:"<i>P1",s:"CONGESTION",t:n},{n:"P4",s:"AVAILABLE",t:n},{n:"P5",s:"FULL",t:FD.t-864e5}]};st.pw=1;st.pd=0;const a=T.pkHtml("ba");st.pd=1;const b=T.pkHtml("ba");st.pd=0;const c=T.pkHtml("ns");T.PK.r={};st.pw=0;return /混雜/.test(a)&&/有位子/.test(a)&&!/滿了/.test(a)&&!/<i>P1/.test(a)&&b==""&&/niseko\.co\.jp\/live/.test(c)&&T.pkHtml("on")==""});
 t("匿名統計：沒設定就不送，送的內容沒有住處、地址、行程，關掉就停",()=>{const F=box.fetch,o=box.navigator.onLine,S=[],LS={};const g=box.localStorage.getItem,p=box.localStorage.setItem,rm=box.localStorage.removeItem;box.fetch=(u,q)=>{S.push([u,q.body]);return Promise.resolve({})};box.navigator.onLine=true;box.crypto={randomUUID:()=>"id-1"};box.localStorage.getItem=k=>LS[k]??null;box.localStorage.setItem=(k,v)=>LS[k]=v;box.localStorage.removeItem=k=>{delete LS[k]};const k0=T.PH.k;T.PH.k="";const a=T.track("open")===false&&S.length==0&&T.phNote()=="";T.PH.k="phc_test";const L0=box.location;box.location={hostname:"example.github.io",search:""};const fork=T.track("open")===false&&S.length==0;box.location={hostname:"marcourageous.github.io",search:"?from=Line-1"};T.PL().push({o:"2026-12-30",k:"ru",a:"A",t:510,n:"秘密"});T.track("feature","pow");T.track("feature","<x>");const j=S[0]?JSON.parse(S[0][1]):{};const b=S.length==1&&j.properties.feature=="pow"&&j.distinct_id=="id-1"&&j.properties.$process_person_profile===false&&Object.keys(j.properties).sort().join()=="$geoip_disable,$ip,$process_person_profile,app,feature,from,installed,lang,region"&&j.properties.from=="line-1"&&/^\d+\.\d+/.test(j.properties.app)&&!/秘密|42\.8/.test(S[0][1]);T.phAct();const c=T.track("open")===false&&!LS.nskId;T.phAct();const n9=S.length,rs=T.track("resort","te")===true&&JSON.parse(S.at(-1)[1]).properties.resort=="te"&&T.track("resort","<x>")===false&&S.length==n9+1;box.location=L0;T.PH.k=k0;T.PL().length=0;box.fetch=F;box.navigator.onLine=o;box.localStorage.getItem=g;box.localStorage.setItem=p;box.localStorage.removeItem=rm;T.home();return a&&b&&c&&fork&&rs});
 t("各雪場周邊：23 個都有大底圖、道路，圖比雪道範圍大，設施卡開得起來，縮到最小也不會露出空白",()=>{let ok=true,po=0;for(const k of T.RM){let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps",k+".js"),"utf8"))(x=>m=x);const b=m.b,B=m.B;ok=ok&&B[0]<b[0]&&B[1]<b[1]&&B[2]>b[2]&&B[3]>b[3]&&m.rd.length>10&&/^UklGR/.test(m.bi);T.rSet(m);T.rPage();for(let i=0;i<30;i++)T.zoomAt(200,300,.7);for(const[x,y]of[[-1e6,-1e6],[1e6,1e6]]){Object.assign(T.V(),{x,y});T.clamp();const V=T.V(),h=390/V.s,v=760/V.s;ok=ok&&V.x-h>B[0]-h&&V.x+h<B[2]+h&&V.y-v>B[1]-v&&V.y+v<B[3]+v&&h<=B[2]-B[0]+1&&v<=B[3]-B[1]+1}T.rPaint();m.po.forEach((o,i)=>{po++;T.rPoi(i);ok=ok&&!/undefined|NaN|null/.test(body())&&/maps\/dir/.test(body())})}T.rOut();T.home();return ok&&po>150});
 const map=$("map"),ev=(ty,x,y,ts,id=1)=>map.fire(ty,{pointerId:id,clientX:x,clientY:y,timeStamp:ts,type:ty});
@@ -189,10 +189,9 @@ async function reviewTests(){
    return h.includes("2027-01-01")&&h.includes("00:03")&&h.includes("JST")&&h.includes("niseko-lift-status/")&&h.includes("沒有即時狀態")&&!h.includes("現在開")
   }finally{FD.t=NOW}
  });
- t("上排兩個主功能與更多，保留全部十四個入口且不重複",()=>{
-  a.chips();const h=el.chips.innerHTML,buttons=[...h.matchAll(/data-f="(\w+)"/g)].map(m=>m[1]);
-  return h.includes("<details")&&h.includes("更多功能")&&h.split("<details")[0].match(/data-f=/g)?.length===2&&buttons.length===14&&
-   "bus cam coach flat food go maps new plan pow rest tick up wc"===buttons.sort().join(" ");
+ t("兩個情境各有兩個主功能和更多，合起來保留全部十五個入口、不重複",()=>{
+  const all=[];for(const m of ["plan","slope"]){a.mdSet(m);a.chips();const h=el.chips.innerHTML,b=[...h.matchAll(/data-f="(\w+)"/g)].map(m=>m[1]);if(!h.includes("<details")||h.split("<details")[0].match(/data-f=/g)?.length!==2||b.length>8)return false;all.push(...b)}
+  a.mdSet("plan");return "bus cam coach flat food go maps new plan pow rest tick up wb wc"===all.sort().join(" ");
  });
  t("精度或時間不可信時不顯示座標",()=>[0,NOW+60000,Infinity].every(at=>a.fixText({lat:42,lon:141,acc:8,at})==="尚未定位")&&a.fixText({lat:42,lon:141,acc:-1,at:NOW})==="尚未定位");
  t("求援不自動定位，舊 GPS 顯示取得時間與精度，手動標記清楚區分",()=>{
@@ -535,6 +534,118 @@ await(async()=>{T.hAct("hx");const mk=(g=20,sn=.3)=>({t:days.flatMap(d=>Array.fr
  st.me.at=FD.t;
  t("損壞的定位座標不拿來排路線",()=>{const orig=st.me;try{st.me={...orig,x:NaN};return !jy("jFix()")}finally{st.me=orig}});
  Object.assign(st.g,{r:"yotei",b:"hf"});T.GO.h={};all();await go("flat");t("人在小樽開定位：不用打開地圖也推附近",()=>st.g.r=="sapporo"&&st.g.b=="ot"&&/平花首選 Onze/.test(body()));Object.assign(st.g,{r:"yotei",b:"hf",max:120,t:null,d:0});st.fx=0;st.fq={d:0,t:null,a:null,p:"calm"};reset()})();
+t("地形磚：座標再離譜也只看 17×15 格，不會卡死；每塊磚的檔案都在",()=>{const v={...T.V()};let n=0;const has=T.GT0.has.bind(T.GT0);T.GT0.has=k=>(n++,has(k));try{for(const o of[[0,0,1,1],[43,141,1e-9,1e-9],[NaN,0,1,1]]){n=0;T.V0({x:0,y:0,s:.03});T.geoBackdrop(o);if(n>255)return false}}finally{delete T.GT0.has;T.V0(v)}return T.GT0.size>40&&[...T.GT0.keys()].every(k=>fs.existsSync(path.join(path.dirname(file),"maps",`t${k}.webp`)))});
+t("細部地圖一律淡成圓形才疊上去，不會露出方框",()=>{const h=fs.readFileSync(file,"utf8");return !/drawImage\((terr|RZ\.i[mb])\b/.test(h)&&["soft(terr,D.b)","soft(RZ.ib,b2","soft(RZ.im,b"].every(x=>h.includes(x))});
+t("每個雪場縮放到一半都有清楚的地形",()=>T.RGS.flatMap(g=>g.r).every(r=>T.GT0.has(Math.floor((r.p[1]-139.2)/.4)+"-"+Math.floor((45.7-r.p[0])/.3))));
+// 返回、換分頁、搜尋雪場
+await(async()=>{
+ const run=x=>vm.runInContext(x,box),chip=f=>$("chips").fire("click",{target:{closest:()=>({dataset:{f}})}}),btn=(a,v)=>$("body").fire("click",{target:{closest:()=>({dataset:{a,v}})}}),wait=(n=40)=>new Promise(r=>setTimeout(r,n)),nav=()=>$("nav").innerHTML,h2=()=>(body().match(/<h2[^>]*>([\s\S]*?)<\/h2>/)||[])[1]||"";
+ const type=q=>{$("q").value=q;$("q").fire("input",{target:$("q")})};
+ {let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps","ru.js"),"utf8"))(x=>m=x);t("看著某條雪道時換雪場，地圖不會出錯",()=>{T.rSet(m);T.rRun(0);T.rOut();run("paint()");T.rSet(m);T.rLift(0);T.navTab("tick");run("paint()");return !st.sel})}
+ T.hAct("hx");await wait();T.rOut();st.flt="";T.home();await wait();Object.assign(st.g,{r:"yotei",b:"hf",t:null,d:0});
+ t("返回：首頁沒有返回鍵",()=>!T.NV.s.length&&!nav().includes("data-nb"));
+ chip("tick");await wait();const l0=body();btn("tk","ru");await wait();const c=h2(),n1=T.NV.s.length;$("body").scrollTop=0;T.navBack();await wait();
+ t("返回：票價卡退一步回清單，再退回首頁",()=>{const a=/留壽都雪票/.test(c)&&n1==2&&body()==l0&&st.tab=="tick";T.navBack();return a&&!T.NV.s.length&&!T.pmOn()&&/japanClock/.test(body())&&st.tab==""});
+ chip("tick");await wait();btn("tk","ru");await wait();btn("tb");await wait();t("返回：按「所有雪場票價」不會越疊越多",()=>T.NV.s.length==1&&/雪票價格/.test(h2()));
+ btn("close");await wait();t("返回：按 × 直接離開，不留舊頁",()=>!T.NV.s.length&&/japanClock/.test(body()));
+ chip("go");await wait();btn("gd","1");await wait();btn("gd","2");await wait();t("返回：同一頁換今天明天不算一頁",()=>T.NV.s.length==1&&st.g.d==2);T.navBack();st.g.d=0;await wait();
+ chip("wb");await wait();btn("hm");await wait();$("hq").value="x";T.navBack();await wait();t("返回：從填地址退回看板",()=>st.tab=="wb"&&T.fwMode()=="wb"&&T.NV.s.length==1);
+ // 手機返回手勢：每一頁一筆瀏覽器紀錄
+ T.home();await wait();const H={e:[{d:0}],i:0,get state(){return this.e[this.i]},pushState(s){this.e.length=++this.i;this.e.push(s)},replaceState(s){this.e[this.i]=s},go(n){this.i=Math.max(0,this.i+n);setTimeout(()=>T.navState({state:this.state}),0)},back(){this.go(-1)}};box.history=H;T.NV.h=0;
+ chip("coach");await wait();chip("tick");await wait();btn("tk","te");await wait();const d3=H.i;H.back();await wait();const s1=st.tab+T.NV.s.length;H.back();await wait();const s2=st.tab+T.NV.s.length;btn("close");await wait();
+ t("返回手勢：一次退一頁，按 × 後紀錄也清掉",()=>d3==3&&s1=="tick2"&&s2=="coach1"&&H.i==0&&T.NV.h==0);
+ st.rq=null;chip("wb");await wait();btn("close");chip("tick");await wait(80);t("返回手勢：關掉後馬上開別的，紀錄對得起來",()=>H.i==1&&T.NV.s.length==1&&st.tab=="tick");delete box.history;T.NV.h=0;T.NV.w=0;
+ // 換分頁
+ T.home();await wait();chip("wb");T.wbPage("ru");await wait();const P=[];for(const[f,re]of[["tick",/留壽都雪票/],["coach",/找教練/],["cam",/留壽都 · 即時影像/],["pow",/留壽都/],["wb",/West|留壽都/]]){T.navTab(f);await wait();const p=T.navPlace();if(!p||p[0]!="ru"||!re.test(body())||!new RegExp(`data-nt="${f}" aria-pressed="true"`).test(nav()))P.push(f)}
+ t("換分頁：同一個雪場換雪票、教練、影像、粉雪、看板，地點不變",()=>!P.length||(console.log(P),false));t("換分頁：不會多疊返回",()=>T.NV.s.length==1);
+ {const miss=[];for(const k of T.WBX){T.wbPage(k);await wait(5);run("paint()");if(!T.hits().some(h=>h.t=="pm"&&h.k==k&&h.h<14))miss.push(k)}t("看板開著時，地圖上選到的雪場一定有寫名字",()=>!miss.length||(console.log(miss),false));T.navTab("wb")}
+ const N=[];for(const z of["H","Z","V","A"]){T.nsPage(z);await wait();const b=body(),n=D.lifts.filter((l,i)=>l.r==z&&i!==19).length;if((b.match(/data-a="lift"/g)||[]).length!=n||/undefined|NaN|null/.test(b)||T.navPlace().join()!="ns,"+z)N.push(z);for(const f of["wb","cam","tick","coach","pow","food","wc","rest","bus","maps"]){T.navTab(f);await wait(5);if((T.navPlace()||[]).join()!="ns,"+z)N.push(z+f)}}
+ t("換分頁：二世谷每一區的每個分頁都記得是哪一區",()=>!N.length||(console.log(N),false));
+ T.home();await wait();chip("tick");await wait();t("換分頁：全部雪場的清單沒有分頁",()=>!T.navPlace()&&!nav().includes("data-nt")&&nav().includes("data-nb"));
+ t("功能鍵寫出現在開著哪個功能，離開就改回更多功能",()=>{const a=/<summary[\s\S]*?雪票 ▾/.test($("chips").innerHTML);T.home();return a&&/<span>更多功能<\/span>/.test($("chips").innerHTML)});
+ // 搜尋
+ const F=q=>{const r=T.qFind(q);return r.L.map(x=>x.k+x.z).join()+"/"+r.f};
+ for(const[q,w]of[["留壽都","ru/"],["Rusutsu","ru/"],["ルスツ","ru/"],["比羅夫","nsH/"],["Kiroro","ki/"],["留壽都 雪票","ru/tick"],["手稻影像","te/cam"],["kiroro powder","ki/pow"],["廁所","/wc"],["lift ticket","/tick"],["Ace","/"],["zzz","/"]])t(`搜尋「${q}」`,()=>F(q)==w||(console.log(F(q)),false));
+ t("搜尋：每個雪場用中文名和英文名都找得到",()=>{const miss=T.RGS.flatMap(g=>g.r).filter(r=>![r.n,r.en].filter(Boolean).every(n=>T.qFind(n).L.some(x=>x.k==r.k)));return !miss.length||(console.log(miss.map(r=>r.n)),false)});
+ T.home();await wait();type("留");type("留壽");type("留壽都");await wait();t("搜尋：打三個字只算一頁，沒有「找不到」",()=>T.NV.s.length==1&&/data-a="qs" data-v="ru::"/.test(body())&&!/找不到/.test(body()));
+ type("");await wait();t("搜尋：清空就回到原本的畫面",()=>!T.NV.s.length&&/japanClock/.test(body()));
+ type("留壽都 雪票");await wait();btn("qs","ru::tick");await wait();t("搜尋：「留壽都 雪票」直接開留壽都的雪票",()=>/留壽都雪票/.test(h2())&&$("q").value==""&&T.navPlace()[0]=="ru");
+ type("<img src=x>");await wait();t("搜尋：網頁碼不會執行",()=>!/<img src=x/.test(body()));$("q").value="";
+ T.home();await wait()
+})();
+// 點地圖：開著哪個功能，就用那個功能回答點到的地方
+await(async()=>{
+ const run=x=>vm.runInContext(x,box),chip=f=>$("chips").fire("click",{target:{closest:()=>({dataset:{f}})}}),wait=()=>new Promise(r=>setTimeout(r,30)),now=()=>run("size();paint()"),hit=(t,k)=>T.hits().find(h=>h.t==t&&(!k||h.k==k)),on=box.navigator.onLine;
+ const go=async f=>{T.rOut();st.flt="";T.home();chip(f);await wait();now()},tapK=async k=>{const x=T.PM.R.find(x=>x.k==k),h=hit("pm",k),q=h?[h.x,h.y]:T.S(...x.p);T.tap(q);await wait();now()};
+ T.hAct("hx");await wait();Object.assign(st.g,{r:"yotei",b:"hf",t:null,d:0});
+ const area=async z=>{const l=D.lifts.find(l=>l.r==z&&l.len>600),a=l.p[0],b=l.p.at(-1);T.tap(T.S((a[0]+b[0])/2,(a[1]+b[1])/2));await wait();now()};
+ await go("wb");const o=[];for(const z of["A","Z","V","H"]){await area(z);o.push(T.WB.k)}t("點地圖・手寫看板：點哪一區就換哪一區的看板，功能不會跑掉",()=>o.join("")=="AZVH"&&st.tab=="wb");
+ T.wbPage("ru");await wait();now();const w=[];for(const k of["ki","te","mo"]){await tapK(k);w.push(T.WB.k)}t("點地圖・手寫看板：點別的雪場就換那個雪場，官網沒寫雪況的整張問號",()=>w.join()=="ki,te,mo"&&T.fwMode()=="wb"&&T.pmOn()&&/Moiwa/.test(body())&&!/undefined|NaN|null/.test(body()));
+ await tapK("ns");t("點地圖・手寫看板：點二世谷回到二世谷地圖，看板還在",()=>!T.pmOn()&&["H","Z","V","A"].includes(T.WB.k)&&st.tab=="wb");
+ T.pmEnterEx(42.86,140.7,190,200,.03,0);t("縮小地圖，看板還在，不會換成附近雪場",()=>T.pmOn()&&st.tab=="wb"&&!/附近雪場/.test(body()));
+ await go("tick");await tapK("ru");const a=body();await tapK("ki");t("點地圖・雪票：點哪裡就看哪裡的票價",()=>/留壽都雪票/.test(a)&&/Kiroro雪票/.test(body())&&st.tab=="tick"&&T.pmOn());
+ await go("coach");await tapK("ru");const c1=body();await tapK("as");t("點地圖・找教練：只列那個雪場的，沒有就直說",()=>/留壽都有 \d+ 個選擇/.test(c1)&&/沒查到這裡的教練課/.test(body())&&st.tab=="coach");
+ await go("plan");await wait();const n0=T.PL().length;await tapK("ru");t("點地圖・行程表：先出現加入按鈕，不會自己排進去",()=>T.PL().length==n0&&/data-a="ya" data-v="ru"/.test(body()));T.plAct("ya","ru");await wait();t("行程表：按了才加那個雪場",()=>T.PL().length==n0+1&&T.PL().at(-1).k=="ru");T.PL().length=0;
+ await go("go");await tapK("ru");t("點地圖・去哪滑：等於把那裡當目的地，跟點清單一樣",()=>st.g.t=="ru"&&st.tab=="go"&&/<h2>[^<]*留壽都/.test(body())&&/（你要去的）/.test(body()));
+ await go("pow");await tapK("ki");t("點地圖・找粉雪：看那裡的粉雪，還在找粉雪",()=>/Kiroro/.test(body().slice(0,300))&&st.tab=="pow");
+ st.pw=0;await go("cam");await area("A");t("點地圖・影像：放那一區的鏡頭",()=>/安努普利山下（播放中）/.test(body())&&st.tab=="cam");
+ await go("wc");T.tap(T.S(...D.nodes[D.stops.wc[1]]));await wait();t("點地圖・廁所：點空地也會找最近的廁所",()=>st.sel?.p?.f.includes("wc")&&st.flt=="wc");
+ T.home();T.hPage();st.hq=1;const hl=D.lifts[0].p[0];T.tap(T.S(...hl));t("點地圖・我的地點：列出那個位置讓人選，不會直接存",()=>!T.HM()&&/地圖上點的位置/.test($("hr").innerHTML)&&/data-a="hs"/.test($("hr").innerHTML));
+ T.openRoute("poi:park","la:21");T.picker("b");T.fly?.({s:.3});now();const P=T.hits().find(h=>h.t=="poi"&&!h.p.noroute);T.tap([P.x,P.y]);t("點地圖・選路線：點到的地標變成目的地",()=>st.rq.b=="poi:"+P.p.id);
+ st.route=null;T.home();now();
+ let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps","ru.js"),"utf8"))(x=>m=x);const rz=()=>{T.rOut();st.flt="";T.rSet(m);T.rPage();now()};
+ const R=[];for(const[f,re]of[["tick",/留壽都雪票/],["coach",/留壽都有/],["cam",/留壽都 · 即時影像/],["wc",/留壽都 · 廁所/],["rest",/留壽都 · 休息逛逛/],["bus",/留壽都 · 公車和車站/],["food",/留壽都 · 美食/],["plan",/data-v="ru"/],["wb",/West Mt|留壽都/]]){rz();chip(f);await wait();if(!T.RZ()||!re.test(body()))R.push(f)}t("在留壽都的雪道圖按任何功能，都看留壽都的，不跳回二世谷",()=>!R.length||(console.log(R),false));
+ T.rOut();st.flt="";T.home();now();t("沒開功能時，點纜車照樣開纜車卡片",()=>{const l=hit("lift");if(!l)return T.fwMode()=="";T.tap([l.x,l.y]);return st.sel?.t=="lift"});
+ T.home();t("疊在一起的圖示，選中心最近的",()=>{T.hits().length=0;T.hits().push({x:100,y:100,w:20,h:20,t:"pm",k:"as"},{x:112,y:100,w:20,h:20,t:"pm",k:"ns"});return T.hitAt([101,100],()=>true).k=="as"});
+ Object.assign(st.g,{r:"yotei",b:"hf",t:null,d:0});st.co.k="";T.home();now()
+})();
+// 出門前／在雪場
+await(async()=>{
+ const run=x=>vm.runInContext(x,box),wait=(n=40)=>new Promise(r=>setTimeout(r,n)),btn=(a,v)=>$("body").fire("click",{target:{closest:()=>({dataset:{a,v}})}}),chip=f=>$("chips").fire("click",{target:{closest:()=>({dataset:{f}})}}),c=(la,lo,accuracy=10)=>({latitude:la,longitude:lo,accuracy});
+ T.hAct("hx");await wait();T.rOut();st.flt="";T.home();T.mdSet("plan");
+ const l=D.lifts[0].p[0],la=D.o[0]-l[1]/D.o[3],lo=D.o[1]+l[0]/D.o[2];
+ t("在不在雪場：纜車旁算、東京不算、定位太差不算",()=>T.mdOn(c(la,lo))=="ns"&&T.mdOn(c(42.7481,140.9047))=="ru"&&!T.mdOn(c(35.68,139.76))&&!T.mdOn(c(la,lo,900))&&!T.mdOn(c(NaN,lo)));
+ await T.hSet("測試點",la,lo);t("在不在雪場：住在纜車旁邊的飯店，還是出門前",()=>!T.mdOn(c(la,lo)));
+ T.mdGo("plan");await wait();t("切到出門前：有設住處就先看看板",()=>st.tab=="wb"&&T.MD()=="plan");
+ T.mdGo("slope");await wait();t("切到在雪場：同一個地方換成纜車・雪道",()=>T.MD()=="slope"&&st.tab=="maps"&&/data-a="lift"/.test(body()));
+ T.hAct("hx");await wait();T.home();chip("maps");await wait();t("不知道人在哪：纜車・雪道先列出全部雪場，不預設哪一座",()=>/各雪場雪道圖/.test(body()));
+ T.mdSet("plan");T.home();T.chipGo("wc");t("從搜尋打開另一邊的功能，會自己切過去",()=>T.MD()=="slope"&&st.flt=="wc");T.home();
+ T.mdSet("plan");$("q").value="Hilton Niseko Village";$("q").fire("input",{target:$("q")});t("搜尋飯店：直接列出來，不說找不到",()=>/data-a="hp" data-v="0"[\s\S]{0,200}Hilton Niseko Village/.test(body())&&!/找不到/.test(body()));
+ btn("hp","0");await wait(80);t("搜尋飯店：點了就設好，接著看那裡的看板",()=>T.HM()?.n=="Hilton Niseko Village"&&st.tab=="wb"&&$("q").value=="");
+ T.mdSet("slope");chip("wc");await wait();t("廁所：知道住哪就近的在前面，寫出距離",()=>{const d=[...body().matchAll(/・山[上下] · ([\d.]+) 公(尺|里)/g)].map(m=>m[1]*(m[2]=="里"?1000:1));return d.length>5&&d.every((x,i)=>!i||x>=d[i-1]-60)});
+ t("使用說明：中英文都做好，圖在裡面，沒有壞掉的連結",()=>["guide.html","guide-en.html"].every(f=>{const s=fs.readFileSync(path.join(path.dirname(file),f),"utf8");return (s.match(/<img /g)||[]).length==2&&(s.match(/<h2>/g)||[]).length==6&&!/\]\(|\*\*|img\//.test(s)}));
+ T.hAct("hx");await wait();T.mdSet("plan");st.flt="";T.home()
+})();
+// 手寫看板：只寫官方數字，缺的寫「?」，舊的註明日期，沒設地點就先開地圖
+await(async()=>{
+ const run=x=>vm.runInContext(x,box),on=box.navigator.onLine,wx=LV.wx,row=(top,o)=>({top,sn:275,d:10,c:-6,w:"NW5",q:"粉雪",sky:"雪",t:NOW-6e5,...o}),strip=h=>h.replace(/<svg[\s\S]*?<\/svg>/g,"").replace(/<[^>]*>/g,"|"),show=(k="H")=>{T.wbPage(k);return strip(body())};
+ T.hAct("hx");await new Promise(r=>setTimeout(r,40));T.home();
+ t("手寫看板：沒設我的地點，打開還是地圖",()=>!T.wbHome()&&T.wbStart()===false&&st.tab!="wb");
+ await T.hSet("測試點",42.8606,140.7045);t("手寫看板：設在比羅夫，打開先看比羅夫",()=>T.wbHome()=="H"&&T.wbStart()&&st.tab=="wb"&&T.WB.k=="H");
+ await T.hSet("測試點",42.8925,140.6995);t("手寫看板：車程一樣時用距離分，花園旁邊看花園",()=>T.wbHome()=="Z");
+ await T.hSet("測試點",43.0677,140.9896);t("手寫看板：Kiroro 有官方回報，看 Kiroro",()=>T.wbHome()=="ki");
+ await T.hSet("測試點",42.7481,140.9047);t("手寫看板：住留壽都，打開先看留壽都",()=>T.wbHome()=="ru"&&T.wbStart()&&T.WB.k=="ru");
+ await T.hSet("測試點",43.07605,141.19555);t("手寫看板：住手稻旁邊，看手稻",()=>T.wbHome()=="te");
+ await T.hSet("測試點",42.8553,140.6336);t("手寫看板：最近的是 Moiwa，官網沒寫雪況，不拿別座山代替",()=>T.wbHome()==""&&T.wbStart()===false);
+ await T.hSet("東京",35.68,139.76);t("手寫看板：東京不開看板",()=>T.wbHome()=="");
+ const ru={t:NOW-36e5,u:1,r:[["West Mt.",55,10,-2,"湿雪"],["East Mt.",60,15,-3,"パウダースノー"],["Mt. Isola",65,15,-4,"パウダースノー"]].map(([n,sn,d,c,q])=>({p:2,n,sn,d,c,q}))};
+ t("手寫看板：留壽都三座山各寫一列，沒寫的風是問號",()=>{T.OS.wx={};T.takeWx({ru});const h=show("ru");return ["West Mt.","East Mt.","Mt. Isola","|55|","|60|","|65|","−4°","濕雪","10:00 官方回報"].every(x=>h.includes(x))&&(h.match(/\|\?\|/g)||[]).length>=3&&!/undefined|NaN|null/.test(h)});
+ t("手寫看板：官網沒分山上山下的氣溫和風，只寫一次",()=>{T.takeWx({tm:{t:NOW-36e5,u:1,a:{d:6,c:-6.5,w:"NW"},r:[{p:1,sn:99,q:"パウダー"},{p:0,sn:70,q:"湿雪"}]}});const h=show("tm");return h.split("−6.5°").length==2&&h.split("NW").length==2&&/新雪[^0-9]*\+6 cm/.test(h)&&h.includes("|99|")&&h.includes("|70|")&&!h.includes("m/s")});
+ t("手寫看板：有寫單位的風才寫 m/s",()=>{T.takeWx({mw:{t:NOW-36e5,u:1,r:[{p:2,sn:70,c:-2,w:"3",q:"粉雪"}]},fu:{t:NOW-36e5,d:1,r:[{p:1,sn:120,w:"3"}]}});return show("mw").includes("m/s")&&!show("fu").includes("m/s")&&/12\/28 官方回報/.test(show("fu"))});
+ t("手寫看板：代讀的資料格式怪、太舊或在未來，都不寫",()=>{T.OS.wx={};T.takeWx({ru:{...ru,t:NOW-1300e5},ko:{...ru,t:NOW+6e5},te:{t:NOW-1e5,r:"x"},on:{t:NOW-1e5,r:[]},km:{t:NOW-1e5,r:[{p:2,sn:"<b>9</b>",c:999,q:"<img src=x onerror=1>"}]},zz:ru});const h=(T.wbPage("km"),body());return Object.keys(T.OS.wx).join()=="km"&&T.OS.wx.km.r[0].sn===null&&T.OS.wx.km.r[0].c===null&&!/<img src=x/.test(h)});
+ t("手寫看板：每個有回報的雪場都選得到，跟代讀程式的清單一樣",()=>{T.wbPage("H");const b=new Set([...body().matchAll(/data-a="wbk" data-v="(\w+)"/g)].map(m=>m[1])),W=fs.readFileSync(path.join(__dirname,"../collector/collect.mjs"),"utf8").split("export const W={")[1].split("\n};")[0],c=[...W.matchAll(/^([a-z]{2}):/gm)].map(m=>m[1]).sort().join();return T.WBX.slice().sort().join()==c&&["H","Z","V","A","ki","ba","sa","ra",...T.WBX].every(k=>b.has(k))&&b.size==19});
+ T.OS.wx={};LV.wx={H:[row(true),row(false,{sn:0,d:null,c:0,w:"---",q:"",sky:"曇"})]};
+ t("手寫看板：0 公分和 0 度照寫，沒寫的風和雪質是問號",()=>{const h=show();return /275/.test(h)&&/−6°/.test(h)&&/\|0\|/.test(h)&&/\|0°\|/.test(h)&&(h.match(/\|\?\|/g)||[]).length>=2&&/10:50 官方回報/.test(h)&&!/undefined|NaN|null/.test(h)});
+ t("手寫看板：昨天的回報註明日期，不寫現在下雪",()=>{LV.wx={H:[row(true,{t:NOW-864e5}),row(false,{t:NOW-864e5})]};const h=show();return /今天還沒回報，這是 12\/27 11:00 的/.test(h)&&!/下雪！/.test(h)});
+ t("手寫看板：超過 36 小時、未來時間和沒資料都不寫數字",()=>[NOW-1300e5,NOW+6e4].every(x=>{LV.wx={H:[row(true,{t:x})]};return !/275/.test(show())})&&(LV.wx={},!/\d+ cm|−/.test(show())));
+ t("手寫看板：風的寫法各家不同都讀得懂，--- 和空白算沒寫",()=>T.wbWind("NW 3-15").t=="NW 3–15"&&T.wbWind("NW 3-15").n==15&&T.wbWind("NE2-8").t=="NE 2–8"&&T.wbWind("5").t=="5"&&T.wbWind("0").n===0&&!T.wbWind("---")&&!T.wbWind("")&&!T.wbWind(null));
+ t("手寫看板：看不懂的字照原文寫，網頁碼不會執行",()=>T.wbSnow("謎の雪")=="謎の雪"&&!/<img/.test(T.wbSnow("<img src=x>"))&&T.wbSnow("湿り雪")=="濕雪"&&T.wbSky("曇りのち雪")=="曇りのち雪");
+ t("手寫看板：開門前寫幾點開，開了寫開幾條，看板讀不到寫問號",()=>run(`(()=>{const sv=JBOARD.H,t=Date.now(),a={},b={};try{delete JBOARD.H;LV.lift={};if(wbLift("H")!=="?")return false;D.lifts.forEach((l,i)=>{if(l.r=="H"&&i!==19){a[i]={t,s:"STANDBY",o:"11:30",c:"16:00"};b[i]={t,s:"OPERATING",o:"8:30",c:"16:00"}}});JBOARD.H={at:t,lift:a};if(!/11:30/.test(wbLift("H")))return false;JBOARD.H={at:t,lift:b};const n=Object.keys(b).length;return wbLift("H")==="開 "+n+"／"+n}finally{sv?JBOARD.H=sv:delete JBOARD.H}})()`));
+ await T.hSet("測試點",42.8606,140.7045);const p=D.lifts[0].p,m=[(p[0][0]+p.at(-1)[0])/2,(p[0][1]+p.at(-1)[1])/2],hm0=run("toXY(HM.la,HM.lo)");
+ t("手寫看板：人在纜車線上改開地圖，在住處或定位不準就不改",()=>T.wbOnSlope(m[0],m[1],20)&&!T.wbOnSlope(hm0[0],hm0[1],20)&&!T.wbOnSlope(m[0],m[1],500)&&!T.wbOnSlope(NaN,1,5));
+ t("手寫看板：每種語言的字型都有看板要的字",()=>{const dir=path.join(__dirname,"fonts"),S=JSON.parse(fs.readFileSync(path.join(__dirname,"i18n/source.json"),"utf8")),W=["積雪","氣溫","風","雪質","新雪","山頂","山下","雪場","粉雪","濕雪","冰面","下雪！","出太陽！","陰天","開 {0}／{1}","{0} 開","{0} 官方回報","今天還沒回報，這是 {0} 的","比羅夫","花園","安努普利","留壽都","札幌國際","手稻","藻岩山","富良野","神居","旭岳","黑岳","函館七飯"],bad=[];for(const f of fs.readdirSync(dir).filter(x=>x.endsWith(".json"))){const l=f.slice(0,-5);if(l=="zh-Hans")continue;const c=new Set(JSON.parse(fs.readFileSync(path.join(dir,f),"utf8")).c),d=l=="zh-Hant"||l=="en"?null:JSON.parse(fs.readFileSync(path.join(__dirname,"i18n",l+".json"),"utf8"));for(const z of W){const x=S.find(q=>q.zh==z),v=l=="zh-Hant"?z:d?d[x.id]:x.en;for(const ch of v.replace(/\{\d\}|\s/g,""))if(!c.has(ch))bad.push(l+ch)}}if(bad.length)console.log(bad.join(" "));return !bad.length});
+ LV.wx=wx;T.hAct("hx");await new Promise(r=>setTimeout(r,40));T.home()
+})();
 await T.hSet("比羅夫住處",42.8612,140.7015);t("住在雪場旁：平花從最近的地標出發，不用開車",()=>!T.hFar()&&/^poi:/.test(T.hNear()));
 await T.hSet("東京",35.68,139.76);t("東京沒有 4 小時內的雪場：不建地區、不當機",()=>{T.hPage();return T.RGS[0].id!="me"&&/目前只有北海道/.test(body())&&!T.hFar()});
 await(async()=>{for(const[tab,re]of[["plan",/我的行程表/],["tick",/雪票價格/],["coach",/找教練/]]){tab=="plan"?T.plShow():tab=="tick"?T.tkShow():T.coShow();T.hPage();T.hAct("hx");await new Promise(r=>setTimeout(r,40));const b=body();t("改完住處回到原本那頁："+tab,()=>re.test(b))}T.home()})();
@@ -558,7 +669,7 @@ D.poi.forEach(p=>{T.poiCard(p);chk("地標 "+p.id)});D.lifts.forEach((l,i)=>{T.l
 if(!B().includes("42.88000, 140.67000")||!B().includes("119")||!B().includes("110"))bad.push("求援缺值");
 st.me=null;T.home();if(!B().includes("JST")||!B().includes("niseko-lift-status/"))bad.push("首頁缺值");
 if(!$("chips").innerHTML.includes("<details"))bad.push("更多入口");
-T.picker("a");chk("選地點");T.lgPage();chk("語言");T.hPage();chk("地址");T.camSheet("all","");chk("影像");T.openRoute("poi:park","la:21");chk("路線");T.tCard();chk("氣溫");T.newbie();chk("第一次滑雪");T.fdShow("all");chk("美食清單");T.fdCard(0);chk("美食卡");T.pmEnterEx(42.862,140.68,200,300,.02,0);chk("附近雪場");T.pmExitToNiseko(42.862,140.68,200,300,.05,0);chk("按鈕",$("chips").innerHTML);
+T.picker("a");chk("選地點");T.lgPage();chk("語言");T.hPage();chk("地址");T.camSheet("all","");chk("影像");T.openRoute("poi:park","la:21");chk("路線");for(const w of[NOW-6e5,NOW-9e7,0]){T.LV.wx=w?{H:[{top:true,sn:275,d:10,c:-6,w:"NW5",q:"粉雪",sky:"雪",t:w},{top:false,sn:100,d:0,c:1,w:"---",q:"アイスバーン",sky:"晴れ",t:w}]}:{};T.wbPage("H");chk("手寫看板 "+w)}T.LV.wx={};T.tCard();chk("氣溫");T.newbie();chk("第一次滑雪");T.fdShow("all");chk("美食清單");T.fdCard(0);chk("美食卡");T.pmEnterEx(42.862,140.68,200,300,.02,0);chk("附近雪場");T.pmExitToNiseko(42.862,140.68,200,300,.05,0);chk("按鈕",$("chips").innerHTML);
 for(const g of T.RGS){st.g.r=g.id;st.g.b=g.b[0][0];for(const d of[0,1,3]){st.g.d=Math.min(d,2);T.gShow();chk("去哪滑 "+g.id);st.pd=d;T.pShow();chk("粉雪 "+g.id)}T.cPage();chk("人潮 "+g.id);T.pmCard(T.gR()[0].k);chk("雪場卡 "+g.id);T.coShow();chk("教練 "+g.id);T.fxShow();chk("跨雪場平花 "+g.id)}
 for(const x of T.TK){T.tkCard(x.k);chk("雪票 "+x.k)}T.PL().push({o:days[2],k:"ns",a:"A",t:510,n:""},{o:days[3],k:"ru",a:"A",t:510,n:""},{o:days[6],k:"ki",a:"A",t:510,n:""});T.plShow();chk("行程表");T.plShot();chk("行程表截圖",$("shot").innerHTML);T.PL().length=0;T.plShow();chk("空行程表");T.PH.k="x";T.home();chk("首頁統計");T.PH.k="";for(const g of T.RGS){st.g.r=g.id;st.g.b=g.b[0][0];T.tkShow();chk("雪票清單 "+g.id)}T.mPage();chk("各雪場");for(const k of T.RM){let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps",k+".js"),"utf8"))(x=>m=x);T.rSet(m);const nm=h=>{let x=h;[...m.runs,...m.lifts,...m.po].flatMap(o=>[o.n,o.e]).filter(Boolean).sort((a,b)=>b.length-a.length).forEach(s=>x=x.split(s.replace(/&/g,"&amp;")).join(""));return x};T.st.sel=null;T.rPage();chk("地圖 "+k,nm(B()));T.rRun(0);chk("地圖雪道 "+k,nm(B()));T.rLift(0);chk("地圖纜車 "+k,nm(B()));if(m.po.length){T.rPoi(0);chk("地圖設施 "+k,[...m.po].flatMap(o=>[o.n,o.e]).filter(Boolean).sort((a,b)=>b.length-a.length).reduce((h,s)=>h.split(s.replace(/&/g,"&amp;")).join(""),nm(B())))}T.rFood();chk("跨雪場美食 "+k,nm(B()));T.lost();chk("地圖走丟 "+k,nm(B()))}T.rOut();
 st.fq={d:1,t:null,a:null,p:"calm"};T.flat(false).then(()=>{chk("找平花");console.log(LGC,bad.length?"FAIL "+bad.length+"\n"+[...new Set(bad)].slice(0,12).join("\n"):"語言 OK");process.exit(bad.length?1:0)});setTimeout(()=>{},9e4);throw{lang:1}}
@@ -664,6 +775,6 @@ t("動畫多輪不停、切回重啟、單一排程，減少動態及空畫面�
   t("日本時間午夜切日便清掉舊雪質",()=>run('!nsReports().length'));
  }finally{Object.assign(LV,before);FD.t=tm;T.GO.h=oldH;st.pd=oldDay}
 }
-const fdOk=await(async()=>{const icons=["ramen","grill","sushi","cafe","cake","lantern","bowl","sun","moon"].map(k=>T.foodIcon(k));const html=fs.readFileSync(file,"utf8");const offs=[0,200,420,660].map(t=>T.fdOff(t,0,1)),steam=[0,300,600].map(t=>T.fdSteam(t,0,1));T.fdShow("all");T.fdPaint();const painted=T.hits().filter(h=>h.t=="food").length>0;const i=T.FOOD.findIndex(f=>f.n=="Bang Bang");T.fdCard(i);const c0=body();const hasNav=/google\.com\/maps\/dir/.test(c0)&&/比羅夫中心/.test(c0)&&!/undefined|NaN|null/.test(c0);await T.hSet("測試住處",42.86,140.703);T.fdCard(i);const c1=body();const dyn=/從測試住處/.test(c1)&&!/從比羅夫中心/.test(c1);T.hAct("hx");let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps","ru.js"),"utf8"))(x=>m=x);T.rSet(m);T.fdOpen();const ru=body();const cross=/留壽都美食/.test(ru)&&/看二世谷美食/.test(ru)&&!/Bang Bang/.test(ru);T.rOut();st.flt="";T.home();return painted&&icons.every(s=>s.startsWith("<svg")&&!/<img|https?:/.test(s))&&new Set(offs.map(x=>x.toFixed(2))).size>2&&steam[0]<steam[1]&&steam[1]<steam[2]&&/@keyframes fdBounce/.test(html)&&/@keyframes fdSteam/.test(html)&&/@keyframes fdPop/.test(html)&&/prefers-reduced-motion/.test(html)&&hasNav&&dyn&&cross})();
+const fdOk=await(async()=>{const icons=["ramen","grill","sushi","cafe","cake","lantern","bowl","sun","moon"].map(k=>T.foodIcon(k));const html=fs.readFileSync(file,"utf8");const offs=[0,200,420,660].map(t=>T.fdOff(t,0,1)),steam=[0,300,600].map(t=>T.fdSteam(t,0,1));T.fdShow("all");T.fdPaint();const painted=T.hits().filter(h=>h.t=="food").length>0;const i=T.FOOD.findIndex(f=>f.n=="Bang Bang");T.fdCard(i);const c0=body();const hasNav=/google\.com\/maps\/dir/.test(c0)&&/比羅夫中心/.test(c0)&&!/undefined|NaN|null/.test(c0);await T.hSet("測試住處",42.86,140.703);T.fdCard(i);const c1=body();const dyn=/從測試住處/.test(c1)&&!/從比羅夫中心/.test(c1);T.hAct("hx");let m;new Function("skiMap",fs.readFileSync(path.join(path.dirname(file),"maps","ru.js"),"utf8"))(x=>m=x);T.rSet(m);T.fdOpen();const ru=body();const cross=/留壽都 · 美食/.test(ru)&&/看二世谷的/.test(ru)&&!/Bang Bang/.test(ru);T.rOut();st.flt="";T.home();return painted&&icons.every(s=>s.startsWith("<svg")&&!/<img|https?:/.test(s))&&new Set(offs.map(x=>x.toFixed(2))).size>2&&steam[0]<steam[1]&&steam[1]<steam[2]&&/@keyframes fdBounce/.test(html)&&/@keyframes fdSteam/.test(html)&&/@keyframes fdPop/.test(html)&&/prefers-reduced-motion/.test(html)&&hasNav&&dyn&&cross})();
 t("美食圖示、動態距離、Google 導航與跨雪場保護",()=>fdOk);
 Object.assign(st.g,sv);st.pw=0;st.pd=0;T.home()}

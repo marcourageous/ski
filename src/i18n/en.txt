@@ -1129,4 +1129,53 @@ e1plaj|No night skiing
 1h3115f|· Official: {0}/{1} lifts open
 1x7c4mk|Day and night times are the last lift, checked on each official site on 2026-12-30. Today follows the official site.
 1u6tp76|We also record which ski area you viewed, the app version and the share-link code. If your browser asks not to be tracked, nothing is sent by default.
+u02eoa|Powder
+y58fq|Packed
+oy2lbo|Firm
+mmumgj|Snowing!
+1a6ll5s|Blizzard!
+ywwlhn|Sunny!
+8d3wdu|Cloudy
+jho8w6|Rain
+1gnptc3|Fog
+1g14e30|{0}/{1} open
+lxyzww|opens {0}
+hyazvt|Not reported
+15by9km|Snow depth
+upozsr|Temp
+1br693r|Wind
+y8feb9|Snow
+1vpa0t0|Offline, can't read the official report
+1v8an10|No official report yet
+1e38a6r|No report yet today. This one is from {0}
+ev27sh|Official report, {0}
+1ss85md|The Board
+1p6yci0|Open the map
+7n6a75|Set "My place" and the app opens on the board of your nearest ski area. Numbers are copied from the official report; "?" means they left it blank.
+1d0zk60|The official site gives no wind unit.
+8vo86|You're on the slopes, so the map opens first
 ysaoso|Online search didn’t fully respond, so a missing result doesn’t mean the place doesn’t exist. Try again later, or paste coordinates.
+1q9kjjo|Or tap the spot on the map.
+1pc72po|No lessons found here. Nearby instead of:
+1sbrn3w|Can I ski there?
+d80a9f|Tap the map to switch to that place.
+fk0vve|No ski area here. Tap a named mountain.
+rsr4ph|{0}: see the official site for prices
+ejhmk4|No run in {0} suits flat practice right now
+13t9bug|This resort's cameras are on its own site. Open it below.
+1tgcvvy|No official camera page found for this resort. Try its site.
+4d1u46|Spot on the map
+x6ldsk|Buses and stations
+15lghlv|Nothing marked in the map data. Check the resort site or ask there.
+difnxb|Show Niseko instead
+1terf73|Lifts & runs
+omytgn|Back
+cnntm1|· Not groomed
+8vu8w|Find a ski area, lift, run or place
+1ubjaiu|{0} more
+2obtel|Notes and sources
+ndfu2g|Why not the others?
+117mlsl|Weather station and JMA data
+m7exy1|On the mountain, follow the signs and ski patrol.
+1dlr7yb|New version ready. Tap to update
+1ijri36|How to use

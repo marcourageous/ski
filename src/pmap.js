@@ -75,7 +75,7 @@ function fxTick(now){
  fxStart()
 }
 function pmAnim(){draw()}
-function pmLeave(){if(PM.in&&!pmOn()){PM.in=0;PM.ex=0;PM.sh=0;if(!st.pws&&!wxOf("ns")?.any)pmStop();cancelAnimationFrame(anim);if(PM.v)V={...V,...PM.v,r:V.r};mid0=mid()}}
+function pmLeave(){if(PM.in&&!pmOn()){PM.in=0;PM.ex=0;PM.sh=0;if(!st.pws&&!wxOf("ns")?.any)pmStop();cancelAnimationFrame(anim);if(PM.v)V={...V,...PM.v,r:V.r};else if(V.s<.034){const r=V.r;fit(ALL,{now:1,m:6,up:1,r})}mid0=mid()}}
 // 雙指縮小展開全北海道探索模式（像 Google 地圖一樣看附近全部雪場與資訊）
 // Keep the selected departure, even outside the regional list. Never borrow a hotel from another region.
 function pmReference(){
@@ -103,15 +103,21 @@ function pmExSheet(){const ref=PM.R.length?pmLL(V.x,V.y):[42.862,140.68];const L
  ${L.map(({x,L:{o,c}})=>`<button class="row" data-a="pm" data-v="${x.k}"><span class="ic gw">${gTag(o)}${o.s>0?"<br>"+cTag(c):""}</span><span><b>${esc(x.r.n)}${gBadge(x.r)?" · "+gBadge(x.r):""}</b>${hHtml(x.k,pmDay())}${powderNote(o)}<span class="mut">${o.pw?pFl(o.pw)+"・":""}${gDr(x.r)}・${esc(o.why)}</span></span></button>`).join("")}`,{mini:true})}
 function pmEnterEx(la,lo,px,py,s,r){
  cancelZoomLoad();over=false;
- if(!PM.ex){PM.ex=1;PM.in=1;PM.v=null;PM.k="";st.flt="";st.sel=null;pmExSet();pmExEval();V.s=s;[V.x,V.y]=pmXY(la,lo);pmExSheet()}
+ if(!PM.ex){
+  // 開著功能時縮小地圖，卡片和功能都不變
+  const keep=!st.route&&FWT.includes(st.tab)&&(st.tab!="maps"||!st.sel)||fwAsk=="place";
+  PM.ex=1;PM.in=1;PM.v=null;PM.k="";if(!keep){st.flt="";st.sel=null}pmExSet();pmExEval();V.s=s;[V.x,V.y]=pmXY(la,lo);if(!keep)pmExSheet()}
  V.s=Math.max(.00045,Math.min(.06,s));V.r=r;
  const pt=pmXY(la,lo),c=Math.cos(V.r),n=Math.sin(V.r),dx=px-mid0[0],dy=py-mid0[1];
  V.x=pt[0]-(dx*c+dy*n)/V.s;V.y=pt[1]-(-dx*n+dy*c)/V.s;
  clamp(pt);draw();
+ pmExLoad()
+}
+function pmExLoad(){
  if(navigator.onLine!==false&&!PM.exLd){PM.exLd=1;Promise.all([gLoad(false,PM.R.map(x=>x.r)),gOff(),pJma(),pkLoad()]).then(()=>{PM.exLd=0;if(PM.ex){pmExEval();if($("pmEx")){const m=mid0;pmExSheet();mid0=m}draw()}}).catch(()=>{PM.exLd=0})}
 }
 function pmExitToNiseko(la,lo,px,py,s,r){
- PM.ex=0;PM.in=0;PM.sh=0;PM.k="";st.pw=0;home();
+ PM.ex=0;PM.in=0;PM.sh=0;const m=st.tab;PM.k="";if(m=="go"||m=="pow"||!FWT.includes(m)&&fwAsk!="place"){st.pw=0;home()}else if(m=="wb")wbPage(byNear(D.lifts,l=>lineD(toXY(la,lo),l.p)).r,1);
  V.s=Math.max(.035,Math.min(3.2,s));V.r=r;
  const pt=toXY(la,lo),c=Math.cos(V.r),n=Math.sin(V.r),dx=px-mid0[0],dy=py-mid0[1];
  V.x=pt[0]-(dx*c+dy*n)/V.s;V.y=pt[1]-(-dx*n+dy*c)/V.s;
@@ -145,7 +151,9 @@ function bzDraw(x,y,z,t,on){const cx=fxCtx;const W=z*1.45,H=z*.78,x0=x-W/2,y0=y-
 // 下雨：中灰藍雲、垂著眉，深藍雨滴直直往下，範圍在小山上方
 function rnDraw(x,y,z,t,on){const cx=fxCtx;const W=z*.95,H=z*.58,x0=x-W/2+z*.1,y0=y-z*1.05;cx.save();cx.beginPath();cx.rect(x0,y0,W,H);cx.clip();cx.strokeStyle="#1565d8";cx.lineWidth=2.1;cx.lineCap="round";for(let i=0;i<9;i++){const px=x0+(i+.5)*W/9,v=on?((t*(.05+(i%3)*.012)+i*31)%(H+8))-4:((i*17)%H);cx.beginPath();cx.moveTo(px,y0+v);cx.lineTo(px-.9,y0+v+6);cx.stroke()}cx.restore();
  const cxx=x+z*.1,cy=y-z*1.12+(on?Math.sin(t/650)*.8:0);cx.save();cx.translate(cxx,cy);cx.fillStyle="#8da2b8";cx.strokeStyle="#516880";cx.lineWidth=1.1;cx.beginPath();cx.arc(-7,2,6,0,TAU);cx.arc(0,-2,8,0,TAU);cx.arc(7,2,6,0,TAU);cx.rect(-7,2,14,6);cx.fill();cx.stroke();cx.fillStyle="#18202c";cx.beginPath();cx.arc(-3,2,1.2,0,TAU);cx.arc(3,2,1.2,0,TAU);cx.fill();cx.strokeStyle="#18202c";cx.lineWidth=1.1;cx.beginPath();cx.moveTo(-5,-1);cx.lineTo(-1.5,-.2);cx.moveTo(5,-1);cx.lineTo(1.5,-.2);cx.moveTo(-1.8,6.2);cx.quadraticCurveTo(0,5,1.8,6.2);cx.stroke();cx.restore()}
-function pmPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#abcde2";cx.fillRect(0,0,cv.width,cv.height);if(!PMB.src){PMB.onload=draw;PMB.src="maps/hokkaido.webp"}cx.setTransform(dpr,0,0,dpr,0,0);world();if(PMB.complete&&PMB.naturalWidth){const[a,b]=pmXY(45.7,139.2),[c,d]=pmXY(41.2,146);cx.drawImage(PMB,a,b,c-a,d-b)}else{cx.fillStyle="#eef4fa";cx.fillRect(...PM.b.slice(0,2),PM.b[2]-PM.b[0],PM.b[3]-PM.b[1])}
+function pmPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#abcde2";cx.fillRect(0,0,cv.width,cv.height);cx.setTransform(dpr,0,0,dpr,0,0);world();cx.imageSmoothingQuality="high";geoBackdrop(PM.o);
+ // 快要換成二世谷地圖時，先把清楚的地形淡進來，切換才不會跳
+ if(V.s>.014&&terr.complete&&terr.naturalWidth){const g=(x,y)=>pmXY(D.o[0]-y/D.o[3],D.o[1]+x/D.o[2]),[x0,y0]=g(D.b[0],D.b[1]),[x1,y1]=g(D.b[2],D.b[3]);soft(terr,[x0,y0,x1,y1],(V.s-.014)/.016)}
  const s=V.s,px=v=>v/s;cx.lineCap="round";cx.lineJoin="round";
  for(const e of PM.E){const q=pmPath(e);if(RD[e.k]){cx.strokeStyle="#f0b93f";cx.lineWidth=px(9);cx.stroke(q);cx.strokeStyle="#ffe49a";cx.lineWidth=px(6);cx.stroke(q);cx.strokeStyle="#fff";cx.lineWidth=px(1.6);cx.setLineDash([px(.5),px(7)]);cx.stroke(q);cx.setLineDash([])}else{cx.strokeStyle="#b8c8d9";cx.lineWidth=px(3);cx.setLineDash([px(2),px(8)]);cx.stroke(q);cx.setLineDash([])}}
  cx.setTransform(dpr,0,0,dpr,0,0);boxes=[];hits=[];const I=[];
@@ -170,14 +178,17 @@ function pmPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#abcde2";cx.fillRe
    if(x-w/2<(W>=760?edge.l:3)||x+w/2>W-3||y-f/2<edge.t||y+f/2>H-edge.b)continue;
    if(pill(x,y,t,o))return
   }
+  if(o.must)pill(q[0],q[1]+(o.f+9)/2+3,t,{...o,force:true})
  };
+ const sel=fwSel();
  // 名字：雪場的狀態顏色；有粉雪或在粉雪／探索模式時加雪花數
- O.forEach(([x,i,L])=>{const q=S(...x.p),o=L&&L.o;const col=!o||o.s<0?"#64748b":["#b91c1c","#b45309","#1c7a45"][o.s]||"#64748b";lab(q,z,x.r.n+(o?.local?.pow===true?" ✓❄︎":(st.pw||PM.ex||(o&&powderSignal(o)))&&o&&o.pw?" "+"❄\uFE0E".repeat(o.pw):""),{bg:"#fffffff2",bd:col,c:col,f:s>.012?13:12,m:1,hit:{t:"pm",k:x.k}})});
+ // 選到的雪場名字先放，一定要看得到
+ [...O].sort((a,b)=>(b[0].k==sel)-(a[0].k==sel)).forEach(([x,i,L])=>{const q=S(...x.p),o=L&&L.o;const col=!o||o.s<0?"#64748b":["#b91c1c","#b45309","#1c7a45"][o.s]||"#64748b";lab(q,z,x.r.n+(o?.local?.pow===true?" ✓❄︎":(st.pw||PM.ex||(o&&powderSignal(o)))&&o&&o.pw?" "+"❄\uFE0E".repeat(o.pw):""),{bg:x.k==sel?"#ffc21a":"#fffffff2",bd:x.k==sel?"#10233a":col,c:x.k==sel?"#10233a":col,f:s>.012?13:12,m:1,hit:{t:"pm",k:x.k},must:x.k==sel})});
  if(PM.home&&s>.006){const q=S(...PM.home.p);lab(q,z*.7,PM.home.n,{bg:"#fffffff2",bd:"#8a4b3a",c:"#5b3125",f:11,m:1})}
  for(const e of PM.E){const d=RD[e.k],sh=d&&pmSh(d.n);if(!sh||!e.pts)continue;const m=along(e.pts,.5),q=S(m[0],m[1]);if(vis(q,-10))pill(q[0],q[1],sh[0],{bg:sh[1],bd:"#fff",c:"#fff",f:11,m:6})}
  if(st.me&&st.me.lat!=null){const q=S(...pmXY(st.me.lat,st.me.lon));cx.fillStyle="#fff";cx.beginPath();cx.arc(q[0],q[1],11.5,0,TAU);cx.fill();cx.fillStyle="#1565d8";cx.beginPath();cx.arc(q[0],q[1],8,0,TAU);cx.fill()}
- $("ndl").style.transform=`rotate(${V.r*180/Math.PI}deg)`;const m=[1e3,2e3,5e3,1e4,2e4,5e4,1e5].find(m=>m*s>46)||1e5;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m/1000+" 公里"}
-function pmTap(p){for(const h of hits.slice().reverse())if(h.t=="pm"&&Math.abs(p[0]-h.x)<=h.w+3&&Math.abs(p[1]-h.y)<=h.h+3)return pmCard(h.k)}
+ ndl();const m=[1e3,2e3,5e3,1e4,2e4,5e4,1e5].find(m=>m*s>46)||1e5;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m/1000+" 公里"}
+function pmTap(p){const k=fwPlace(p).k;if(k)return pmCard(k)}
 // 二世谷今天沒壓雪的雪道（跟找粉雪清單同一個條件）
 const pwRuns=()=>{const now=jst();if(!(fresh()&&LV.day==day()&&now>=510&&now<930))return[];return Object.values(RG).filter(g=>{const s=runInfo(g);return g.r!="A"&&g.l>1&&g.z[0]>600&&s&&s.g===0&&s.s=="OPEN"}).sort((a,b)=>a.l-b.l||b.z[0]-a.z[0]).slice(0,8)};
 // 閃亮畫在雪道兩旁 16 像素，不蓋雪道
@@ -211,14 +222,15 @@ function wxDraw(w,amp,topY,bx,by,t){
  else if(powderSignal(w.o)){const cnt=Math.round(9+amp*15),al=.22+amp*.66;for(let i=0;i<cnt;i++){const sp=.028+(i%4)*.008,px=((i*137)%W)+(on?Math.sin(t/900+i*1.7)*14:0),py=(on?(t*sp+i*89)%(H+16)-8:(i*61)%H),r=2.1+(i%3)*.85;if(i%4===0){star(px,py,(4.5+amp*3.8)*(.6+.4*(on?Math.sin(t/500+i):1)),.85,al*.9)}else{cx.globalAlpha=al;cx.fillStyle="#fff";cx.strokeStyle="#1971e6";cx.lineWidth=1.2;cx.beginPath();cx.arc(px,py,r,0,TAU);cx.fill();cx.stroke()}}}
  if(w.bb){const ba=amp;const g=cx.createRadialGradient(W-20,topY,10,W-20,topY,180);g.addColorStop(0,`rgba(255,214,79,${.24*ba})`);g.addColorStop(1,"rgba(255,214,79,0)");cx.fillStyle=g;cx.fillRect(W-220,0,220,220);cx.globalAlpha=ba;bbDraw(bx,by,44,t,on)}
  cx.restore()}
-function pmCard(k){const x=PM.R.find(y=>y.k==k);if(!x)return;const r=x.r,L=PM.L[k]||{o:pmEv(r),c:cEst(pmEv(r),jst())},o=L.o,c=L.c,bz=bzOf(r,pmDay()),rn=!bz&&rnOf(r,pmDay()),bb=!bz&&!rn&&o.s>0&&bbOf(r,pmDay()),w=pDn(pmDay()),pr=k=="ns"&&!pmDay()?pwRuns():[];
+function pmWx(r,o){const bz=bzOf(r,pmDay()),rn=!bz&&rnOf(r,pmDay()),bb=!bz&&!rn&&o.s>0&&bbOf(r,pmDay());return `${bz?`<div class="note red"><b>可能有暴風雪（預報）：</b>9 點到 15 點有 ${bz.n} 小時又下雪又颳風，陣風最大 ${bz.g} km/h。上層多半會停，看不清楚路，不要進樹林，跟同伴保持在看得到的距離。</div>`:""}${rn?`<div class="note"><b>可能下雨（預報）：</b>9 點到 15 點雨量約 ${rn.mm} 毫米。雪會變濕變重，外套和手套要防水，帶一副備用手套。</div>`:""}${bb?`<div class="note bl"><b>大晴天（blue bird day）：</b>9 點到 15 點雲量平均約 ${bb.av}%，這段時間沒下雪。${powderSignal(o)?"新雪加大晴天，是粉雪好日子。":""}防曬和雪鏡記得帶。</div>`:""}`}
+function pmCard(k){const x=PM.R.find(y=>y.k==k);if(!x)return;pmOn.k=k;const r=x.r,L=PM.L[k]||{o:pmEv(r),c:cEst(pmEv(r),jst())},o=L.o,c=L.c,w=pDn(pmDay()),pr=k=="ns"&&!pmDay()?pwRuns():[];
  sheet(`<div data-peek data-resort-help="${k}"><div class="hd"><div><h2>${esc(r.n)}${gBadge(r)?" · "+gBadge(r):""}</h2>${powderNote(o)}<div>${gTag(o)} ${cTag(c)} ${o.pw?estimateLabel()+" "+pFl(o.pw):""}</div>${hHtml(k,pmDay())}</div>${X}</div>${o.pw||k==="ns"?powderSafety(k):""}<div class="acts">${k=="ns"&&PM.ex?'<button class="bt p" data-a="rx">回二世谷地圖</button>':""}${o.s>0?gNav(r,1):""}${rBtn(r)}${tkBtn(r)}<a class="bt" target="_blank" rel="noopener" href="${r.u}">${gU(r)}</a></div></div>
  <p>${w}：${esc(o.why)}。${gDr(r)}。</p>${o.pw?`<p>${o.direct?estimateLabel()+" "+o.pw+"/5":o.ms?withTime(o,`測站過去 12 小時實測新雪 ${o.ms} 公分`):`夜間新雪${o.snow<1?"不到 1":"約 "+Math.round(o.snow)} 公分（預報）`}${o.pn.length?"，"+o.pn.join("，"):""}。</p>`:""}
- ${bz?`<div class="note red"><b>可能有暴風雪（預報）：</b>9 點到 15 點有 ${bz.n} 小時又下雪又颳風，陣風最大 ${bz.g} km/h。上層多半會停，看不清楚路，不要進樹林，跟同伴保持在看得到的距離。</div>`:""}${rn?`<div class="note"><b>可能下雨（預報）：</b>9 點到 15 點雨量約 ${rn.mm} 毫米。雪會變濕變重，外套和手套要防水，帶一副備用手套。</div>`:""}${bb?`<div class="note bl"><b>大晴天（blue bird day）：</b>9 點到 15 點雲量平均約 ${bb.av}%，這段時間沒下雪。${powderSignal(o)?"新雪加大晴天，是粉雪好日子。":""}防曬和雪鏡記得帶。</div>`:""}<h3>人潮和停車場（推估）</h3><p>${c.c<0?"這天多半沒開。":`人潮${cWd(c.c)}：${c.W.join("、")}。`}</p>${c.c<0?"":`<p>${cPark(c)}</p>`}${pkHtml(k)}<p class="mut">人潮是推估，雪場沒有公布即時人數。${k=="ns"?"想看現場排隊，可以開即時影像。":"出門前可以看官方頁。"}</p>
- <div class="acts">${k=="ns"?camBtn("all",""):""}${pr.length?`<button class="bt p" data-a="pws">看沒壓雪的雪道（${pr.length} 條）</button>`:""}<button class="bt" data-a="pwl">回清單</button></div>`,{mini:false});if(!PM.ex)tab(st.pw?"pow":"go");if(!RZ){const f=!PM.in;pmIn();if(f){PM.sh=shH();pmFit(1)}const q=x.p;fly({x:q[0],y:q[1],s:Math.max(V.s,.0016)})}pmAnim();draw()}
+ ${pmWx(r,o)}<h3>人潮和停車場（推估）</h3><p>${c.c<0?"這天多半沒開。":`人潮${cWd(c.c)}：${c.W.join("、")}。`}</p>${c.c<0?"":`<p>${cPark(c)}</p>`}${pkHtml(k)}<p class="mut">人潮是推估，雪場沒有公布即時人數。${k=="ns"?"想看現場排隊，可以開即時影像。":"出門前可以看官方頁。"}</p>
+ <div class="acts">${k=="ns"?camBtn("all",""):""}${pr.length?`<button class="bt p" data-a="pws">看沒壓雪的雪道（${pr.length} 條）</button>`:""}<button class="bt" data-a="gt" data-v="${k}">看能不能去</button><button class="bt" data-a="pwl">回清單</button></div>`,{mini:false});if(!PM.ex)tab(st.pw?"pow":"go");if(!RZ){const f=!PM.in;pmIn();if(f){PM.sh=shH();pmFit(1)}const q=x.p;fly({x:q[0],y:q[1],s:Math.max(V.s,.0016)})}pmAnim();draw()}
 // 人潮和停車場一覽
 function cPage(){if(PM.ex)pmExSet();else pmSet();const now=jst(),L=PM.R.map(x=>{const o=pmEv(x.r);return{x,o,c:cEst(o,now)}}).sort((a,b)=>(a.x.r.m??1e5)-(b.x.r.m??1e5)),w=pDn(pmDay());
  sheet(`<div data-peek><div class="hd"><div><h2>${w}的人潮和停車場</h2><div>推估，不是即時資料</div></div>${X}</div></div>
  ${L.map(({x,o,c})=>`<button class="row" data-a="pm" data-v="${x.k}"><span class="ic gw">${cTag(c)}</span><span><b>${esc(x.r.n)}${gBadge(x.r)?" · "+gBadge(x.r):""}</b><span class="mut">${gDr(x.r)}・${c.c<0?esc(c.W[0]):esc(c.W.join("、"))}${c.c<0?"":"<br>"+cPark(c)}</span></span></button>`).join("")}
- <p class="mut">怎麼估：看平日、週末、連假和國定假日（內閣府 2027 年祝日表；12/29–1/3 當連假），有粉雪會多一點，風大只開一部分時人會擠在能滑的地方，今天再看時段。盤溪有官方停車場即時狀況，比羅夫有停車場鏡頭，點雪場就看得到；其他雪場沒有公布（2026-12-27 查過）。人潮是我訂的推估，還沒用實際排隊對過。</p><div class="acts"><button class="bt" data-a="pwl">回清單</button></div>`,{mini:false});if(!PM.ex)tab(st.pw?"pow":"go");if(!PM.in&&!RZ){pmIn();PM.sh=shH();pmFit(1)}pmAnim();draw()}
-function pmAct(a,v){if(a=="pm")return pmCard(v);if(a=="cw")return cPage();if(a=="pwl")return PM.ex?pmExSheet():st.pw?pShow():gShow();if(a=="pws"){const L=pwRuns();if(!L.length)return say("現在讀不到官方的壓雪狀態");PM.ex=0;st.pw=0;home();st.pws=L;pmLeave();fit(boundsOf([].concat(...L.map(g=>g.main.p))),{m:40,up:1});pmAnim();say("閃亮的地方旁邊就是沒壓雪的雪道")}}
+ <details class="fo" data-k="crowd"><summary>${"說明和資料來源"}</summary><p class="mut">怎麼估：看平日、週末、連假和國定假日（內閣府 2027 年祝日表；12/29–1/3 當連假），有粉雪會多一點，風大只開一部分時人會擠在能滑的地方，今天再看時段。盤溪有官方停車場即時狀況，比羅夫有停車場鏡頭，點雪場就看得到；其他雪場沒有公布（2026-12-27 查過）。人潮是我訂的推估，還沒用實際排隊對過。</p></details><div class="acts"><button class="bt" data-a="pwl">回清單</button></div>`,{mini:false});if(!PM.ex)tab(st.pw?"pow":"go");if(!PM.in&&!RZ){pmIn();PM.sh=shH();pmFit(1)}pmAnim();draw()}
+function pmAct(a,v){if(a=="pm")return pmCard(v);if(a=="cw")return cPage();if(a=="pwl")return PM.ex&&!st.pw?pmExSheet():st.pw?pShow():gShow();if(a=="pws"){const L=pwRuns();if(!L.length)return say("現在讀不到官方的壓雪狀態");PM.ex=0;st.pw=0;home();st.pws=L;pmLeave();fit(boundsOf([].concat(...L.map(g=>g.main.p))),{m:40,up:1});pmAnim();say("閃亮的地方旁邊就是沒壓雪的雪道")}}

@@ -55,21 +55,13 @@ function fdOrigin(){
  if(HM)return{p:toXY(HM.la,HM.lo),label:"從"+HM.n,hasOwn:true};
  return{p:[PO.wcenter.x,PO.wcenter.y],label:"從比羅夫中心（Welcome Center）",hasOwn:false};
 }
-function rFood(){
-
- const r=rR(RZ.k),L=RZ.po.map((o,i)=>[o,i]).filter(([o])=>o.t=="food"||o.t=="cafe");
- sheet(`<div data-peek><div class="hd"><div><h2>${esc(r.n)}美食</h2><div class="mut">${L.length} 處，來自 OpenStreetMap</div></div>${X}</div><div class="acts"><button class="bt p" data-a="fdns">看二世谷美食</button>${rBack}</div></div>
- ${L.length?L.map(([o,i])=>`<button class="row" data-a="ro" data-v="${i}"><span><b>${esc(rPn(o))}</b><span class="mut">${RPN()[o.t]}・離纜車直線 ${dtx(rNear(o)[1])}</span></span></button>`).join(""):`<p class="mut">這裡的 OpenStreetMap 沒有標記餐廳，可以直接看二世谷美食或開 Google 地圖。</p>`}
- <p class="mut">位置來自 OpenStreetMap，營業時間和今年有沒有開要看官網。</p>`,{mini:false});
- tab("maps");draw();
-}
-function fdOpen(){if(RZ)return rFood();fdShow()}
+function fdOpen(){if(RZ)return rFac("food");fdShow()}
 function fdShow(cat){fdCat=cat||fdCat;st.flt="food";st.route=null;st.sel=null;chips();
  const l=fdList();
  sheet(`<div data-peek><div class="hd"><div><h2>美食</h2><div class="mut">${l.length} 家，點地圖上的 Q 版圖示或下面清單看資訊</div></div>${X}</div>
  <div class="fd-cats">${FCAT.map(([k,n])=>`<button class="chip" data-a="fdc" data-v="${k}" aria-pressed="${fdCat==k}">${n}</button>`).join("")}</div></div>
- ${l.map(([f,i])=>`<button class="row fd-row" data-a="fdo" data-v="${i}"><span class="ic fd-bounce" style="animation-delay:${(i%5)*.18}s">${foodIcon(f.ic)}</span><span><b>${esc(f.n)}</b> <span class="fd-pr">${f.pr}</span>${f.lt?` <span class="fd-tag late">夜滑後還開</span>`:""}${f.q?` <span class="fd-tag queue">排隊名店</span>`:""}<span class="mut">${RN[f.r]}${f.mt?"・山上":""}・${f.h}</span><span class="mut">${f.sg}</span></span></button>`).join("")}
- <p class="mut">營業時間與價位是 2026-12 查的公開資訊，旺季和天氣會變，去之前再確認。距離依你的定位或「我的地點」直線估算，沒設就從比羅夫中心（Welcome Center）算。</p>`,{mini:true});
+ ${foldList(l.map(([f,i])=>`<button class="row fd-row" data-a="fdo" data-v="${i}"><span class="ic fd-bounce" style="animation-delay:${(i%5)*.18}s">${foodIcon(f.ic)}</span><span><b>${esc(f.n)}</b> <span class="fd-pr">${f.pr}</span>${f.lt?` <span class="fd-tag late">夜滑後還開</span>`:""}${f.q?` <span class="fd-tag queue">排隊名店</span>`:""}<span class="mut">${RN[f.r]}${f.mt?"・山上":""}・${f.h}</span><span class="mut">${f.sg}</span></span></button>`),20,"fdL")}
+ <details class="fo" data-k="food"><summary>${"說明和資料來源"}</summary><p class="mut">營業時間與價位是 2026-12 查的公開資訊，旺季和天氣會變，去之前再確認。距離依你的定位或「我的地點」直線估算，沒設就從比羅夫中心（Welcome Center）算。</p></details>`,{mini:true});
  fit(boundsOf(l.map(([f])=>[f.x,f.y])),{m:30,up:1});draw()}
 function fdCard(i){const f=FOOD[i];if(!f)return;fdSel=i;st.flt="food";st.route=null;st.sel=null;chips();
  const o=fdOrigin(),d=dist([f.x,f.y],o.p),walk=Math.max(1,Math.round(d/70));
@@ -82,7 +74,7 @@ function fdCard(i){const f=FOOD[i];if(!f)return;fdSel=i;st.flt="food";st.route=n
  <p class="mut">${distLine}</p>
  <div class="acts">${f.mt?"":`<a class="bt p" target="_blank" rel="noopener" href="${navUrl}">導航到這裡</a>`}<a class="bt${f.mt?" p":""}" target="_blank" rel="noopener" href="${mapUrl}">在 Google 地圖看</a>${!o.hasOwn&&!f.mt?`<button class="bt" data-a="hm">設定我的地點</button>`:""}<button class="bt" data-a="fdb">回美食清單</button></div></div>`,{mini:false});
  focus(f.x,f.y,.5);draw()}
-function fdAct(a,v){if(a=="fdc")fdShow(v);else if(a=="fdo")fdCard(+v);else if(a=="fdb")fdShow();else if(a=="fdns"){rOut();fdShow()}}
+function fdAct(a,v){if(a=="fdc")fdShow(v);else if(a=="fdo")fdCard(+v);else if(a=="fdb")fdShow();}
 function fdPaint(){if(st.flt!="food"||st.route||RZ)return;const s=V.s,z=s<.09?34:s<.16?40:s<.35?48:s<.8?58:72;
  for(const[f,i]of fdList()){const q=S(f.x,f.y);if(!vis(q,70))continue;const sel=i==fdSel,zz=sel?z*1.35:z,y=q[1]-3.5;
   cx.fillStyle="#00000033";cx.beginPath();cx.ellipse(q[0],q[1]+3,zz*.32,zz*.1,0,0,TAU);cx.fill();
