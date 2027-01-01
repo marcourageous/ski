@@ -11,7 +11,7 @@ m=MAIN.search(h);js,M=extract(m[2]);S=JF("src/i18n/source.json");I={x["id"] for 
 if miss:sys.exit(f"有 {len(miss)} 句還沒有英文，先執行 python src/i18n_source.py 看缺哪些")
 Z=dict(M);Z.update({x["id"]:x["zh"] for x in S if x["t"]=="name"});Z.update({"j:"+x["id"][2:]:x["ja"] for x in S if x["t"]=="name"})
 FXD={k:[dict(i=i,n=o["n"],e=o["e"],l=o["l"],ps=o["ps"]) for i,o in sorted(enumerate(JF(f"src/maps/{k}.json")["runs"]),key=lambda x:-(x[1].get("ps") or [0])[0]) if o.get("ps") and o["ps"][0]>=200 and 8<o["ps"][1]<=13 and o["l"]!=3][:4] for k in MK}
-for k,v in (("/*ZH*/{}",J(Z)),("/*REGIONS*/[]",J(JF("src/regions.json"))),("/*GT*/[]",J([x for x in JF("src/gt.json") if x["k"]])),("/*NAV*/{}",J(JF("src/nav.json"))),("/*PLACES*/{}",J(JF("src/places.json"))),("/*PWORDS*/{}",J(JF("src/place_words.json"))),("/*COACH*/[]",J(JF("src/coach.json"))),("/*RM*/[]",J(MK)),("/*ROADS*/{}",J(JF("src/roads.json"))),("/*TICKETS*/[]",J(JF("src/tickets.json"))),("/*FX*/{}",J(FXD)),("/*HOURS*/{}",J(JF("src/hours.json"))),("/*RLK*/{}",J(JF("src/liftlink.json"))),("/*RO*/{}",J(JF("src/runs_official.json"))),("/*DATA*/null",R("out/data.json").replace("</","<\\/")),("/*TERRAIN*/",t)):
+for k,v in (("/*ZH*/{}",J(Z)),("/*REGIONS*/[]",J(JF("src/regions.json"))),("/*GT*/[]",J([x for x in JF("src/gt.json") if x["k"]])),("/*NAV*/{}",J(JF("src/nav.json"))),("/*PLACES*/{}",J(JF("src/places.json"))),("/*PWORDS*/{}",J(JF("src/place_words.json"))),("/*TILES*/[]",J(JF("src/maps_tiles.json"))),("/*COACH*/[]",J(JF("src/coach.json"))),("/*RM*/[]",J(MK)),("/*ROADS*/{}",J(JF("src/roads.json"))),("/*TICKETS*/[]",J(JF("src/tickets.json"))),("/*FX*/{}",J(FXD)),("/*HOURS*/{}",J(JF("src/hours.json"))),("/*RLK*/{}",J(JF("src/liftlink.json"))),("/*HAND*/[]",J(JF("src/fonts/zh-Hant.json")["f"])),("/*RO*/{}",J(JF("src/runs_official.json"))),("/*DATA*/null",R("out/data.json").replace("</","<\\/")),("/*TERRAIN*/",t)):
     assert js.count(k)==1,k;js=js.replace(k,v)
 h=h[:m.start(2)]+js+h[m.end(2):]
 SHIPPED=set("ar cs de es fi fr hi id it ja ko ms nl pl pt ru sv th tr uk vi".split())
@@ -32,24 +32,29 @@ os.makedirs("dist/maps",exist_ok=True)
 for k in MK:
     s="skiMap("+R(f"src/maps/{k}.json").rstrip()[:-1].replace("</","<\\/")+',"bi":"'+base64.b64encode(open(f"src/maps/{k}b.webp","rb").read()).decode()+'"});\n';LS+=s;open(f"dist/maps/{k}.js","w",encoding="utf8",newline="\n").write(s);b=open(f"src/maps/{k}.webp","rb").read();LS+=hashlib.sha1(b).hexdigest();open(f"dist/maps/{k}.webp","wb").write(b)
 b=open("src/maps/hokkaido.webp","rb").read();LS+=hashlib.sha1(b).hexdigest();open("dist/maps/hokkaido.webp","wb").write(b)
+for f in os.listdir("dist/maps"):
+    if re.match(r"t\d",f):os.remove("dist/maps/"+f)
+for k in JF("src/maps_tiles.json"):b=open(f"src/maps/t{k}.webp","rb").read();LS+=hashlib.sha1(b).hexdigest();open(f"dist/maps/t{k}.webp","wb").write(b)
 for l,o in L.items():
-    s="skiLang("+J(o)+");\n";LS+=s;open(f"dist/lang/{l}.js","w",encoding="utf8",newline="\n").write(s)
+    s="skiLang("+J({**o,"_hand":JF(f"src/fonts/{l}.json")["f"]})+");\n";LS+=s;open(f"dist/lang/{l}.js","w",encoding="utf8",newline="\n").write(s)
 for f in os.listdir("dist/lang"):
     if f[:-3] not in L:os.remove("dist/lang/"+f)
 h=h.replace("/*LV*/",hashlib.sha1(LS.encode()).hexdigest()[:8]);h=h.replace('/*LANGS*/{"zh-Hant":"繁體中文"}',J({k:n for k,n in LN.items() if k=="zh-Hant" or k in L}))
 open("dist/index.html","w",encoding="utf8",newline="\n").write(h)
+from guide import build as guide
+LS+=guide()
 v=hashlib.sha1((h+LS).encode()).hexdigest()[:10]
 open("dist/sw.js","w",newline="\n").write(r"""const scope=self.registration.scope;
 const prefix="niseko-"+encodeURIComponent(scope)+"-", C=prefix+"%s";
 const core=["./","index.html","manifest.json","icon.png"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(core)).then(()=>self.skipWaiting())));
+self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(core.map(u=>new Request(u,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>
  Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{
  const req=e.request;
  if(req.method!=="GET"||!req.url.startsWith(scope))return;
  const path=req.url.slice(scope.length).split("?")[0];
- if(path&&!core.includes(path)&&!/^(lang|maps)\/[a-zA-Z-]+\.(js|webp)$/.test(path))return;
+ if(path&&!core.includes(path)&&!/^guide(-en)?\.html$/.test(path)&&!/^(lang|maps)\/[a-zA-Z0-9-]+\.(js|webp)$/.test(path))return;
  const ready=caches.open(C);
  const net=fetch(req).then(r=>{
   if(!r.ok)throw Error("Unavailable");

@@ -4,7 +4,21 @@
 
 **打開就能用 / Open the map: https://marcourageous.github.io/ski/**
 
+**[使用說明](docs/guide.md) / [How to use it](docs/guide-en.md)**
+
 免費、不用登入、可以離線。24 種語言。Free, no login, works offline, 24 languages.
+
+## 手寫看板 The Board
+
+![A hand-drawn snow report on a hotel whiteboard, filled in by guests](src/whiteboard.webp)
+
+**靈感來自二世谷一家滑雪旅館的白板。** 上面沒有人填數字，住客就自己寫上「龍捲風等級」和「最高！！」。我們把數字補回來，塗鴉也留著：風越大，圈圈越多；接近 0 度，雪花裡會多一滴水。
+
+*Inspired by a whiteboard in a Niseko ski lodge. Nobody had filled in the numbers, so guests filled it with "tornado level" and 最高!! We brought the numbers back, and kept the doodles.*
+
+設好「我的地點」，打開 App 就先看到最近雪場的看板；沒設就先看地圖。數字只用雪場官方回報，沒寫的地方就是「?」。目前有 19 個：二世谷四區、留壽都、Kiroro、札幌國際、手稻、Onze、盤溪、藻岩山、富良野、Tomamu、Sahoro、神居、旭岳、黑岳、Mt. Racey 和函館七飯，左右滑動就能換。
+
+Set "My place" and the app opens on the board of your nearest ski area. Without it, the map comes first. Numbers come only from the official report; a blank stays a "?".
 
 ## 它做什麼
 
@@ -66,4 +80,5 @@ This is not an official app. On the mountain, always follow signs and ski patrol
 - **地圖資料**：© OpenStreetMap 貢獻者，[ODbL](https://opendatacommons.org/licenses/odbl/)。包括 `src/maps/`、`src/roads.json` 和 `out/data.json` 裡的雪道、纜車、道路和地點。
 - **地形**：[AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，來源標示見[這裡](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。
 - **雪場的名稱、時間、票價和狀態**屬於各雪場，這裡只整理公開資訊並附上來源。
+- **手寫字型**：Yusei Magic、LXGW Marker Gothic、Gaegu、Itim、Kalam、Playpen Sans Arabic 的子集，[SIL OFL 1.1](src/fonts/OFL.txt)。
 - `ground-tricks/` 是另一個小工具「平花 1001」，隨同網站發佈。

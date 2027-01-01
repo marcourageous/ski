@@ -95,8 +95,52 @@ gp:["https://www.gp-onuma.com/ski/",(t,now)=>{const q=cut(strip(t),"リフト運
 pr:["https://kurplazapirika.net/news/33445/",(t,now)=>{const s=txt(t.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi," ")).normalize("NFKC"),i=s.search(/\d{4}年\d+月\d+日\s*本日/),q=i<0?"":s.slice(i).split(/\[お知らせ\]|［お知らせ］/)[0].slice(0,900);
  const o=q.match(/営業時間[::]\s*(\d+:\d+)\s*[~〜～-]\s*(\d+:\d+)(?:\(最終乗車\s*(\d+:\d+))?/),off=/(営業中止|休業|臨時休|営業を?(?:見合|中止|休)|クローズ)/.test(q);
  return board([row("リフト",off?"X":o&&/営業/.test(q)?"R":"?",o?[o[1],o[3]||o[2]]:["",""],off?wind(q):"")],now,stamp(q,/(\d{4})年(\d+)月(\d+)日[^現]{0,12}?(\d+):(\d+)現在/)||stamp(q,/(\d{4})年(\d+)月(\d+)日/),{p:1})}]};
-async function one(k,now){const[u,f]=S[k],r=await fetch(u+(k=="fu"?"?c="+Date.now():""),{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);return f(await r.text(),now)}
-async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.js");let old={},snow={};try{const saved=JSON.parse(fs.readFileSync(f,"utf8").match(/^skiStatus\((.*)\);?\s*$/s)[1]);old=saved.r||{};if(saved.snow?.ko&&Number.isFinite(saved.snow.ko.t)&&jst(saved.snow.ko.t).slice(0,10)===now.slice(0,10))snow.ko=saved.snow.ko}catch{}
+// 官方雪況回報（手寫看板用）：積雪、新雪、氣溫、風、雪質。只收官網有寫日期的；沒寫的留空白，不用別處的數字補
+// 每個雪場：t 回報時間、d 1＝官網只寫日期、u 1＝官網寫明風是 m/s、sky 天氣、a 官網沒分山上山下的項目、r 每個地點一列（p 1 山頂、0 山下、2 不分，n 有自己的名字）
+// sn 積雪、d 新雪（公分）、c 氣溫、w 風（數字都是 m/s，w 裡的 NW 是風向）、q 雪質
+const nf=s=>txt(String(s??"").replace(/&#8451;/g,"℃").replace(/&[a-z]+;/g," ")).normalize("NFKC").replace(/[−–]/g,"-").trim();
+const num=(s,a,b)=>{const m=nf(s).match(/^[+]?(-?\d+(?:\.\d+)?)/);return m&&+m[1]>=a&&+m[1]<=b?+m[1]:null};
+const sn=s=>num(s,0,1000),fresh=s=>num(s,0,300),deg=s=>num(s,-50,35),mps=s=>{const n=num(s,0,90);return n===null?"":String(n)},word1=s=>nf(s).replace(/\(.*?\)/g,"").split("/")[0].trim().slice(0,16);
+const DIR={北:"N",北北東:"NNE",北東:"NE",東北東:"ENE",東:"E",東南東:"ESE",南東:"SE",南南東:"SSE",南:"S",南南西:"SSW",南西:"SW",西南西:"WSW",西:"W",西北西:"WNW",北西:"NW",北北西:"NNW"};
+const pick=(s,re)=>(s.match(re)||[])[1]??"",after=(s,a)=>{const i=s.indexOf(a);return i<0?"":s.slice(i)};
+export const W={
+ru:["https://rusutsu.com/snow-and-weather-report/",t=>{const s=after(strip(t),"Weather Report</h3>"),at=stamp(nf(s.slice(0,400)),/(\d{4})\/(\d+)\/(\d+)\s*\([^)]*\)\s*(\d+):(\d+)/),f=(b,k)=>pick(b,new RegExp(`<dt>${k}</dt>\\s*<dd>([^<]*)`));
+ const r=[["ウエストMt.","West Mt."],["イーストMt.","East Mt."],["Mt.イゾラ","Mt. Isola"]].map(([j,n])=>{const b=after(s,"<li>"+j).split("総降雪量")[0];return{p:2,n,j,sn:sn(f(b,"積雪量")),d:fresh(f(b,"24時間降雪量")),c:deg(pick(b,/class="temperature">([^<]*)/)),q:word1(f(b,"雪質"))}});
+ return{at,r}}],
+ko:["https://www.sapporo-kokusai.jp/",t=>{const s=strip(t),at=stamp(nf(pick(s,/class="[^"]*datetime"[^>]*>([^<]*)/)),/(\d{4})年(\d+)月(\d+)日\s*(\d+)時(?:(\d+)分)?/),b=after(s,'realtime__box').split("総降雪量")[0],f=k=>{const i=b.indexOf(`<p>${k}</p>`);return i<0?"":b.slice(0,i).split("realtime__text_large").at(-1).replace(/^[^>]*>/,"")};
+ return{at,sky:/icon_snow\.svg/.test(f("天気"))?"雪":"",a:{d:fresh(f("昨晩からの降雪")),c:deg(f("気温")),w:mps(f("風速")),q:word1(f("雪質").replace(/<div[\s\S]*$/,""))},r:[{p:1,sn:sn(f("山頂積雪"))}]}}],
+te:t=>{const s=strip(t),f=k=>pick(s,new RegExp(`greport__data__head">${k}[\\s\\S]*?<dd[^>]*>([\\s\\S]*?)</dd>`));
+ return{at:stamp(s,/greport__update__content">\s*(\d{4})\.(\d+)\.(\d+)\s+(\d+):(\d+)/),sky:word1(pick(s,/greport__weather__ja">([^<]*)/)),a:{d:fresh(f("24時間降雪量")),q:word1(f("雪質"))},r:[{p:1,sn:sn(f("山頂積雪")),c:/Highland/i.test(pick(s,/greport__temptext">([^<]*)/))?deg(pick(s,/class="celsius">([^<]*)/)):null},{p:0,sn:sn(f("山麓積雪"))}]}},
+on:(t,now)=>{const s=strip(t),m=s.match(/<h2>(\d+)月(\d+)日の営業情報<\/h2>\s*<time>(\d+)時(\d+)分/),b=after(s,"eigyo_data").split("</ul>")[0],f=k=>pick(b,new RegExp(`<div>${k}</div>\\s*<span>([\\s\\S]*?)</span>`));
+ return{at:m?today(m[1],m[2],now,m[3].padStart(2,"0")+":"+m[4].padStart(2,"0")):"",r:[{p:2,sn:sn(f("積雪")),c:deg(f("気温")),w:mps(f("風速")),q:word1(f("雪質"))}]}},
+mw:t=>{const s=strip(t),f=k=>pick(s,new RegExp(`<p class="read">${k}</p>\\s*<p class="[^"]*">([^<]*)`));
+ return{at:stamp(s,/update-date">\s*(\d{4})\.(\d+)\.(\d+)\.?<\/span>[\s\S]{0,80}?update-time">(\d+):(\d+)/),sky:word1(pick(s,/class="weather-read">([^<]*)/)),r:[{p:2,sn:sn(f("積雪")),c:deg(f("気温")),w:mps(f("風速")),q:word1(f("雪質"))}]}},
+// 山頂和山麓共用的氣溫、風、24 小時降雪不硬分給哪一邊
+tm:t=>{const s=strip(t),i=s.indexOf("積雪（山頂"),at=stamp(nf(s.slice(0,Math.max(0,i))).split("本日の営業情報").at(-1),/(\d{4})\.(\d+)\.(\d+)\s+(\d+):(\d+)/),b=s.slice(Math.max(0,i-900)),f=k=>after(b,`condition-item-name">${k}`).split("condition-item-name").slice(0,2).join(" ").split("condition-item-name")[0],det=k=>all(f(k),/condition-item-detail(?: [^"]*)?">([^<]*)/g,m=>m[1]),h=det("積雪（山頂"),q=all(f("雪質（山頂"),/quality-item">([^<]*)/g,m=>m[1]),dir=DIR[nf(det("風向")[0])]||"";
+ return{at,a:{d:fresh(det("24時間降雪")[0]),c:deg(det("気温")[0]),w:dir},r:[{p:1,sn:sn(h[0]),q:word1(q[0])},{p:0,sn:sn(h[1]),q:word1(q[1])}]}},
+km:t=>{const s=t.replace(/<!-- -->/g,"").replace(/<svg[\s\S]*?<\/svg>/g,""),f=k=>pick(s,new RegExp(`<dt>${k}</dt><dd[^>]*>([\\s\\S]*?)</dd>`));
+ return{at:stamp(s,/mountain-stamp"[^>]*>(\d{4})\.(\d+)\.(\d+)\s+(\d+):(\d+)/),sky:word1(f("天気")),r:[{p:2,sn:sn(f("積雪")),c:deg(f("気温")),q:word1(f("雪質"))}]}},
+// 姿見駅，標高 1600 m
+ad:t=>{const s=after(strip(t),"旭岳の現在の状況"),m=nf(s.slice(0,500)).match(/(\d{4})\/(\d+)\/(\d+)\s+(\d+):(\d+)\s*(am|pm)/i),f=k=>pick(s,new RegExp(`<th[^>]*>${k}</th>\\s*<td>([^<]*)`));
+ return{at:m?stamp([m[1],m[2],m[3],+m[4]%12+(/pm/i.test(m[6])?12:0),m[5]].join(" "),/(\d+) (\d+) (\d+) (\d+) (\d+)/):"",sky:word1(f("天候")),r:[{p:1,sn:sn(f("積雪")),c:deg(f("気温")),w:mps(f("風速"))}]}},
+kd:t=>{const s=strip(t),b=nf(after(s,"季節情報")).slice(0,300),v=k=>pick(after(s,`class="name">${k}</span>`).slice(0,200),/class="value">([^<]*)/);
+ return{at:stamp(b,/(\d{4})\/(\d+)\/(\d+)\s*(\d+)時現在/),sky:word1(pick(s,/class="condition">([^<]*)/)),r:[{p:2,sn:sn(pick(b,/積雪:\s*(\d+)/)),d:fresh(pick(b,/昨日からの降雪:\s*(\d+)/)),c:deg(v("温度")),w:mps(v("風速")),q:word1(pick(b,/雪質:\s*(\S+)/))}]}},
+nn:t=>{const s=strip(t),b=after(s,"base_factor").split("</ul>")[0],f=k=>pick(b,new RegExp(`fa-${k}"></i>([^<]*)`));
+ return{at:stamp(s,/UPDATE:\s*(\d{4})\/(\d{1,2})\/(\d{2})\s*(\d+):(\d+)/),sky:word1(f("cloud-sun")),r:[{p:2,sn:sn(f("snowflake")),c:deg(f("temperature-low")),w:mps(f("wind"))}]}},
+fu:t=>{const j=JSON.parse(t),m=String(j.info?.data||"").match(/(\d{4})年\s*(\d+)月\s*(\d+)日/),L=j.weathers||[];
+ return{at:m?stamp(m.slice(1).join(" "),/(\d+) (\d+) (\d+)/):"",day:1,sky:word1(L.at(-1)?.weather),r:L.map(x=>({p:/top/i.test(x.name_en)?1:/bottom|base/i.test(x.name_en)?0:2,sn:sn(x.snowbase),d:fresh(x.last_snowfall),c:deg(x.temperature),w:mps(x.wind_speed)}))}}};
+// 沒有時間、時間在未來、或一個數字都沒有，就不收
+export function report(k,text,now=jst()){
+ const f=W[k],o=(Array.isArray(f)?f[1]:f)(text,now),ms=x=>Date.parse(x.replace(" ","T")+":00+09:00"),t=ms(o.at||""),full=x=>Object.fromEntries(Object.entries(x).filter(([,v])=>v!==null&&v!==""&&v!==undefined));
+ if(!Number.isFinite(t)||jst(t)!==o.at||t>ms(now)+6e5)return null;
+ const a=full(o.a||{}),r=o.r.map(full);
+ if(![a,...r].some(x=>["sn","d","c"].some(n=>n in x)))return null;
+ return{t,...(o.day?{d:1}:{}),...(k=="fu"?{}:{u:1}),...(o.sky?{sky:o.sky}:{}),...(Object.keys(a).length?{a}:{}),r}
+}
+const wx={};
+async function read(u){const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);return r.text()}
+async function one(k,now){const[u,f]=S[k],r=await fetch(u+(k=="fu"?"?c="+Date.now():""),{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();if(typeof W[k]=="function")try{wx[k]=report(k,t,now)}catch{wx[k]=null}return f(t,now)}
+async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.js");let old={},snow={},oldWx={};try{const saved=JSON.parse(fs.readFileSync(f,"utf8").match(/^skiStatus\((.*)\);?\s*$/s)[1]);old=saved.r||{};oldWx=saved.wx||{};if(saved.snow?.ko&&Number.isFinite(saved.snow.ko.t)&&jst(saved.snow.ko.t).slice(0,10)===now.slice(0,10))snow.ko=saved.snow.ko}catch{}
  const weather=(async()=>{
   try{
    const r=await fetch("https://www.sapporo-kokusai.jp/",{headers:UA,signal:AbortSignal.timeout(12000)});
@@ -107,7 +151,10 @@ async function main(dir){const now=jst(),out={},bad=[],f=path.join(dir,"status.j
   }catch{return "unavailable"}
  })();
  await Promise.all(Object.keys(S).map(async k=>{try{out[k]={...await one(k,now),got:Date.now()}}catch(e){bad.push(k+" "+(e.cause?.code||e.message));if(["沒看過的狀態","缺少更新時間"].includes(e.message))out[k]={invalid:true,got:Date.now()};else if(old[k])out[k]=old[k]}}));
+ await Promise.all(Object.keys(W).filter(k=>Array.isArray(W[k])).map(async k=>{try{wx[k]=report(k,await read(W[k][0]),now)}catch{wx[k]=null}}));
+ // 讀不到就留著上一次的，36 小時後丟掉。回報時間照官網寫的，不會看起來像新的
+ const keep={},noWx=[];for(const k of Object.keys(W)){const v=wx[k]||oldWx[k];if(!wx[k])noWx.push(k);if(v&&Date.now()-v.t<1296e5)keep[k]=v}
  const koSnow=await weather;
- fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(f+".tmp",`skiStatus(${JSON.stringify({t:Date.now(),r:out,snow})});\n`);fs.renameSync(f+".tmp",f);
- console.log(JSON.stringify({now,koSnow,ok:Object.keys(S).length-bad.length,all:Object.keys(S).length,bad}));return out}
+ fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(f+".tmp",`skiStatus(${JSON.stringify({t:Date.now(),r:out,snow,wx:keep})});\n`);fs.renameSync(f+".tmp",f);
+ console.log(JSON.stringify({now,koSnow,ok:Object.keys(S).length-bad.length,all:Object.keys(S).length,bad,wx:Object.keys(keep).length,noWx}));if(process.env.V)for(const k in keep)console.log("wx",k,jst(keep[k].t),JSON.stringify(keep[k]));return out}
 if(import.meta.url===pathToFileURL(process.argv[1]||"").href)main(process.argv[2]||path.join(path.dirname(fileURLToPath(import.meta.url)),"../status")).then(o=>{if(process.env.V)for(const k in o)console.log(k,JSON.stringify(o[k]))});

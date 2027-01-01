@@ -1,7 +1,7 @@
 /* ---------- 去哪滑：風太大就換雪場 ---------- */
 // 加地區只要加 regions.json。b 出發地，m 從各出發地開車分鐘（OSRM 路網時間 ×1.3 當冬天，2026-12-26 算），p 座標，u 官方頁，se 營業期間，sm 小雪場，ex 只適合高手，lt 這季只開一部分，j 最近有量雪的氣象廳測站（編號、名稱、公里，18 公里內），jo 氣象廳天氣說明的地區編號
 // 判斷順序：營業期間 → 官方狀態（二世谷直接讀，其他由 collector/collect.mjs 代讀）→ 陣風預報。單位 km/h
-const RGS=/*REGIONS*/[],WSTOP=50,WCARE=43,GO={a:{},at:0,h:null,k:0},OS={t:0,r:{},snow:{}};
+const RGS=/*REGIONS*/[],WSTOP=50,WCARE=43,GO={a:{},at:0,h:null,k:0},OS={wx:{},t:0,r:{},snow:{}};
 // Cache age belongs to each resort. Loading another region cannot refresh it.
 const forecastOf=r=>{
  const f=GO.h&&GO.h[r.k];
@@ -50,7 +50,14 @@ function takeSnow(k,v){
  const pow=/^(粉雪|パウダー(?:スノー)?|powder(?: snow)?)$/i.test(q)?true:/^(圧雪|湿雪|ザラメ(?:雪)?|アイスバーン|シャーベット|wet snow|ice|packed snow)$/i.test(q)?false:null;
  if(cm!==null||pow!==null)OS.snow[k]={t:v.t,cm,pow};
 }
-function gTake(o){takeSnow("ko",o?.snow?.ko);if(!o||!o.r)return;for(const k in o.r){const x=o.r[k];if(x?.invalid===true&&recent(x.got)&&x.got>=((OS.r[k]||{}).got||0)){OS.r[k]={invalid:true,got:x.got};continue}if(x&&gInt(x.all)&&Object.hasOwn(x,"on")&&Number.isInteger(x.on)&&x.on>=0&&x.on<=x.all&&recent(x.got)&&x.got>((OS.r[k]||{}).got||0))OS.r[k]={on:gInt(x.on),w:gInt(x.w),all:gInt(x.all),at:gStr(x.at),p:x.p?1:0,y:x.y?1:0,got:+x.got,L:gRows(x.L)}}}
+// 代讀的官方雪況回報（手寫看板）。格式見 collector/collect.mjs；每格都再檢查一次，怪的就當沒寫
+function takeWx(W){
+ if(!W||typeof W!="object")return;
+ const n=(v,a,b)=>typeof v=="number"&&v>=a&&v<=b?v:null,s=(v,m)=>typeof v=="string"?v.slice(0,m):"",cell=x=>({sn:n(x?.sn,0,1000),d:n(x?.d,0,300),c:n(x?.c,-50,35),w:s(x?.w,12),q:s(x?.q,16)});
+ for(const k of WBX){const v=Object.hasOwn(W,k)?W[k]:null;if(!v||!recent(v.t,1296e5)||v.t<(OS.wx[k]?.t||0)||!Array.isArray(v.r)||!v.r.length||v.r.length>4)continue;
+  OS.wx[k]={t:v.t,d:v.d?1:0,u:v.u?1:0,sky:s(v.sky,16),a:cell(v.a),r:v.r.map(x=>({...cell(x),p:[0,1,2].includes(x?.p)?x.p:2,n:s(x?.n,16),j:s(x?.j,16)}))}}
+}
+function gTake(o){takeSnow("ko",o?.snow?.ko);takeWx(o?.wx);if(!o||!o.r)return;for(const k in o.r){const x=o.r[k];if(x?.invalid===true&&recent(x.got)&&x.got>=((OS.r[k]||{}).got||0)){OS.r[k]={invalid:true,got:x.got};continue}if(x&&gInt(x.all)&&Object.hasOwn(x,"on")&&Number.isInteger(x.on)&&x.on>=0&&x.on<=x.all&&recent(x.got)&&x.got>((OS.r[k]||{}).got||0))OS.r[k]={on:gInt(x.on),w:gInt(x.w),all:gInt(x.all),at:gStr(x.at),p:x.p?1:0,y:x.y?1:0,got:+x.got,L:gRows(x.L)}}}
 // One official lift: [name, state, from, to, reason]. A list with one unreadable row is not trusted at all.
 const LK={R:"OPERATING",D:"OPERATION_SLOWED",B:"STANDBY",T:"OPERATION_TEMPORARILY_SUSPENDED",C:"TODAY_CLOSED",X:"SUSPENDED"},gNoCount=/エスカレ|ロープリフト|休止/;
 function gRows(L){
@@ -194,22 +201,22 @@ function gDecide(d,now){
  const alt=L.find(o=>o.r.k!==t.r.k&&gEligible(o)&&(!gEligible(t)||o.s>t.s));
  return {L,t,pick:!T&&!!auto,alt:!T||gEligible(t)&&(t.s==2||t.soft)?null:alt||null};
 }
-const gU=r=>r.n+(r.x?"狀態（SnowJapan）":r.o==1?"介紹（札幌觀光）":r.o==2?"：搜尋官方頁":"官方頁"),GN=["多半不開","看時間","風沒問題"],gTag=o=>`<span class="tag gs${o.gusty?1:o.s}">${o.late?"太晚了":o.cl?"沒營業":o.nt&&o.s>0?"夜滑":o.s<0?"沒資料":o.wait?"待機":o.live?o.full?"有開":["沒開","開一部分","有開"][o.gusty?1:o.s]:GN[o.s]}</span>`,gHr=o=>`<div class="gh" role="img" aria-label="每小時最大陣風">${o.H.map(([h,g])=>`<span class="${g>=WSTOP?"b":g>=WCARE?"c":""}"><i>${h}</i><b>${g>=49.5&&g<50?Math.floor(g*10)/10:Math.round(g)}</b></span>`).join("")}</div>`,gDr=r=>r.m==null?"車程未估":r.m?`開車約 ${r.m<60?r.m+" 分":Math.floor(r.m/60)+" 小時"+(r.m%60?" "+r.m%60+" 分":"")}`:originName(),gSn=o=>o.snow==null?"":`夜間新雪約 ${Math.round(o.snow)} 公分`;
+const gU=r=>r.n+(r.x?"狀態（SnowJapan）":r.o==1?"介紹（札幌觀光）":r.o==2?"：搜尋官方頁":"官方頁"),GN=["多半不開","看時間","風沒問題"],gTag=o=>`<span class="tag gs${o.gusty?1:o.s}">${o.late?"太晚了":o.cl?"沒營業":o.nt&&o.s>0?"夜滑":o.s<0?"沒資料":o.wait?"待機":o.live?o.full?"有開":["沒開","開一部分","有開"][o.gusty?1:o.s]:GN[o.s]}</span>`,gHr=o=>`<div class="gh" role="img" aria-label="每小時最大陣風">${o.H.map(([h,g])=>`<span class="${g>=WSTOP?"b":g>=WCARE?"c":""}"><i>${h}</i><b>${g>=49.5&&g<50?Math.floor(g*10)/10:Math.round(g)}</b></span>`).join("")}</div>`,gDr=r=>r.m==null?"車程未估":r.m?`開車約 ${r.m<60?r.m+" 分":Math.floor(r.m/60)+" 小時"+(r.m%60?" "+r.m%60+" 分":"")}`:originName();
 function gShow(){const d=st.g.d,now=jst(),{L,t,alt,pick}=gDecide(d,now),W=pDn(d),ns=t.r.k=="ns";
  // In the evening the gusts are for the night session, from now to the last night lift.
  const nl=L.filter(o=>o.nt).map(o=>Math.ceil(hm(hHours(o.r.k).n)/60)),hr=nl.length?[Math.floor(now/60),Math.max(...nl)]:[9,16];
- const head=!L.length&&!st.g.t?"這個車程內沒有雪場":t.nt&&t.s>0?[t.r.n,`夜滑到 ${hHours(t.r.k).n}`].join(" · "):t.gusty&&!t.lowerOnly?[t.r.n,t.full?"有開":"開一部分",gKm(t)].join(" · "):t.lowerOnly?[t.r.n,"上層纜車","未運行"].join(" · "):t.r.ex||t.wait?t.r.n+(t.wait?" · "+"待機":" · "+"高手限定"):t.cl?`${W}${t.r.n}沒營業`:t.invalid?t.r.n:t.s<0?"讀不到預報":t.late?t.r.n+" · "+"到了也快收班":t.s==2?pick?`${W}首選 ${t.r.n}`:t.live?`${W}${t.r.n}可以去`:`${W}${t.r.n}的風沒問題`:t.s==1?`${W}去${t.r.n}，但要看時間`:alt?`${W}別去${t.r.n}`:L.some(gEligible)?t.r.n:`${W}這個範圍都不適合`;
- sheet(`<div data-peek data-resort-help="${t.r.k}"><div class="hd"><div><h2>${head}</h2>${powderNote(t)}<div>${t.late?"":esc(t.why)}${t.s>=0&&!t.late&&!t.live?"（預報）":""}${pick&&t.s>0&&!t.live?`。${t.r.sm?"是小雪場，":""}先確認有沒有營業`:""}</div>${hHtml(t.r.k,d)}</div>${X}</div>
+ const head=!L.length&&!st.g.t?"這個車程內沒有雪場":t.nt&&t.s>0?[t.r.n,`夜滑到 ${hHours(t.r.k).n}`].join(" · "):t.gusty&&!t.lowerOnly?[t.r.n,t.full?"有開":"開一部分"].join(" · "):t.lowerOnly?[t.r.n,"上層纜車","未運行"].join(" · "):t.r.ex||t.wait?t.r.n+(t.wait?" · "+"待機":" · "+"高手限定"):t.cl?`${W}${t.r.n}沒營業`:t.invalid?t.r.n:t.s<0?"讀不到預報":t.late?t.r.n+" · "+"到了也快收班":t.s==2?pick?`${W}首選 ${t.r.n}`:t.live?`${W}${t.r.n}可以去`:`${W}${t.r.n}的風沒問題`:t.s==1?`${W}去${t.r.n}，但要看時間`:alt?`${W}別去${t.r.n}`:L.some(gEligible)?t.r.n:`${W}這個範圍都不適合`;
+ sheet(`<div data-peek data-resort-help="${t.r.k}"><div class="hd"><div><h2>${head}</h2>${powderNote(t)}<div>${t.late?"":esc(t.why)}${t.s>=0&&!t.late&&!t.live?"（預報）":""}${pick&&t.s>0&&!t.live?`。${t.r.sm?"是小雪場，":""}先確認有沒有營業`:""}</div>${hHtml(t.r.k,d)}</div>${X}</div>${fwTip()}
  <div class="seg">${["今天","明天","後天"].map((n,i)=>`<button data-a="gd" data-v="${i}" aria-pressed="${d==i}">${n}</button>`).join("")}</div>
  ${jCompare(L,t,d)}${ns?`<div id="journey" data-ns="1">${jPanel(d)}</div>`:`${d||t.cl?"":rBox(t.r.k,1)}<div class="mut">${"接駁與滑行僅涵蓋二世谷四區"}</div>`}</div>
- ${alt?`<div class="note bl"><b>${gEligible(t)?"想滑久一點，可以改去":"改去"}${alt.r.n}${gBadge(alt.r)?" · "+gBadge(alt.r):""}：</b>${gDr(alt.r)}。${esc(alt.why)}。${alt.of?"":"出門前先確認有沒有營業。"}</div>`:""}<div class="acts">${alt?`${jChoice(alt.r)}${rBtn(alt.r)}<a class="bt" target="_blank" rel="noopener" href="${alt.r.u}">${gU(alt.r)}</a>`:t.late||t.s==0&&d<2?`<button class="bt p" data-a="gd" data-v="${d+1}">看${["","明天","後天"][d+1]}</button>`:""}${!ns?gNav(t.r,!alt):""}${rBtn(t.r)}${tkBtn(t.r)}<a class="bt" target="_blank" rel="noopener" href="${t.r.u}">${gU(t.r)}</a><button class="bt" data-a="cw">人潮・停車場</button></div>
+ ${alt?`<div class="note bl"><b>${gEligible(t)?"想滑久一點，可以改去":"改去"}${alt.r.n}${gBadge(alt.r)?" · "+gBadge(alt.r):""}：</b>${gDr(alt.r)}。${esc(alt.why)}。${alt.of?"":"出門前先確認有沒有營業。"}</div>`:""}<div class="acts">${alt?`${jChoice(alt.r)}${rBtn(alt.r)}<a class="bt" target="_blank" rel="noopener" href="${alt.r.u}">${gU(alt.r)}</a>`:t.late||t.s==0&&d<2?`<button class="bt p" data-a="gd" data-v="${d+1}">看${["","明天","後天"][d+1]}</button>`:""}${!ns?gNav(t.r,!alt):""}${rBtn(t.r)}${tkBtn(t.r)}<a class="bt" target="_blank" rel="noopener" href="${t.r.u}">${gU(t.r)}</a><button class="bt" data-a="cw">人潮・停車場</button></div>${d?"":pmWx(t.r,t)}
  <div class="acts">${hBtn()}${RGS.map(g=>`<button class="chip" data-a="gr" data-v="${g.id}" aria-pressed="${g.id==gRG().id}">${g.n}</button>`).join("")}</div>
  ${originNote()}${gRG().b.length>1||gOrigin()?`<div class="seg">${gRG().b.map(b=>`<button data-a="gb" data-v="${b[0]}" aria-pressed="${!gOrigin()&&b[0]==gB()[0]}">從${esc(b[1])}</button>`).join("")}</div>`:""}
  ${t.H.length?`<h3>${t.r.n}每小時最大陣風（km/h）</h3>${gHr(t)}<p class="mut">紅色 ${WSTOP} 以上多半不開，橘色 ${WCARE} 以上上層可能停。</p>`:""}${t.r.nt?`<div class="note${t.r.ex?" bl":""}">${t.r.nt}</div>`:""}
  <h3 id="jall">點一個當作你要去的</h3><div class="seg">${[[60,"1 小時內"],[90,"90 分內"],[120,"2 小時內"],[180,"3 小時內"]].map(([v,n])=>`<button data-a="gm" data-v="${v}" aria-pressed="${st.g.max==v}">${n}</button>`).join("")}</div>
- ${L.map(o=>`<button class="row" data-a="gt" data-v="${o.r.k}"><span class="ic gw">${gTag(o)}</span><span><b>${o.r.n}${o.r.en?` <small>${o.r.en}</small>`:""}${o.r.sm?" <small>小雪場</small>":o.r.lt?" <small>只開部分</small>":o.r.ex?" <small>高手限定</small>":""}${o.r.k==t.r.k?"（你要去的）":""}</b>${hHtml(o.r.k,d)}${powderNote(o)}<span class="mut">${gDr(o.r)}・${esc(o.why)}${o.snow>=1&&!resortSnow(o.r.k,d)?["",gSn(o),snowSource(o)].join(" · "):""}</span></span></button>`).join("")}
- <p class="mut">日場和夜滑的時間是最後一班纜車，2026-12-30 查自各雪場官網，今天的會照官網更新。</p>
- <p class="mut">以${originName()}出發算，看 ${hr[0]} 點到 ${hr[1]} 點。陣風是 Open-Meteo 預報，${(GO.a||{})[gRG().id]?ago(GO.a[gRG().id])+"讀取":"還沒讀到"}，山頂可能更大。寫「官方」的才是當天纜車狀態，只有今天 8:30 後看得到；其他沒確認有沒有營業，請點官方頁。開車時間是估的，大雪會更久。${HM&&HM.e&&st.g.r=="me"?"這次讀不到路網，車程是用直線距離估的。":""}</p>`,{mini:false});tab("go");pmShow();draw();if(!d&&!ns)rLive(t.r.k)}
+ ${foldList(L.map(o=>`<button class="row" data-a="gt" data-v="${o.r.k}"><span class="ic gw">${gTag(o)}</span><span><b>${o.r.n}${o.r.en?` <small>${o.r.en}</small>`:""}${o.r.sm?" <small>小雪場</small>":o.r.lt?" <small>只開部分</small>":o.r.ex?" <small>高手限定</small>":""}${o.r.k==t.r.k?"（你要去的）":""}</b>${hHtml(o.r.k,d)}${powderNote(o)}<span class="mut">${gDr(o.r)}・${esc(o.why)}</span></span></button>`),9,"goL")}
+ <details class="fo" data-k="go"><summary>${"說明和資料來源"}</summary><p class="mut">日場和夜滑的時間是最後一班纜車，2026-12-30 查自各雪場官網，今天的會照官網更新。</p>
+ <p class="mut">以${originName()}出發算，看 ${hr[0]} 點到 ${hr[1]} 點。陣風是 Open-Meteo 預報，${(GO.a||{})[gRG().id]?ago(GO.a[gRG().id])+"讀取":"還沒讀到"}，山頂可能更大。寫「官方」的才是當天纜車狀態，只有今天 8:30 後看得到；其他沒確認有沒有營業，請點官方頁。開車時間是估的，大雪會更久。${HM&&HM.e&&st.g.r=="me"?"這次讀不到路網，車程是用直線距離估的。":""}</p></details>`,{mini:false});tab("go");pmShow();draw();if(!d&&!ns)rLive(t.r.k)}
 async function go(){st.fx=0;st.route=null;st.sel=null;st.ftp=null;st.fd=0;st.pw=0;st.g.d=0;jStart();const k=++GO.k;gShow();
  await Promise.all([gLoad(),live(),gOff(),pJma()]);
  if(k!=GO.k||st.tab!="go"||PM.ex||!$("jall"))return;

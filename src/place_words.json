@@ -59,6 +59,22 @@
  ["guest house","guesthouse","ゲストハウス","民宿"],
  ["onsen","温泉","溫泉"]
 ],
+"fn":{
+ "wb":["看板", "雪況", "積雪", "白板", "snow report", "board", "積雪情報", "적설"],
+ "cam":["直播", "鏡頭", "影像", "webcam", "camera", "live cam", "ライブカメラ", "웹캠"],
+ "tick":["票價", "門票", "纜車票", "雪票", "lift ticket", "lift pass", "ticket", "tickets", "リフト券", "리프트권"],
+ "coach":["教練", "滑雪課", "課程", "lesson", "lessons", "ski school", "instructor", "レッスン", "강습"],
+ "pow":["粉雪", "新雪", "powder", "パウダー"],
+ "flat":["平花", "ground trick", "ground tricks", "グラトリ"],
+ "food":["美食", "餐廳", "吃飯", "晚餐", "午餐", "拉麵", "restaurant", "food", "dinner", "lunch", "ramen", "レストラン", "ご飯", "맛집"],
+ "wc":["廁所", "洗手間", "toilet", "toilets", "restroom", "wc", "トイレ", "화장실"],
+ "rest":["溫泉", "泡湯", "咖啡", "休息", "onsen", "cafe", "温泉", "カフェ"],
+ "bus":["接駁", "公車", "巴士", "shuttle", "bus", "バス", "셔틀"],
+ "new":["初學", "第一次", "beginner", "first time", "初心者"],
+ "plan":["行程", "itinerary", "plan"],
+ "maps":["雪道圖", "纜車狀態", "trail map", "lift status", "コースマップ"],
+ "go":["去哪滑", "where to ski"]
+},
 "area":["niseko", "hirafu", "hanazono", "kutchan", "hokkaido", "japan", "sapporo", "furano", "rusutsu", "tomamu", "otaru", "北海道", "日本"],
 "han":"歲歳岁歳區区條条號号樓階廣広澤沢泽沢國国俱倶溪渓瀧滝濱浜驛駅驿駅鐵鉄龍竜龙竜圓円圆円藝芸帶帯带帯櫻桜樱桜靜静榮栄荣栄惠恵壽寿爷爺别別东東馆館园園车車岛島悅悦汤湯"
 }

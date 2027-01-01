@@ -41,7 +41,8 @@
 
 1. `python src/i18n_source.py` 列出缺英文的句子，補進 `src/i18n/en.txt`（介面）或 `en_data.txt`（資料），再執行一次。
 2. 其他語言放 `src/i18n/xx.json`。缺的句子會先顯示英文，所以沒有翻譯也可以開 PR。
-3. 有相容 OpenAI 格式的模型時，可以設 `LLM_URL` 後執行 `python src/i18n_translate.py 900 ko de`。
+3. 改了手寫看板的字，要重做字型：照 `src/fonts.py` 開頭的說明執行。測試會抓缺字。
+4. 有相容 OpenAI 格式的模型時，可以設 `LLM_URL` 後執行 `python src/i18n_translate.py 900 ko de`。
 
 ## 開自己的一份
 

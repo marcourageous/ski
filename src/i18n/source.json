@@ -246,6 +246,12 @@
 "t": "ui"
 },
 {
+"id": "1ubjaiu",
+"zh": "其他 {0} 個",
+"en": "{0} more",
+"t": "ui"
+},
+{
 "id": "130sot2",
 "zh": "關閉",
 "en": "Close",
@@ -402,9 +408,27 @@
 "t": "ui"
 },
 {
+"id": "1ijri36",
+"zh": "使用說明",
+"en": "How to use",
+"t": "ui"
+},
+{
+"id": "rl4od0",
+"zh": "怎麼看",
+"en": "How to read the map",
+"t": "ui"
+},
+{
 "id": "a2z11c",
 "zh": "停駛",
 "en": "Suspended",
+"t": "ui"
+},
+{
+"id": "722hop",
+"zh": "在雪場",
+"en": "At the resort",
 "t": "ui"
 },
 {
@@ -417,6 +441,18 @@
 "id": "w8awnu",
 "zh": "上層停駛",
 "en": "Upper lifts closed",
+"t": "ui"
+},
+{
+"id": "m7exy1",
+"zh": "山上以現場標誌和巡邏隊指示為準。",
+"en": "On the mountain, follow the signs and ski patrol.",
+"t": "ui"
+},
+{
+"id": "2obtel",
+"zh": "說明和資料來源",
+"en": "Notes and sources",
 "t": "ui"
 },
 {
@@ -441,12 +477,6 @@
 "id": "1vnj20",
 "zh": "長按地圖：標「我在這裡」。點兩下、第二下按住上下拖：放大縮小。點兩下：放大。兩指：縮放和轉動。",
 "en": "Long-press the map: mark \"I am here\". Double-tap and drag up or down on the second tap: zoom. Double-tap: zoom in. Two fingers: zoom and rotate.",
-"t": "ui"
-},
-{
-"id": "rl4od0",
-"zh": "怎麼看",
-"en": "How to read the map",
 "t": "ui"
 },
 {
@@ -501,12 +531,6 @@
 "id": "1o9y9u3",
 "zh": "風大時上層纜車常停。地圖有網路時會自動讀官方狀態，停駛的纜車會變灰，路線會避開。想自己確認可看",
 "en": "Upper lifts often stop in strong wind. With internet, the map reads the official status by itself: closed lifts turn grey and routes avoid them. To check yourself, see the ",
-"t": "ui"
-},
-{
-"id": "1a1r65v",
-"zh": "資料來源",
-"en": "Data sources",
 "t": "ui"
 },
 {
@@ -1302,6 +1326,12 @@
 "t": "ui"
 },
 {
+"id": "1q9kjjo",
+"zh": "也可以直接點地圖上的位置。",
+"en": "Or tap the spot on the map.",
+"t": "ui"
+},
+{
 "id": "bh6jwt",
 "zh": "運行中",
 "en": "Running",
@@ -1944,6 +1974,12 @@
 "t": "ui"
 },
 {
+"id": "12pb1r9",
+"zh": "找平花",
+"en": "Ground tricks",
+"t": "ui"
+},
+{
 "id": "7n48lc",
 "zh": "{0}平花首選 {1}",
 "en": "{0}: best for ground tricks is {1}",
@@ -2331,6 +2367,12 @@
 "id": "rl168r",
 "zh": "符合條件的都到不了或沒開。",
 "en": "Everything that fits is closed or cannot be reached.",
+"t": "ui"
+},
+{
+"id": "ndfu2g",
+"zh": "為什麼沒有其他的",
+"en": "Why not the others?",
 "t": "ui"
 },
 {
@@ -3018,12 +3060,6 @@
 "t": "ui"
 },
 {
-"id": "1ybtnw2",
-"zh": "夜間新雪約 {0} 公分",
-"en": "about {0} cm new snow overnight",
-"t": "ui"
-},
-{
 "id": "1njdeo4",
 "zh": "這個車程內沒有雪場",
 "en": "No ski resort within this driving time",
@@ -3177,12 +3213,6 @@
 "id": "1w4vwlq",
 "zh": "（你要去的）",
 "en": " (your choice)",
-"t": "ui"
-},
-{
-"id": "1c4qkjb",
-"zh": "{0}・{1}{2}",
-"en": "{0} · {1}{2}",
 "t": "ui"
 },
 {
@@ -3510,18 +3540,6 @@
 "t": "ui"
 },
 {
-"id": "fmshat",
-"zh": "· 官方",
-"en": "· Official",
-"t": "ui"
-},
-{
-"id": "1swxk7w",
-"zh": "（實測）",
-"en": " (measured)",
-"t": "ui"
-},
-{
 "id": "4s3h0o",
 "zh": "新雪評分",
 "en": "New snow score",
@@ -3696,6 +3714,18 @@
 "t": "ui"
 },
 {
+"id": "fmshat",
+"zh": "· 官方",
+"en": "· Official",
+"t": "ui"
+},
+{
+"id": "1swxk7w",
+"zh": "（實測）",
+"en": " (measured)",
+"t": "ui"
+},
+{
 "id": "1mlq9s0",
 "zh": "{0} {1} 公分{2}・早上 {3}・",
 "en": "{0} {1} cm{2} · morning {3} · ",
@@ -3705,6 +3735,12 @@
 "id": "tipxjn",
 "zh": "{0}{1}・{2}",
 "en": "{0}{1} · {2}",
+"t": "ui"
+},
+{
+"id": "117mlsl",
+"zh": "氣象站和氣象廳資料",
+"en": "Weather station and JMA data",
 "t": "ui"
 },
 {
@@ -4035,6 +4071,12 @@
 "id": "ib2avn",
 "zh": "能教平花",
 "en": "Teaches ground tricks",
+"t": "ui"
+},
+{
+"id": "1pc72po",
+"zh": "沒查到這裡的教練課，下面是附近的：",
+"en": "No lessons found here. Nearby instead of:",
 "t": "ui"
 },
 {
@@ -4425,12 +4467,6 @@
 "id": "p2z1iy",
 "zh": "北海道 {0} 個雪場，每條雪道都有坡度和長度",
 "en": "{0} resorts in Hokkaido, with slope and length for every run",
-"t": "ui"
-},
-{
-"id": "1din2gz",
-"zh": "二世谷四區",
-"en": "Niseko, four areas",
 "t": "ui"
 },
 {
@@ -4854,18 +4890,6 @@
 "t": "ui"
 },
 {
-"id": "1clgb1r",
-"zh": "測站過去 12 小時實測新雪 {0} 公分",
-"en": "The weather station measured {0} cm of new snow in the last 12 hours",
-"t": "ui"
-},
-{
-"id": "v2pxec",
-"zh": "夜間新雪{0} 公分（預報）",
-"en": "Overnight new snow {0} cm (forecast)",
-"t": "ui"
-},
-{
 "id": "1ehpxol",
 "zh": "<b>可能有暴風雪（預報）：</b>9 點到 15 點有 {0} 小時又下雪又颳風，陣風最大 {1} km/h。上層多半會停，看不清楚路，不要進樹林，跟同伴保持在看得到的距離。",
 "en": "<b>Possible blizzard (forecast):</b> between 9:00 and 15:00, {0} hours have both snow and strong wind, with gusts up to {1} km/h. Upper lifts will probably stop and visibility will be poor. Stay out of the trees and keep your group in sight.",
@@ -4887,6 +4911,18 @@
 "id": "1p9dw0y",
 "zh": "<b>大晴天（blue bird day）：</b>9 點到 15 點雲量平均約 {0}%，這段時間沒下雪。{1}防曬和雪鏡記得帶。",
 "en": "<b>Bluebird day:</b> average cloud cover about {0}% between 9:00 and 15:00, with no snow in that time. {1}Bring sunscreen and goggles.",
+"t": "ui"
+},
+{
+"id": "1clgb1r",
+"zh": "測站過去 12 小時實測新雪 {0} 公分",
+"en": "The weather station measured {0} cm of new snow in the last 12 hours",
+"t": "ui"
+},
+{
+"id": "v2pxec",
+"zh": "夜間新雪{0} 公分（預報）",
+"en": "Overnight new snow {0} cm (forecast)",
 "t": "ui"
 },
 {
@@ -4932,9 +4968,21 @@
 "t": "ui"
 },
 {
+"id": "1sbrn3w",
+"zh": "看能不能去",
+"en": "Can I ski there?",
+"t": "ui"
+},
+{
 "id": "ifov9i",
 "zh": "回清單",
 "en": "Back to list",
+"t": "ui"
+},
+{
+"id": "1c4qkjb",
+"zh": "{0}・{1}{2}",
+"en": "{0} · {1}{2}",
 "t": "ui"
 },
 {
@@ -5718,36 +5766,6 @@
 "t": "ui"
 },
 {
-"id": "1jx533v",
-"zh": "{0}・離纜車直線 {1}",
-"en": "{0} · {1} straight-line from lifts",
-"t": "ui"
-},
-{
-"id": "1g1ckbd",
-"zh": "這裡的 OpenStreetMap 沒有標記餐廳，可以直接看二世谷美食或開 Google 地圖。",
-"en": "OpenStreetMap has no restaurants listed here. Open Niseko dining or search in Google Maps.",
-"t": "ui"
-},
-{
-"id": "13z2jha",
-"zh": "{0}美食",
-"en": "{0} dining",
-"t": "ui"
-},
-{
-"id": "1atr6cx",
-"zh": "{0} 處，來自 OpenStreetMap",
-"en": "{0} places from OpenStreetMap",
-"t": "ui"
-},
-{
-"id": "1fomn6u",
-"zh": "看二世谷美食",
-"en": "See Niseko dining",
-"t": "ui"
-},
-{
 "id": "twei6t",
 "zh": "排隊名店",
 "en": "Popular queue spot",
@@ -6024,6 +6042,150 @@
 "t": "ui"
 },
 {
+"id": "d80a9f",
+"zh": "點地圖，換成那個地方。",
+"en": "Tap the map to switch to that place.",
+"t": "ui"
+},
+{
+"id": "fk0vve",
+"zh": "這裡沒有雪場，點有名字的山",
+"en": "No ski area here. Tap a named mountain.",
+"t": "ui"
+},
+{
+"id": "rsr4ph",
+"zh": "{0}：票價看官網",
+"en": "{0}: see the official site for prices",
+"t": "ui"
+},
+{
+"id": "ejhmk4",
+"zh": "{0}現在沒有適合練平花的雪道",
+"en": "No run in {0} suits flat practice right now",
+"t": "ui"
+},
+{
+"id": "13t9bug",
+"zh": "這個雪場的鏡頭在官網，點下面打開。",
+"en": "This resort's cameras are on its own site. Open it below.",
+"t": "ui"
+},
+{
+"id": "1tgcvvy",
+"zh": "沒找到這個雪場的官方鏡頭頁，先看官網。",
+"en": "No official camera page found for this resort. Try its site.",
+"t": "ui"
+},
+{
+"id": "8cm1ho",
+"zh": "雪場官網 ↗",
+"en": "Official resort site ↗",
+"t": "ui"
+},
+{
+"id": "4d1u46",
+"zh": "地圖上點的位置",
+"en": "Spot on the map",
+"t": "ui"
+},
+{
+"id": "10c08k7",
+"zh": "休息逛逛",
+"en": "Rest & shops",
+"t": "ui"
+},
+{
+"id": "x6ldsk",
+"zh": "公車和車站",
+"en": "Buses and stations",
+"t": "ui"
+},
+{
+"id": "1jx533v",
+"zh": "{0}・離纜車直線 {1}",
+"en": "{0} · {1} straight-line from lifts",
+"t": "ui"
+},
+{
+"id": "15lghlv",
+"zh": "地圖資料沒有標，可以看官網或問現場。",
+"en": "Nothing marked in the map data. Check the resort site or ask there.",
+"t": "ui"
+},
+{
+"id": "1atr6cx",
+"zh": "{0} 處，來自 OpenStreetMap",
+"en": "{0} places from OpenStreetMap",
+"t": "ui"
+},
+{
+"id": "difnxb",
+"zh": "看二世谷的",
+"en": "Show Niseko instead",
+"t": "ui"
+},
+{
+"id": "1wtavv7",
+"zh": "去哪滑",
+"en": "Where to ski",
+"t": "ui"
+},
+{
+"id": "ktksns",
+"zh": "行程表",
+"en": "My plan",
+"t": "ui"
+},
+{
+"id": "1cjfija",
+"zh": "找粉雪",
+"en": "Powder",
+"t": "ui"
+},
+{
+"id": "1ss85md",
+"zh": "手寫看板",
+"en": "The Board",
+"t": "ui"
+},
+{
+"id": "myclh7",
+"zh": "第一次滑雪",
+"en": "First time",
+"t": "ui"
+},
+{
+"id": "1terf73",
+"zh": "纜車・雪道",
+"en": "Lifts & runs",
+"t": "ui"
+},
+{
+"id": "8ghvmx",
+"zh": "影像",
+"en": "Cameras",
+"t": "ui"
+},
+{
+"id": "8vo86",
+"zh": "你在雪場上，先開地圖",
+"en": "You're on the slopes, so the map opens first",
+"t": "ui"
+},
+{
+"id": "omytgn",
+"zh": "返回",
+"en": "Back",
+"t": "ui"
+},
+{
+"id": "cnntm1",
+"zh": "· 沒壓雪",
+"en": "· Not groomed",
+"t": "ui"
+},
+{
 "id": "3dngtb",
 "zh": "定位過舊或誤差太大。",
 "en": "Location is out of date or too imprecise.",
@@ -6153,12 +6315,6 @@
 "id": "13rrzop",
 "zh": "{0} · 尚無核實的巡邏隊電話。",
 "en": "{0} · Patrol number unverified.",
-"t": "ui"
-},
-{
-"id": "8cm1ho",
-"zh": "雪場官網 ↗",
-"en": "Official resort site ↗",
 "t": "ui"
 },
 {
@@ -6306,51 +6462,141 @@
 "t": "ui"
 },
 {
-"id": "1wtavv7",
-"zh": "去哪滑",
-"en": "Where to ski",
-"t": "ui"
-},
-{
-"id": "ktksns",
-"zh": "行程表",
-"en": "My plan",
-"t": "ui"
-},
-{
-"id": "myclh7",
-"zh": "第一次滑雪",
-"en": "First time",
-"t": "ui"
-},
-{
-"id": "12pb1r9",
-"zh": "找平花",
-"en": "Ground tricks",
-"t": "ui"
-},
-{
-"id": "1cjfija",
-"zh": "找粉雪",
+"id": "u02eoa",
+"zh": "粉雪",
 "en": "Powder",
 "t": "ui"
 },
 {
-"id": "8ghvmx",
-"zh": "影像",
-"en": "Cameras",
+"id": "y58fq",
+"zh": "壓實的雪",
+"en": "Packed",
 "t": "ui"
 },
 {
-"id": "10c08k7",
-"zh": "休息逛逛",
-"en": "Rest & shops",
+"id": "oy2lbo",
+"zh": "偏硬的雪",
+"en": "Firm",
 "t": "ui"
 },
 {
-"id": "722hop",
-"zh": "在雪場",
-"en": "At the resort",
+"id": "mmumgj",
+"zh": "下雪！",
+"en": "Snowing!",
+"t": "ui"
+},
+{
+"id": "1a6ll5s",
+"zh": "暴風雪！",
+"en": "Blizzard!",
+"t": "ui"
+},
+{
+"id": "ywwlhn",
+"zh": "出太陽！",
+"en": "Sunny!",
+"t": "ui"
+},
+{
+"id": "8d3wdu",
+"zh": "陰天",
+"en": "Cloudy",
+"t": "ui"
+},
+{
+"id": "jho8w6",
+"zh": "下雨",
+"en": "Rain",
+"t": "ui"
+},
+{
+"id": "1gnptc3",
+"zh": "起霧",
+"en": "Fog",
+"t": "ui"
+},
+{
+"id": "1g14e30",
+"zh": "開 {0}／{1}",
+"en": "{0}/{1} open",
+"t": "ui"
+},
+{
+"id": "lxyzww",
+"zh": "{0} 開",
+"en": "opens {0}",
+"t": "ui"
+},
+{
+"id": "hyazvt",
+"zh": "官方沒寫",
+"en": "Not reported",
+"t": "ui"
+},
+{
+"id": "15by9km",
+"zh": "積雪",
+"en": "Snow depth",
+"t": "ui"
+},
+{
+"id": "upozsr",
+"zh": "氣溫",
+"en": "Temp",
+"t": "ui"
+},
+{
+"id": "1br693r",
+"zh": "風",
+"en": "Wind",
+"t": "ui"
+},
+{
+"id": "y8feb9",
+"zh": "雪質",
+"en": "Snow",
+"t": "ui"
+},
+{
+"id": "1vpa0t0",
+"zh": "沒有網路，讀不到官方回報",
+"en": "Offline, can't read the official report",
+"t": "ui"
+},
+{
+"id": "1v8an10",
+"zh": "還沒有官方回報",
+"en": "No official report yet",
+"t": "ui"
+},
+{
+"id": "1e38a6r",
+"zh": "今天還沒回報，這是 {0} 的",
+"en": "No report yet today. This one is from {0}",
+"t": "ui"
+},
+{
+"id": "ev27sh",
+"zh": "{0} 官方回報",
+"en": "Official report, {0}",
+"t": "ui"
+},
+{
+"id": "1p6yci0",
+"zh": "看地圖",
+"en": "Open the map",
+"t": "ui"
+},
+{
+"id": "7n6a75",
+"zh": "設好「我的地點」，打開 App 就先看到最近雪場的看板。數字照官方回報寫，「?」是官方沒寫。",
+"en": "Set \"My place\" and the app opens on the board of your nearest ski area. Numbers are copied from the official report; \"?\" means they left it blank.",
+"t": "ui"
+},
+{
+"id": "1d0zk60",
+"zh": "官網沒寫風速的單位。",
+"en": "The official site gives no wind unit.",
 "t": "ui"
 },
 {
@@ -6456,15 +6702,21 @@
 "t": "ui"
 },
 {
-"id": "zih4e3",
-"zh": "找纜車、雪道、地標",
-"en": "Find a lift, run or landmark",
+"id": "8vu8w",
+"zh": "找雪場、纜車、雪道、地標",
+"en": "Find a ski area, lift, run or place",
 "t": "ui"
 },
 {
 "id": "ke8d0k",
 "zh": "二世谷雪場地圖",
 "en": "Niseko ski map",
+"t": "ui"
+},
+{
+"id": "1dlr7yb",
+"zh": "有新版，點一下更新",
+"en": "New version ready. Tap to update",
 "t": "ui"
 },
 {
@@ -6892,6 +7144,12 @@
 "zh": "二世谷",
 "en": "Niseko",
 "t": "area"
+},
+{
+"id": "1din2gz",
+"zh": "二世谷四區",
+"en": "Niseko United, four areas",
+"t": "resort"
 },
 {
 "id": "1obmj06",

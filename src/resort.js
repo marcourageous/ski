@@ -6,7 +6,7 @@ const rLv=l=>l?lv(l):"",rNm=o=>(/^(zh|ja)/.test(LG.c)?o.n||o.e:o.e||o.n)||"沒�
 let localBase=null,rG0=null,cxK=null,rP=null,rS=0; // rP 還在讀的雪道圖；rS 讀的途中已經按了別的按鈕，讀完只換地圖不換卡片
 function ctxK(){if(rP||RZ)return rP||RZ.k;const m=st.me;if(HM||!m||st.pin||!recent(m.at,120000)||![m.lat,m.lon,m.acc].every(Number.isFinite)||m.acc>75||m.acc<0)return null;const n=Object.keys(NAV).map(k=>[k,hKm(m.lat,m.lon,NAV[k][1],NAV[k][2])]).sort((a,b)=>a[1]-b[1])[0];return n[1]>25||NS4.includes(n[0])?null:n[0]}
 function ctx(){const k=ctxK();if(k==cxK)return;cxK=k;localBase=(rP||RZ)&&k&&NAV[k]?k:null;if(!k)return;const c=gR().find(r=>r.k==k);if(c&&c.m<=70)return;let b=null;RGS.forEach(g=>{if(g.id!="me")g.r.forEach(r=>{if(r.k==k)for(const x in r.m)if(!b||r.m[x]<b[2])b=[g.id,x,r.m[x]]})});if(!b||c&&c.m<=b[2])return;if((rP||RZ)&&!rG0)rG0={r:st.g.r,b:st.g.b,t:st.g.t,max:st.g.max};Object.assign(st.g,{r:b[0],b:b[1],t:null,max:Math.max(st.g.max,[60,90,120,180].find(v=>v>=b[2])||180)});gSave();say(`車程改從${gB()[1]}算`)}
-function rOut(){if(RZ){RZ=null;cxK=null;localBase=null;if(rG0){Object.assign(st.g,rG0);rG0=null}$("tp").style.display=""}}
+function rOut(){if(RZ){RZ=null;if(["rr","rl","rp"].includes(st.sel?.t))st.sel=null;cxK=null;localBase=null;if(rG0){Object.assign(st.g,rG0);rG0=null}$("tp").style.display=""}}
 // Map files call skiMap(data). Route responses by resort, not request order.
 const mapWait=new Map(),mapCache=new Map();
 window.skiMap=m=>mapWait.get(m?.k)?.finish(m);
@@ -38,11 +38,27 @@ function zoomTarget(ll){
  }
  return best&&d<=(best.k=="ns"?5:3.5)?best:null
 }
+// 最遠看 hokkaido.webp；放大到一半換成地形磚 t欄-列.webp（maps_tiles.py），看得到的才讀
+const GT0=new Map(/*TILES*/[].map(k=>[k,null]));
+// 每張細部地圖都淡成圓形再疊上去，方形的邊永遠看不到。只算一次，記在圖片上
+function soft(im,b,al=1){
+ if(!im.complete||!im.naturalWidth||al<=0)return;
+ if(!im.so){const w=im.naturalWidth,h=im.naturalHeight,c=document.createElement("canvas"),g=c.getContext?.("2d");if(!g?.createRadialGradient)im.so=im;else{
+  c.width=w;c.height=h;g.drawImage(im,0,0);g.globalCompositeOperation="destination-in";g.setTransform(w/2,0,0,h/2,w/2,h/2);
+  const q=g.createRadialGradient(0,0,0,0,0,1);for(let i=0;i<=10;i++){const t=i/10;q.addColorStop(.35+.63*t,`rgba(0,0,0,${1-t*t*(3-2*t)})`)}
+  g.fillStyle=q;g.fillRect(-1,-1,2,2);im.so=c}}
+ cx.globalAlpha=Math.min(1,al);cx.drawImage(im.so,b[0],b[1],b[2]-b[0],b[3]-b[1]);cx.globalAlpha=1
+}
 function geoBackdrop(o){if(!o)return;
  if(!PMB.src){PMB.onload=draw;PMB.src="maps/hokkaido.webp"}
- if(!PMB.complete||!PMB.naturalWidth)return;
- const [x,y]=geoXY(o,[45.7,139.2]);
- cx.drawImage(PMB,x,y,6.8*o[2],4.5*o[3])
+ if(PMB.complete&&PMB.naturalWidth){const[x,y]=geoXY(o,[45.7,139.2]);cx.drawImage(PMB,x,y,6.8*o[2],4.5*o[3])}
+ const s=V.s;if(s<.0045)return;
+ const C=[[0,0],[W,0],[0,H],[W,H]].map(p=>geoAt(o,U(...p))),la=C.map(p=>p[0]),lo=C.map(p=>p[1]),lim=(v,m)=>Math.max(0,Math.min(m,Math.floor(v))),c0=lim((Math.min(...lo)-139.2)/.4,16),c1=lim((Math.max(...lo)-139.2)/.4,16),r0=lim((45.7-Math.max(...la))/.3,14),r1=lim((45.7-Math.min(...la))/.3,14),e=.6/s; // 一定要限制在 17×15 格內，換地圖的那一瞬間座標可能很離譜
+ cx.globalAlpha=Math.min(1,(s-.0045)/.0025);
+ for(let c=c0;c<=c1;c++)for(let r=r0;r<=r1;r++){const k=c+"-"+r;if(!GT0.has(k))continue;let m=GT0.get(k);
+  if(!m){m=new Image();m.onload=draw;m.onerror=()=>GT0.set(k,null);m.src="maps/t"+k+".webp";GT0.set(k,m)}
+  if(m.complete&&m.naturalWidth){const[x,y]=geoXY(o,[45.7-r*.3,139.2+c*.4]);cx.drawImage(m,x-e/2,y-e/2,.4*o[2]+e,.3*o[3]+e)}}
+ cx.globalAlpha=1
 }
 function nearPins(){
  const o=RZ?RZ.o:D.o;if(!o)return;
@@ -69,7 +85,8 @@ async function zoomLoad(k,px,py){
  cancelAnimationFrame(anim);anim=0;over=false;rTk++;rP=null;
  if(RZ)rOut();
  PM.ex=PM.in=PM.sh=0;PM.k="";st.flt="";
- rSet(m);RZ.gesture=true;rPage(1);
+ const m0=st.tab,keep=fwAsk=="place"||FWT.includes(m0)&&m0!="maps";
+ rSet(m);RZ.gesture=true;if(!keep)rPage(1);else if(m0=="wb")wbPage(k,1);else if(m0=="tick"&&TKK[k])tkCard(k);else if(m0=="coach"){st.co.k=k;coShow()}else if(m0=="cam")fwCam(k);
  anchorAt(geoXY(RZ.o,ll),req.px,req.py,s,r)
 }
 async function rOpen(k){track("resort",k);
@@ -95,7 +112,7 @@ function rPage(mn){const r=rR(RZ.k),x=rNow(),R=RZ.runs.map((o,i)=>[o,i]).filter(
  sheet(`<div data-peek><div class="hd"><div><h2>${esc(r.n)}雪道圖</h2>${powderNote({r,d:0})}${rNoBoard(RZ.k)?`<div>${RZ.lifts.length} 條纜車、${RZ.runs.length} 條雪道${""}</div>`:""}${x.gusty?`<div>${esc(x.why)}</div>`:""}</div>${X}</div>${hHtml(RZ.k,0)}${rBox(RZ.k)}</div><div>${tkLine(RZ.k)}</div><div class="acts">${gNav(r,1)}${tkBtn(r)}<a class="bt" target="_blank" rel="noopener" href="${r.u}">${gU(r)}</a><button class="bt" data-a="rx">回二世谷地圖</button></div>${r.nt?`<div class="note">${r.nt}</div>`:""}
  <h3>纜車</h3><div id="rll">${rLifts()}</div>
  <h3>${"雪道"}（${RZ.runs.length}）</h3><div class="seg">${[[0,"全部"],[1,"適合平花的坡度"]].map(([v,n])=>`<button data-a="rf" data-v="${v}" aria-pressed="${st.rf==v}">${n}</button>`).join("")}</div>${st.rf?`<p class="mut">有連續 ${FLEN} 公尺以上、${FMIN}–${FMAX}° 的路段。${GTK[r.k]?`平花玩家推薦過${esc(r.n)}。`:"沒找到平花玩家推薦這個雪場，只是坡度符合。"}</p>`:""}
- ${R.map(([o,i])=>`<button class="row" data-a="rr" data-v="${i}"><span class="ic gw">${rLv(o.l)}</span><span><b>${esc(rNm(o))}</b><span class="mut">平均 ${o.av}°・最陡 ${o.mx}°・${dtx(o.len)}${st.rf?`<br>練習段 ${dtx(o.ps[0])}，${o.ps[1]}°`:""}</span></span></button>`).join("")||"<p>沒有符合的雪道。</p>"}
+ ${foldList(R.map(([o,i])=>`<button class="row" data-a="rr" data-v="${i}"><span class="ic gw">${rLv(o.l)}</span><span><b>${esc(rNm(o))}</b><span class="mut">平均 ${o.av}°・最陡 ${o.mx}°・${dtx(o.len)}${st.rf?`<br>練習段 ${dtx(o.ps[0])}，${o.ps[1]}°`:""}</span></span></button>`),20,"rzR")||"<p>沒有符合的雪道。</p>"}
  ${rPois()}
  <p class="mut">位置和難度來自 OpenStreetMap，可能和今年的雪場不同，以現場標示為準。${of?`${of} 條雪道的坡度和長度是雪場官方數字，其他用地形算。`:"坡度和長度用地形算的，局部可能更陡。"}這裡沒有路線規劃，也看不到單條雪道有沒有開。</p>`,{mini:!!mn});tab("maps");draw()}
 const rTy=o=>`<span class="tag" style="background:${o.t=="g"?"#1f2f46":"#52657d"}">${o.t=="g"?"車廂":o.t=="c"?"吊椅":"拖牽"}</span>`,rBack='<button class="bt" data-a="rp">回雪道清單</button>';
@@ -105,10 +122,12 @@ const rMe=()=>{const m=st.me;return m&&m.lat!=null?{x:(m.lon-RZ.o[1])*RZ.o[2],y:
 function rLoc(){const m=rMe();if(!m)return;const b=RZ.b;if(m.x<b[0]||m.x>b[2]||m.y<b[1]||m.y>b[3])return say("你現在不在這個雪場範圍");V.s=Math.max(V.s,.4);fly({x:m.x,y:m.y})}
 // Resort maps are often small on a phone: a running lift must stay wide enough to see its stripes move.
 const rW=(o,s)=>Math.max(liftW(o,s),o.t=="g"?5.5:4.2);
-function rPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#d5e3e6";cx.fillRect(0,0,cv.width,cv.height);world();cx.imageSmoothingQuality="high";const b=RZ.b,b2=RZ.B,s=V.s,px=v=>v/s;if(s<.23)geoBackdrop(RZ.o);if(RZ.ib.complete&&RZ.ib.naturalWidth)cx.drawImage(RZ.ib,b2[0],b2[1],b2[2]-b2[0],b2[3]-b2[1]);if(RZ.im.complete&&RZ.im.naturalWidth)cx.drawImage(RZ.im,b[0],b[1],b[2]-b[0],b[3]-b[1]);cx.lineCap="round";cx.lineJoin="round";
+function rPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#d5e3e6";cx.fillRect(0,0,cv.width,cv.height);world();cx.imageSmoothingQuality="high";const b=RZ.b,b2=RZ.B,s=V.s,px=v=>v/s;geoBackdrop(RZ.o);soft(RZ.ib,b2,(s-.03)/.04);soft(RZ.im,b,(s-.03)/.05);cx.lineCap="round";cx.lineJoin="round";
  // 周邊：建築、道路（小路放大才畫）
  if(s>.09){cx.fillStyle="#b9a896";cx.fill(RZ.bp);cx.strokeStyle="#8d7c6b";cx.lineWidth=px(.7);cx.stroke(RZ.bp)}
- for(const[c,w,a,z]of[[2,3.2,"#ffffff",.05],[1,4.4,"#fff3c9",.018],[0,6,"#ffe08a",0]])if(s>z){cx.strokeStyle=c==2?"#a9b6c2":"#c99a3a";cx.lineWidth=px(w*(s<.05?.6:1)+1.6);cx.stroke(RZ.R[c]);cx.strokeStyle=a;cx.lineWidth=px(w*(s<.05?.6:1));cx.stroke(RZ.R[c])}
+ // 路只有周邊幾公里的資料：越靠近邊緣越淡，不會整排斷在方框上
+ const rdX=(b2[0]+b2[2])/2,rdY=(b2[1]+b2[3])/2,rdR=Math.min(b2[2]-b2[0],b2[3]-b2[1])/2,rdC=k=>{const g=cx.createRadialGradient?.(rdX,rdY,rdR*.55,rdX,rdY,rdR);if(!g?.addColorStop)return k;g.addColorStop(0,k);g.addColorStop(1,k+"00");return g};
+ for(const[c,w,a,z]of[[2,3.2,"#ffffff",.05],[1,4.4,"#fff3c9",.018],[0,6,"#ffe08a",0]])if(s>z){cx.strokeStyle=rdC(c==2?"#a9b6c2":"#c99a3a");cx.lineWidth=px(w*(s<.05?.6:1)+1.6);cx.stroke(RZ.R[c]);cx.strokeStyle=rdC(a);cx.lineWidth=px(w*(s<.05?.6:1));cx.stroke(RZ.R[c])}
  cx.strokeStyle="#ffffffd8";cx.lineWidth=Math.max(px(3.4),Math.min(30,px(9)));cx.stroke(RZ.all);const w=s<.09?1.5:s<.2?2:s<.5?2.7:3.6,col=l=>LC[l]||"#64748b";RZ.runs.forEach(o=>{if(st.rf&&!o.ps)cx.globalAlpha=.3;cx.strokeStyle=col(o.l);cx.lineWidth=px(w);cx.stroke(o.q);cx.globalAlpha=1});
  if(s>.3)RZ.runs.forEach(o=>{const n=Math.max(1,Math.floor(plen(o.p)*s/130));cx.fillStyle=col(o.l);for(let i=1;i<=n;i++){const a=along(o.p,i/(n+1)+.04),k=5.4/s,c=Math.cos(a[2]),d=Math.sin(a[2]);cx.beginPath();cx.moveTo(a[0]+c*k*1.5,a[1]+d*k*1.5);cx.lineTo(a[0]-c*k-d*k,a[1]-d*k+c*k);cx.lineTo(a[0]-c*k+d*k,a[1]-d*k-c*k);cx.fill()}});
  // Lines carry the official state: moving stripes run, solid colours wait or stand still, dashes are unknown.
@@ -134,10 +153,10 @@ function rPaint(){cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#d5e3e6";cx.fillRec
  }
  // 設施圖示和路牌：雪道和纜車名字先放，剩下的位置才給它們
  if(s>.07)RZ.po.forEach((o,i)=>{const q=S(o.x,o.y);if(!vis(q,-4)||s<.2&&!["park","wc","rail"].includes(o.t))return;const[g,c]=RPT[o.t],w=s>.2?20:17,sel=st.sel&&st.sel.t=="rp"&&st.sel.i==i;const bx=[q[0]-w/2,q[1]-w/2,q[0]+w/2,q[1]+w/2];if(!sel&&!free(...bx))return;take(...bx);cx.fillStyle=c;cx.strokeStyle=sel?"#ffc21a":"#fff";cx.lineWidth=sel?4:2;cx.beginPath();cx.roundRect(q[0]-w/2,q[1]-w/2,w,w,5);cx.fill();cx.stroke();cx.fillStyle="#fff";cx.font=`800 ${g=="WC"?9:12}px system-ui`;cx.textAlign="center";cx.textBaseline="middle";cx.fillText(g,q[0],q[1]+.5);hits.push({x:q[0],y:q[1],w:15,h:15,t:"rp",i});if((s>.45||sel)&&(o.n||o.e))pill(q[0],q[1]+w/2+9,rNm(o),{c:c,bg:"#fffffff0",f:11,hit:{t:"rp",i}})});
- let nr=0;for(const[c,n,p]of RZ.rn){if(nr>7)break;if(c&&s<.05)continue;const m=along(p,.5),q=S(m[0],m[1]);if(vis(q,-12)&&pill(q[0],q[1],n.replace("*",""),{bg:n[0]=="*"?"#2563c9":"#2f8a4f",bd:"#fff",c:"#fff",f:10.5}))nr++}
+ let nr=0;for(const[c,n,p]of RZ.rn){if(nr>7)break;if(c&&s<.05)continue;const m=along(p,.5),q=S(m[0],m[1]);if(Math.hypot(m[0]-rdX,m[1]-rdY)>rdR*.85)continue;if(vis(q,-12)&&pill(q[0],q[1],n.replace("*",""),{bg:n[0]=="*"?"#2563c9":"#2f8a4f",bd:"#fff",c:"#fff",f:10.5}))nr++}
  if(me){const q=S(me.x,me.y);cx.fillStyle="#fff";cx.beginPath();cx.arc(q[0],q[1],11.5,0,TAU);cx.fill();cx.fillStyle="#1565d8";cx.beginPath();cx.arc(q[0],q[1],8,0,TAU);cx.fill()}
  wxMapPaint(RZ.k,1);
- $("ndl").style.transform=`rotate(${V.r*180/Math.PI}deg)`;const m=[50,100,200,500,1000,2000].find(m=>m*s>46)||2000;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m>=1000?m/1000+" 公里":m+" 公尺"}
+ ndl();const m=[50,100,200,500,1000,2000].find(m=>m*s>46)||2000;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m>=1000?m/1000+" 公里":m+" 公尺"}
 // 周邊設施：[圖示字, 顏色]；資料是 OpenStreetMap，離纜車 900 公尺內
 const RPT={park:["P","#1d5fc4"],wc:["WC","#0f766e"],food:["🍴","#c2410c"],cafe:["☕","#9a5b1f"],rent:["🎿","#7c3aed"],info:["i","#0369a1"],aid:["✚","#b91c1c"],bus:["🚌","#1e6fc0"],rail:["🚉","#374151"],stay:["🛏","#7a5230"],shop:["🛍","#a21caf"],view:["👁","#4d7c0f"]},RPN=()=>({park:"停車場",wc:"廁所",food:"餐廳",cafe:"咖啡",rent:"租借",info:"詢問處",aid:"診所・醫院",bus:"公車站",rail:"車站",stay:"住宿",shop:"商店",view:"展望點"});
 const rLL=o=>[RZ.o[0]-o.y/RZ.o[3],RZ.o[1]+o.x/RZ.o[2]],rNear=o=>RZ.lifts.map(l=>[l,dist([o.x,o.y],l.p[0])]).sort((a,b)=>a[1]-b[1])[0],rPn=o=>o.n||o.e?rNm(o):RPN()[o.t];
@@ -148,5 +167,5 @@ const rPois=()=>{const L=RZ.po.map((o,i)=>[o,i]);if(!L.length)return"";const N=R
 function rTap(p){for(const h of hits.slice().reverse())if(Math.abs(p[0]-h.x)<=h.w+3&&Math.abs(p[1]-h.y)<=h.h+3)return h.t=="rr"?rRun(h.i):h.t=="rl"?rLift(h.i):h.t=="rp"?rPoi(h.i):0;const u=U(...p);let b=[15/V.s,null];RZ.lifts.forEach((o,i)=>{const d=lineD(u,o.p);if(d<b[0])b=[d,()=>rLift(i)]});RZ.runs.forEach((o,i)=>{const d=lineD(u,o.p)+2/V.s;if(d<b[0])b=[d,()=>rRun(i)]});if(b[1])b[1]();else if(st.sel)rPage()}
 function rSearch(q){const n=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/\s/g,""),k=n(q);return RZ.runs.map((o,i)=>[o,i]).filter(([o])=>n(o.n+o.e).includes(k)).slice(0,30).map(([o,i])=>`<button class="row" data-a="rr" data-v="${i}"><span class="ic gw">${rLv(o.l)}</span><span><b>${esc(rNm(o))}</b><span class="mut">${esc(rR(RZ.k).n)}・${rNum(o)}</span></span></button>`).join("")}
 // 全部雪場地圖
-function mPage(){const seen=new Set();sheet(`<div data-peek><div class="hd"><div><h2>各雪場雪道圖</h2><div>北海道 ${RM.length+1} 個雪場，每條雪道都有坡度和長度</div></div>${X}</div><div class="acts"><button class="bt p" data-a="rx">二世谷四區</button></div></div>${RGS.filter(g=>g.id!="me").map(g=>{const L=g.r.filter(r=>rHas(r.k)&&!seen.has(r.k)&&seen.add(r.k));return L.length?`<h3>${g.n}</h3><div class="lg">${L.map(r=>`<button class="bt" data-a="rz" data-v="${r.k}">${esc(r.n)}</button>`).join("")}</div>`:""}).join("")}<p class="mut">打開過的雪場會存在手機裡，沒網路也能看。</p>`,{mini:false});tab("maps");draw()}
+function mPage(){rOut();const seen=new Set();sheet(`<div data-peek><div class="hd"><div><h2>各雪場雪道圖</h2><div>北海道 ${RM.length+1} 個雪場，每條雪道都有坡度和長度</div></div>${X}</div>${fwTip()}<div class="acts">${NS4.map(z=>`<button class="bt p" data-a="nz" data-v="${z}">${RN[z]}</button>`).join("")}</div></div>${RGS.filter(g=>g.id!="me").map(g=>{const L=g.r.filter(r=>rHas(r.k)&&!seen.has(r.k)&&seen.add(r.k));return L.length?`<h3>${g.n}</h3><div class="lg">${L.map(r=>`<button class="bt" data-a="rz" data-v="${r.k}">${esc(r.n)}</button>`).join("")}</div>`:""}).join("")}<p class="mut">打開過的雪場會存在手機裡，沒網路也能看。</p>`,{mini:false});tab("maps");fwMap();draw()}
 function rAct(a,v){if(a=="rz"){rOpen(v)}else if(a=="rr")rRun(+v);else if(a=="rl")rLift(+v);else if(a=="ro")rPoi(+v);else if(a=="rv")rLive(v,1);else if(a=="rf"){st.rf=+v;rPage()}else if(a=="rp"){rPage();rFit()}else if(a=="rx"){PM.ex=0;PM.in=0;PM.sh=0;PM.k="";cancelZoomLoad();rOut();home();fit(ALL,{now:1,m:6,up:1})}}

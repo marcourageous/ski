@@ -63,7 +63,8 @@ ol{padding-left:22px;margin:8px 0}li{margin:7px 0}a.call{display:flex;justify-co
 .chips summary{background:white;cursor:pointer;font-weight:700;font-size:14px;list-style:none;box-shadow:0 2px 7px #0e233826}
 .chips summary::-webkit-details-marker{display:none}
 .chips details[open] summary{background:var(--ink);color:white}
-.chips summary.active{box-shadow:inset 0 -3px var(--blue)}
+.chips summary.active{background:var(--ink);color:#fff}.chips summary.active svg{display:none}
+.nav{flex:none;display:flex;gap:6px;overflow-x:auto;padding:0 12px 7px;scrollbar-width:none}.nav[hidden]{display:none}.nav::-webkit-scrollbar{display:none}.nav button{flex:none;min-height:40px;padding:0 13px;border-radius:20px;background:#eef3f8;font-weight:700;font-size:14px;white-space:nowrap}.nav button[aria-pressed=true]{background:#1f3f9c;color:#fff}.nav .nb{position:sticky;inset-inline-start:0;z-index:1;background:#fff;color:#0f5ea8;box-shadow:0 0 0 1.5px #c3d3e2,0 0 0 7px #fff}html.big .nav button{min-height:48px;font-size:17px}.nav:has([data-nt])~.body .tip{display:none}
 .chips summary.warn{background:#fff3d8;color:#983800;box-shadow:inset 0 -3px #c2410c}
 .chips details{min-width:0}
 .tools{position:absolute;inset-inline:0;top:calc(100% + 6px);background:white;border:1px solid #dae6f0;border-radius:18px;box-shadow:0 8px 28px #0e23382b;padding:4px 12px 12px;max-height:calc(100dvh - 190px);overflow:auto;overscroll-behavior:contain}
@@ -74,7 +75,7 @@ ol{padding-left:22px;margin:8px 0}li{margin:7px 0}a.call{display:flex;justify-co
 .tools .warn{background:#fff1de;color:#943909}
 .tools .warn[aria-pressed=true]{background:#ac4008;color:white}
 .top:has(details[open]){z-index:4}
-.top:has(details[open]) .tp{visibility:hidden}
+.top:has(details[open]) .mdr{visibility:hidden}
 .dash{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .dash time,.fix time{font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
 .dash time{font-weight:750;letter-spacing:.015em}
@@ -159,18 +160,34 @@ body:has(#journey) .side{flex-direction:row;align-items:center;gap:7px}body:has(
 #body:has(#fix) .fix{margin:6px 0}
 #body:has(#fix) .call{overflow-wrap:anywhere}
 @media(max-width:759px){.sheet:has(#fix).full{max-height:calc(100% - 74px - var(--st))}}
+/* The Board */
+.sheet:has(#wb){max-height:calc(100% - 262px - var(--st))}.mdr{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.acts a.chip{display:inline-flex;align-items:center;text-decoration:none;color:inherit}.md{display:flex;background:#fff;border-radius:19px;padding:3px;box-shadow:0 2px 7px #0e233826;pointer-events:auto}.md button{min-height:34px;padding:2px 12px;border-radius:16px;font-weight:700;font-size:13.5px;line-height:1.1;color:#4a5d72}.md button[aria-pressed=true]{background:#1f3f9c;color:#fff}html.big .md button{min-height:44px;font-size:16px}html[data-md=plan] #bRoute{display:none}@media(max-width:350px){html:not([lang^=zh]):not([lang=ja]):not([lang=ko]) .chips svg{display:none}}.tools .mdo{display:block;width:100%;min-height:44px;margin-top:8px;color:#0f5ea8;font-weight:700}#bN{transition:opacity .2s}#bN.up0{display:none}#upd{position:fixed;left:50%;transform:translateX(-50%);top:calc(var(--st) + 62px);z-index:6;background:#ffc21a;color:#10233a;font-weight:800;border-radius:22px;min-height:44px;padding:0 20px;box-shadow:0 4px 16px #0e233855;white-space:nowrap}#upd[hidden]{display:none}.fo{border-top:1px solid var(--line);margin-top:10px}.fo summary{color:#4a5d72;font-size:14px}.row+.fo,.co+.fo{border-top:0;margin-top:0}.tip{margin:4px 0 2px}.tip:before{content:"";display:inline-block;width:9px;height:9px;border:2px solid #1565d8;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}@media(max-width:759px){body:has(#wb) .side,body:has(#wb) .scale,body:has(#wb) .tp{visibility:hidden}}
+.wbz{display:flex;gap:5px;min-width:0;flex:1;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 22px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 22px),#0000);padding-inline-end:18px}.wbz::-webkit-scrollbar{display:none}[dir=rtl] .wbz{-webkit-mask:none;mask:none}.wbz button{flex:none;white-space:nowrap;min-height:38px;padding:3px 7px;border-radius:10px;background:#eef3f8;font-weight:700;font-size:13px}.wbz button[aria-pressed=true]{background:#1f3f9c;color:#fff}
+#wb{container-type:inline-size;margin-top:8px;font-family:Hand0,Hand1,Hand2,system-ui,sans-serif;font-weight:400;color:#17181c}
+.wbf{background:linear-gradient(135deg,#d9dbdf,#9fa3aa 45%,#cfd2d7);padding:8px;border-radius:5px;box-shadow:0 2px 9px #0004}
+.wbd{position:relative;background:linear-gradient(155deg,#fdfdfb,#f0f1ef 60%,#f8f8f5);padding:8px 5px 9px;overflow:hidden}.wbd:before{content:"";position:absolute;left:8%;top:-30px;width:34%;height:80px;background:#fff;filter:blur(14px);transform:rotate(-14deg)}
+.wbh{position:relative;display:flex;align-items:center;gap:6px;min-height:74px;padding:0 5px}.wbh .dt{font-size:min(25px,7.6cqi);line-height:1.05;transform:rotate(-1.5deg)}.wbh .dt small{font-size:16px;white-space:nowrap}.wbh .sk{color:#1f3f9c;font-size:16px;margin-top:4px;transform:rotate(1.5deg)}.wbh .sm{width:56px;flex:none}
+.wbh .lf{margin-inline-start:auto;text-align:center;line-height:1.05;transform:rotate(1deg)}.wbh .lf small{display:block;color:#1f3f9c;font-size:16px;margin-top:5px;white-space:nowrap}
+.wbg{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1.05fr) minmax(0,.88fr) minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:62px;grid-auto-rows:84px;margin-top:4px}
+.wbg .c{min-width:0;padding:6px 4px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.05;overflow:hidden;word-break:keep-all}.wbg .c small{font-size:11.5px;line-height:1}.wbg .ar{color:#1f3f9c;transform:rotate(-5deg)}
+.wbg .n{display:block;color:#1f3f9c;font-size:min(25px,7.4cqi);line-height:1}.wbg .n.q{color:#8b9099}.wbg .k{font-size:13px;line-height:1;margin-top:4px}.wbd.old .n,.wbd.old .k{opacity:.5}.wbg svg{margin-top:4px;flex:none;max-width:100%}
+.wbd svg{overflow:visible}.wbd svg *{fill:none;stroke:#1f3f9c;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}.wbd.old svg{opacity:.5}
+.tp1{background:#141416;box-shadow:0 1px 1px #0006;z-index:1;pointer-events:none}.tp1.v{width:7px;margin-inline-start:-3.5px;margin-block:-2px}.tp1.h{height:7px;margin-top:-3.5px}
+html:not([lang^=zh]):not([lang=ja]) #wb .wbg .c>span:not(.n,.k),html:not([lang^=zh]):not([lang=ja]) #wb .dt,html:not([lang^=zh]):not([lang=ja]) #wb .lf{-webkit-text-stroke:.4px currentColor}
+.wbd .rd{text-align:end;font-size:13px;color:#4a4f57;margin:7px 5px 0}.wbt{height:12px;background:linear-gradient(#c4c7cc,#8e9299);margin-top:8px;border-radius:2px;position:relative}.wbt i{position:absolute;height:8px;top:-3px;border-radius:4px;left:9%;width:52px;background:#7d95c7}.wbt i+i{left:42%;width:66px;background:#1f3f9c}.wbt i+i+i{left:72%;background:linear-gradient(90deg,#17181c 28%,#f4f4f4 28%)}
+html.big .wbz button{min-height:46px;font-size:16px}html.big .wbg{grid-auto-rows:92px}html.big .wbd .rd{font-size:16px}
 </style></head><body>
 <canvas id="map" aria-label="二世谷四個雪場地圖"></canvas><canvas id="fx" aria-hidden="true"></canvas>
-<div class="top"><div class="sb"><input id="q" type="search" placeholder="找纜車、雪道、地標" autocomplete="off" aria-label="搜尋"><button class="go" id="bRoute">路線</button></div>
-<div class="chips" id="chips"></div><button class="tp" id="tp"></button></div>
+<div class="top"><div class="sb"><input id="q" type="search" placeholder="找雪場、纜車、雪道、地標" autocomplete="off" aria-label="搜尋"><button class="go" id="bRoute">路線</button></div>
+<div class="chips" id="chips"></div><div class="mdr"><div class="md" id="md" role="group"></div><button class="tp" id="tp"></button></div></div>
 <div class="scale" id="scale"><b></b></div>
 <button class="lost" id="bLost">求助 SOS</button>
 <div class="side"><button class="rb" id="bLang" aria-label="語言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.6 6 3.6 9S15 18 12 21c-3-3-3.6-6-3.6-9S9 6 12 3Z"/></svg></button><button class="rb" id="bN" aria-label="轉回正北"><svg viewBox="0 0 28 28" id="ndl"><path d="M14 2L19 14H9Z" fill="#d9292f"/><path d="M14 26L9 14H19Z" fill="#9fb0c0"/><text x="14" y="12.6" font-size="7" font-weight="800" fill="#fff" text-anchor="middle">N</text></svg></button>
 <button class="rb" id="bAll" aria-label="回到全圖"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 <button class="rb gps" id="bGps" aria-label="我在哪裡"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 1.8v3.4M12 18.8v3.4M1.8 12h3.4M18.8 12h3.4"/></svg></button></div>
 <div class="cross" id="cross"><svg viewBox="0 0 46 46" fill="none" stroke="#c81e25" stroke-width="3.5"><circle cx="23" cy="23" r="13"/><path d="M23 2v14M23 30v14M2 23h14M30 23h14"/></svg></div>
-<section class="sheet" id="sheet" aria-live="polite"><button class="grab" id="grab" aria-label="展開或收合"><i></i></button><div class="body" id="body"></div></section>
-<div id="shot" role="dialog" aria-label=""></div><div class="hint" id="hint" role="status"></div>
+<section class="sheet" id="sheet" aria-live="polite"><button class="grab" id="grab" aria-label="展開或收合"><i></i></button><div class="nav" id="nav" hidden></div><div class="body" id="body"></div></section>
+<div id="shot" role="dialog" aria-label=""></div><div class="hint" id="hint" role="status"></div><button id="upd" hidden></button>
 <script>(()=>{const N=/*LANGS*/{"zh-Hant":"繁體中文"};let c="";try{c=localStorage.getItem("nskLang")||""}catch(e){}if(!N[c]){c="en";for(const x of navigator.languages||[navigator.language||""]){const l=x.toLowerCase(),k=/^zh/.test(l)?/tw|hk|mo|hant/.test(l)?"zh-Hant":"zh-Hans":l.split("-")[0].replace(/^in$/,"id");if(N[k]){c=k;break}}}window.__LG={c,N,d:null};document.documentElement.lang=c;window.skiLang=d=>{__LG.d=d};if(c!="zh-Hant")document.write('<script src="lang/'+c+'.js?v=/*LV*/"><\/script>')})()</script>
 <script>
 const LG=window.__LG||{c:"zh-Hant",N:{},d:null};let lgBad=0;if(LG.c!="zh-Hant"&&!LG.d){lgBad=1;try{const n=+sessionStorage.nskL||0;if(n<2&&navigator.onLine!==false){sessionStorage.nskL=n+1;setTimeout(()=>location.reload(),600)}}catch(e){}}else try{sessionStorage.removeItem("nskL")}catch(e){} // 語言檔讀不到：重試兩次，再不行就直說
@@ -242,7 +259,7 @@ let mid0=[200,300];
 function size(){dpr=Math.min(devicePixelRatio||1,2.5);W=innerWidth;H=innerHeight;const w=Math.round(W*dpr),h=Math.round(H*dpr);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h;fxLayer.width=w;fxLayer.height=h}mid0=mid();paint()}
 function boundsOf(ps){let a=1e9,b=1e9,c=-1e9,d=-1e9;ps.forEach(p=>{a=Math.min(a,p[0]);b=Math.min(b,p[1]);c=Math.max(c,p[0]);d=Math.max(d,p[1])});return[a,b,c,d]}
 const ALL=boundsOf([].concat(...D.lifts.map(l=>l.p),...D.runs.map(r=>r.p),D.poi.map(p=>[p.x,p.y])));
-function fit(b,o={}){if(!o.rz)rOut();const p=pad();if(o.up&&W<760)p.b+=72;const m=o.m??16,w=Math.max(80,W-p.l-p.r-m*2),h=Math.max(80,H-p.t-p.b-m*2),r=o.r??V.r,c=Math.abs(Math.cos(r)),n=Math.abs(Math.sin(r)),bw=b[2]-b[0]||1,bh=b[3]-b[1]||1;
+function fit(b,o={}){if(!o.rz)rOut();navBar();if(PM.in&&!pmOn())pmLeave();const p=pad();if(o.up&&W<760)p.b+=72;const m=o.m??16,w=Math.max(80,W-p.l-p.r-m*2),h=Math.max(80,H-p.t-p.b-m*2),r=o.r??V.r,c=Math.abs(Math.cos(r)),n=Math.abs(Math.sin(r)),bw=b[2]-b[0]||1,bh=b[3]-b[1]||1;
  fly({x:(b[0]+b[2])/2,y:(b[1]+b[3])/2,up:o.up&&W<760?36:0,s:Math.min(w/(bw*c+bh*n),h/(bw*n+bh*c),o.max||1.1),r},o.now)}
 function fly(t,now){cancelZoomLoad();over=!!t.up;cancelAnimationFrame(anim);upo=t.up||0;delete t.up;const m1=mid();if(now||matchMedia("(prefers-reduced-motion:reduce)").matches){V={...V,...t};mid0=m1;return draw()}
  const a={...V},m=mid0.slice(),t0=performance.now();let dr=(t.r??a.r)-a.r;dr=Math.atan2(Math.sin(dr),Math.cos(dr));
@@ -299,16 +316,16 @@ function paint(){
  if(!W)return;
  fxJobs=[];fxLabels=[];
  paintBase();
- if(!pmOn()&&!st.route&&!st.mark&&!st.flt)nearPins();
+ if(!pmOn()&&!st.route&&!st.mark)nearPins();
  fxFrame(performance.now());
  fxStart()
 }
 function paintBase(){if(RZ)return rPaint();if(pmOn())return pmPaint();pmLeave();cx.setTransform(1,0,0,1,0,0);cx.fillStyle="#e9f1f9";cx.fillRect(0,0,cv.width,cv.height);world();cx.imageSmoothingQuality="high";
- if(V.s<.16)geoBackdrop(D.o);
- if(terr.complete&&terr.naturalWidth)cx.drawImage(terr,D.b[0],D.b[1],D.b[2]-D.b[0],D.b[3]-D.b[1]);
+ geoBackdrop(D.o);soft(terr,D.b);
  const s=V.s,px=v=>v/s,dim=!!st.route;cx.lineCap="round";cx.lineJoin="round";
  // roads
- cx.save();cx.beginPath();cx.rect(D.b[0]+250,D.b[1]+250,D.b[2]-D.b[0]-500,D.b[3]-D.b[1]-500);cx.clip();
+ cx.save();cx.globalAlpha=Math.max(0,Math.min(1,(s-.045)/.035)); // 縮小時路淡掉，不會斷在方框邊
+cx.beginPath();cx.rect(D.b[0]+250,D.b[1]+250,D.b[2]-D.b[0]-500,D.b[3]-D.b[1]-500);cx.clip();
  if(s>.18){cx.strokeStyle="#aab7c4";cx.lineWidth=px(Math.min(9,2+s*5));cx.stroke(RDP[1]);cx.strokeStyle="#fff";cx.lineWidth=px(Math.min(7,1+s*4));cx.stroke(RDP[1]);if(s>.5){cx.strokeStyle="#c3cdd7";cx.lineWidth=px(1.5+s*2);cx.stroke(RDP[0])}}
  cx.strokeStyle="#8896a5";cx.lineWidth=px(Math.min(12,2.2+s*7));cx.stroke(RDP[2]);cx.strokeStyle="#fdfdfd";cx.lineWidth=px(Math.min(9.5,1.1+s*5.6));cx.stroke(RDP[2]);
  if(s>.3){cx.fillStyle="#b9c4d0";cx.fill(BLP);cx.strokeStyle="#8d9aa8";cx.lineWidth=px(.7);cx.stroke(BLP)}
@@ -330,7 +347,7 @@ function paintBase(){if(RZ)return rPaint();if(pmOn())return pmPaint();pmLeave();
  if(st.sel&&st.sel.t!="poi"&&!st.route){const q=st.sel.t=="lift"?[D.lifts[st.sel.i].q]:st.sel.g.s.map(i=>D.runs[i].q);q.forEach(a=>{cx.strokeStyle="#ffc21a";cx.lineWidth=px(11);cx.globalAlpha=.75;cx.stroke(a);cx.globalAlpha=1;cx.strokeStyle=st.sel.t=="lift"?(D.lifts[st.sel.i].t=="g"?"#6d3f9c":"#ea6a1a"):LC[st.sel.g.l];cx.lineWidth=px(4.5);cx.stroke(a)})}
  if(st.route)paintRoute(px);if(st.ftp){const q=path(st.ftp);cx.strokeStyle="#0e2338";cx.lineWidth=px(14);cx.stroke(q);cx.strokeStyle="#ffd21f";cx.lineWidth=px(10);cx.stroke(q)}
  cx.setTransform(dpr,0,0,dpr,0,0);overlay();wxMapPaint("ns",0);
- $("ndl").style.transform=`rotate(${V.r*180/Math.PI}deg)`;const m=[50,100,200,500,1000,2000].find(m=>m*s>46)||2000;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m>=1000?m/1000+" 公里":m+" 公尺"}
+ ndl();const m=[50,100,200,500,1000,2000].find(m=>m*s>46)||2000;$("scale").style.width=m*s+"px";$("scale").firstChild.textContent=m>=1000?m/1000+" 公里":m+" 公尺"}
 function arrows(dim){if(dim)return;for(const r of D.runs){if(!r.n)continue;const L=plen(r.p),n=Math.max(1,Math.floor(L*V.s/130));cx.fillStyle=LC[r.l];for(let i=1;i<=n;i++){const a=along(r.p,i/(n+1)+.04),k=5.4/V.s;const q=S(a[0],a[1]);if(q[0]<-20||q[1]<-20||q[0]>W+20||q[1]>H+20)continue;cx.beginPath();const c=Math.cos(a[2]),d=Math.sin(a[2]);cx.moveTo(a[0]+c*k*1.5,a[1]+d*k*1.5);cx.lineTo(a[0]-c*k-d*k,a[1]-d*k+c*k);cx.lineTo(a[0]-c*k+d*k,a[1]-d*k-c*k);cx.fill()}}}
 const KC={walk:"#e08600",lift:"#6d3f9c",ski:"#0b6df0",bus:"#0d7d78"};
 function paintRoute(px){for(const g of st.route.legs){const q=path(g.p);cx.strokeStyle="#fff";cx.lineWidth=px(12);cx.stroke(q);cx.strokeStyle=g.k=="lift"&&D.lifts[g.i].t!="g"?"#ea6a1a":KC[g.k];cx.lineWidth=px(6.5);if(g.k=="walk")cx.setLineDash([px(1),px(9)]);cx.stroke(q);cx.setLineDash([])}}
@@ -343,7 +360,7 @@ function pill(x,y,t,o={}){const f=o.f||13;cx.font=`${o.w||700} ${f}px -apple-sys
  if(o.bg){cx.fillStyle=o.bg;cx.fill();if(o.bd){cx.strokeStyle=o.bd;cx.lineWidth=1.6;cx.stroke()}}cx.fillStyle=o.c||"#fff";cx.textBaseline="middle";cx.textAlign="left";const tx=-w/2+(o.dot?16:7);
  if(!o.bg){cx.strokeStyle="#fff";cx.lineWidth=4;cx.strokeText(t,tx,.8)}cx.fillText(t,tx,.8);
  if(o.dot){cx.fillStyle=LM[o.dot];cx.translate(-w/2+8.5,0);cx.beginPath();if(o.dot==1)cx.arc(0,0,4.6,0,TAU);else if(o.dot==2)cx.rect(-4,-4,8,8);else{cx.rotate(Math.PI/4);cx.rect(-3.8,-3.8,7.6,7.6)}cx.fill()}cx.restore();
- if(pmOn())fxLabels.push([x-bw-1,y-bh-1,2*bw+2,2*bh+2]);
+ fxLabels.push([x-bw-1,y-bh-1,2*bw+2,2*bh+2]);
  if(o.hit)hits.push({x,y,w:bw,h:bh,...o.hit});return true}
 function overlay(){const liftAreas=jToday();boxes=[];hits=[];const s=V.s,rt=st.route;$("sheet");
  // GPS / pin first: never hidden
@@ -351,7 +368,7 @@ function overlay(){const liftAreas=jToday();boxes=[];hits=[];const s=V.s,rt=st.r
  if(rt){[[rt.legs[0].p[0],"起",rt.an],[rt.legs.at(-1).p.at(-1),"到",rt.bn]].forEach(([p,t,n])=>{const q=S(p[0],p[1]);cx.fillStyle=t=="起"?"#137a3b":"#c81e25";cx.strokeStyle="#fff";cx.lineWidth=3;cx.beginPath();cx.arc(q[0],q[1],13,0,TAU);cx.fill();cx.stroke();cx.fillStyle="#fff";cx.font="800 13px system-ui";cx.textAlign="center";cx.textBaseline="middle";cx.fillText(t,q[0],q[1]+.5);take(q[0]-14,q[1]-14,q[0]+14,q[1]+14)});
   rt.legs.forEach(g=>{if(g.k=="walk"&&g.min<3)return;const a=along(g.p,.5),q=S(a[0],a[1]);if(!vis(q,0))return;const t=(g.k=="lift"?D.lifts[g.i].n:g.k=="ski"?g.n:g.k=="bus"?"接駁車":"步行")+" "+Math.max(1,Math.round(g.min))+"分";pill(q[0],q[1],t,{bg:g.k=="lift"?(D.lifts[g.i].t=="g"?"#6d3f9c":"#c9540b"):KC[g.k]=="#e08600"?"#a86200":KC[g.k],f:12.5,bd:"#fff",hit:{t:"none"}})})}
  // resort names when zoomed out
- if(s<.115&&!rt)[["H",42.8590,140.7090],["Z",42.8905,140.6860],["V",42.8432,140.6660],["A",42.8462,140.6440]].forEach(([k,la,lo])=>{const p=toXY(la,lo);let q=S(p[0],p[1]);cx.font="800 15px system-ui";q[0]=Math.max(48,Math.min(W-(W<760?90:48),q[0]));for(const[x,y]of[[0,0],[-14,0],[14,0],[0,-26],[0,26]])if(pill(q[0]+x,q[1]+y,RN[k],{bg:RC[k],f:15,w:800,bd:"#fff",hit:{t:"resort",k}}))break});
+ if(s<.115&&!rt)[["H",42.8590,140.7090],["Z",42.8905,140.6860],["V",42.8432,140.6660],["A",42.8462,140.6440]].forEach(([k,la,lo])=>{const on=st.tab=="wb"&&WB.k==k,p=toXY(la,lo);let q=S(p[0],p[1]);cx.font="800 15px system-ui";q[0]=Math.max(48,Math.min(W-(W<760?90:48),q[0]));for(const[x,y]of[[0,0],[-14,0],[14,0],[0,-26],[0,26]])if(pill(q[0]+x,q[1]+y,RN[k],{bg:on?"#ffc21a":RC[k],c:on?"#10233a":"#fff",f:15,w:800,bd:"#fff",hit:{t:"resort",k}}))break});camPins();
  // POIs
  const f=st.flt,zs=s<.09?(f?31:25):s<.16?34:s<.35?42:s<.8?54:70;
  const match=p=>f=="wc"?p.f.includes("wc"):f=="rest"?p.f.some(x=>["onsen","cafe","kids","shop"].includes(x)):f=="bus"?p.f.includes("bus"):false;
@@ -379,7 +396,7 @@ function overlay(){const liftAreas=jToday();boxes=[];hits=[];const s=V.s,rt=st.r
  for(const[m,c]of[[st.me,"#1565d8"],[st.pin,"#c81e25"]])if(m){const q=S(m.x,m.y);if(m.hd!=null){cx.save();cx.translate(q[0],q[1]);cx.rotate(m.hd*Math.PI/180+V.r);cx.fillStyle=c;cx.beginPath();cx.moveTo(0,-23);cx.lineTo(8,-10);cx.lineTo(-8,-10);cx.fill();cx.restore()}cx.fillStyle="#fff";cx.beginPath();cx.arc(q[0],q[1],11.5,0,TAU);cx.fill();cx.fillStyle=c;cx.beginPath();cx.arc(q[0],q[1],8,0,TAU);cx.fill()}}
 /* ---------- gestures ---------- */
 const P=new Map();let lpT=0,dz=null,g0=null,moved=0,tapT=0,tapP=null,two=null,vel=[0,0],lt=0,tapTimer=0;
-cv.addEventListener("pointerdown",e=>{over=false;try{cv.setPointerCapture(e.pointerId)}catch(z){}cancelAnimationFrame(anim);P.set(e.pointerId,[e.clientX,e.clientY]);clearTimeout(lpT);if(P.size==1){moved=0;vel=[0,0];lt=e.timeStamp;const p=[e.clientX,e.clientY];dz=e.timeStamp-tapT<300&&tapP&&dist(p,tapP)<34?{p,on:false}:null;if(dz)clearTimeout(tapTimer);else if(!st.mark&&!RZ&&!pmOn())lpT=setTimeout(()=>{if(P.size==1&&moved<8){moved=999;const u=U(...p);st.pin={x:u[0],y:u[1]};navigator.vibrate&&navigator.vibrate(30);whereCard(st.pin);draw()}},600)}else dz=null;if(P.size==2){two={t:e.timeStamp,mv:0,rot:0,on:false};g0=pinch()}document.activeElement.blur&&document.activeElement.blur()});
+cv.addEventListener("pointerdown",e=>{over=false;NV.p=null;try{cv.setPointerCapture(e.pointerId)}catch(z){}cancelAnimationFrame(anim);P.set(e.pointerId,[e.clientX,e.clientY]);clearTimeout(lpT);if(P.size==1){moved=0;vel=[0,0];lt=e.timeStamp;const p=[e.clientX,e.clientY];dz=e.timeStamp-tapT<300&&tapP&&dist(p,tapP)<34?{p,on:false}:null;if(dz)clearTimeout(tapTimer);else if(!st.mark&&!RZ&&!pmOn())lpT=setTimeout(()=>{if(P.size==1&&moved<8){moved=999;const u=U(...p);st.pin={x:u[0],y:u[1]};navigator.vibrate&&navigator.vibrate(30);navGo("tap");whereCard(st.pin);draw()}},600)}else dz=null;if(P.size==2){two={t:e.timeStamp,mv:0,rot:0,on:false};g0=pinch()}document.activeElement.blur&&document.activeElement.blur()});
 const pinch=()=>{const[a,b]=[...P.values()];return{x:(a[0]+b[0])/2,y:(a[1]+b[1])/2,d:dist(a,b),a:Math.atan2(b[1]-a[1],b[0]-a[0])}};
 cv.addEventListener("pointermove",e=>{const o=P.get(e.pointerId);if(!o)return;const n=[e.clientX,e.clientY];P.set(e.pointerId,n);if(P.size==1){const dx=n[0]-o[0],dy=n[1]-o[1];moved+=Math.hypot(dx,dy);if(moved<6||moved>=999&&!dz&&!vel[0]&&!vel[1])return;clearTimeout(lpT);if(dz){dz.on=true;zoomAt(dz.p[0],dz.p[1],Math.exp(dy*.011),0,true);return}const dt=Math.max(1,e.timeStamp-lt);lt=e.timeStamp;vel=[vel[0]*.6+dx/dt*.4,vel[1]*.6+dy/dt*.4];pan(dx,dy)}
  else if(P.size==2){const q=pinch();let da=q.a-g0.a;da=Math.atan2(Math.sin(da),Math.cos(da));two.rot+=da;two.mv+=Math.abs(q.d-g0.d)+dist([q.x,q.y],[g0.x,g0.y]);if(!two.on&&Math.abs(two.rot)>.16)two.on=true;pan(q.x-g0.x,q.y-g0.y);zoomAt(q.x,q.y,q.d/(g0.d||1),two.on?da:0,true);g0=q;moved=99}});
@@ -395,7 +412,7 @@ cv.addEventListener("wheel",e=>{e.preventDefault();if(e.shiftKey)zoomAt(e.client
 ["gesturestart","gesturechange"].forEach(n=>document.addEventListener(n,e=>e.preventDefault()));document.addEventListener("dblclick",e=>e.preventDefault());
 function segD(p,a,b){const x=b[0]-a[0],y=b[1]-a[1],t=Math.max(0,Math.min(1,((p[0]-a[0])*x+(p[1]-a[1])*y)/(x*x+y*y||1)));return dist(p,[a[0]+x*t,a[1]+y*t])}
 const lineD=(p,l)=>{let m=1e9;for(let i=1;i<l.length;i++)m=Math.min(m,segD(p,l[i-1],l[i]));return m};
-function tap(p){if(st.mark)return;
+function tap(p){if(st.mark)return;navGo("tap");if(follow(p))return;
  const near=hits.find(h=>h.t=="near"&&Math.abs(h.x-p[0])<=h.w+3&&Math.abs(h.y-p[1])<=h.h+3);
  if(near){if(near.k=="ns")return rAct("rx");return rOpen(near.k)}
  if(RZ)return rTap(p);if(pmOn())return pmTap(p);for(const h of hits.slice().reverse())if(Math.abs(p[0]-h.x)<=h.w+3&&Math.abs(p[1]-h.y)<=h.h+3){if(h.t=="none")return;return pick(h)}
@@ -407,7 +424,7 @@ function pick(h){st.ftp=null;st.fd=0;if(h.t=="resort"){const q=[].concat(...D.li
 const stamp=t=>new Date(t+324e5).toISOString().slice(0,16).replace("T"," ")+" JST";
 function boardPaint(){
  if(pmOn()&&PM.R.length)pmExEval();
- updateHome();
+ updateHome();wbPaint();
  const card=$("liftNow");
  if(card&&st.sel?.t==="lift")card.innerHTML=liftState(D.lifts[st.sel.i],st.sel.i);
  if($("journey")&&document.activeElement?.id!=="jorigin"){
@@ -437,11 +454,14 @@ function updateHome(){
 }
 const tab=k=>{if(k)st.flt="";if(st.tab!=k||k){st.tab=k;chips()}};
 const dot=h=>/^(zh|ja)/.test(LG.c)?h:h.replace(/([^\u3040-\u30ff\u3400-\u9fff。])。/g,"$1. "); // 拼句子的句號，非中日文換成半形
-let mini=false;function sheet(h,o={}){if(!o.sos)rescue=null;st.sos=!!o.sos;h=dot(h);tab("");$("body").innerHTML=h;$("body").scrollTop=0;$("sheet").classList.remove("full");setMini(!!o.mini)}
+// 說明和很長的清單收成一行，點了才展開。重畫同一頁時記得哪幾個是開的
+const foldOpen=op=>{const L=[...$("body").querySelectorAll?.("details.fo")||[]];if(!op)return L.filter(e=>e.open).map(e=>e.dataset.k);for(const e of L)if(op.includes(e.dataset.k))e.open=true};
+const foldList=(L,n,k)=>L.length<n+3?L.join(""):L.slice(0,n).join("")+`<details class="fo" data-k="${k}"><summary>${`其他 ${L.length-n} 個`}</summary>${L.slice(n).join("")}</details>`;
+let mini=false;function sheet(h,o={}){navKeep();if(!o.sos)rescue=null;fwAsk=NZ="";st.sos=!!o.sos;h=dot(h);tab("");const op=foldOpen();$("body").innerHTML=h;foldOpen(op);$("body").scrollTop=0;$("sheet").classList.remove("full");setMini(!!o.mini)}
 function setMini(m){mini=m;const sh=$("sheet"),k=$("body").querySelector("[data-peek]"),ph=(k?k.offsetTop+k.offsetHeight:90)+12,wide=innerWidth>=760;shv=m&&!wide?Math.min(ph,sh.offsetHeight):sh.offsetHeight;sh.style.transform=m&&!wide?`translateY(${sh.offsetHeight-shv}px)`:"";document.documentElement.style.setProperty("--sh",Math.min(shv,innerHeight*.78)+"px");if(!anim)mid0=mid()}
 let gy=null;$("grab").addEventListener("pointerdown",e=>gy=e.clientY);$("grab").addEventListener("click",()=>{const c=$("sheet").classList;if(mini){setMini(false)}else if(!c.contains("full")&&$("body").scrollHeight>$("body").clientHeight+4&&innerWidth<760){c.add("full");setMini(false)}else{c.remove("full");setMini(true)}draw()});
 const X='<button class="x" data-a="close" aria-label="關閉">×</button>',lv=l=>`<span class="lv l${l}"><i></i>${LT[l]}</span>`,tg=(r)=>`<span class="tag" style="background:${RC[r]}">${RN[r]}</span>`;
-function focus(x,y,s=.42){rOut();fly({x,y,s:Math.max(V.s,s)})}
+function focus(x,y,s=.42){rOut();if(PM.in&&!pmOn())pmLeave();fly({x,y,s:Math.max(V.s,s)})}
 let BIG=false;
 const bigNote=()=>`<h3>看不清楚、戴手套不好點</h3><p class="mut">打開大字模式，字和按鈕會變大，戴手套比較好按。設定只存在這支手機。</p><div class="acts"><button class="bt" data-a="big" aria-pressed="${BIG}">${BIG?"大字模式：已開":"大字模式：已關"}</button></div>`;
 function bigAct(){BIG=!BIG;document.documentElement.classList.toggle("big",BIG);try{BIG?localStorage.setItem("nskBig","1"):localStorage.removeItem("nskBig")}catch(e){}say(BIG?"已開大字模式":"已關大字模式");home();size()}
@@ -453,11 +473,12 @@ function newbie(){st.flt="";st.route=null;st.sel=null;sheet(`<div data-peek><div
 <div class="acts"><button class="bt p" data-a="nb" data-v="rest">看休息、泡湯的地方</button><button class="bt" data-a="nb" data-v="wc">找廁所</button></div>
 <h3>安全三件事</h3><ol><li>停下來靠雪道邊，不要停在中間或轉彎看不到的地方。</li><li>不要鑽繩子、不要進樹林，回程請確認開放雪道及指標。</li><li>迷路或受傷，按紅色「求助 SOS」，照步驟做。</li></ol>`,{mini:false});tab("new");draw()}
 function nbAct(v){if(v=="coach")return coShow();if(v=="tick")return tkShow();return openPoiFilter(v)}
-function home(){if(RZ){if(st.sel){rPage();return rFit()}return rPage()}st.pws=null;st.route=null;st.sel=null;st.ftp=null;st.fd=0;sheet(`<section data-peek><div class="dash"><time id="japanClock">${stamp(Date.now())}</time><a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態<span aria-hidden="true">↗</span></a></div><div id="ll">${statusSummary()}</div></section>
- <p style="margin-top:16px"><b style="font-size:16px">點纜車、雪道或小房子看介紹</b></p>
-<h3>單手操作</h3><p class="mut">長按地圖：標「我在這裡」。點兩下、第二下按住上下拖：放大縮小。點兩下：放大。兩指：縮放和轉動。</p><h3>怎麼看</h3><div class="legend">${["OPERATING","OPERATION_SLOWED","STANDBY","OPERATION_TEMPORARILY_SUSPENDED","SUSPENDED"].map(k=>`<i class="lz ${k}"></i><span>${k=="SUSPENDED"?"停駛":LST[k]}</span>`).join("")}<i style="background:#e4650f;height:7px"></i><span>粗線：車廂纜車</span><i style="background:#e4650f;height:4px"></i><span>細線：吊椅</span><i style="background:${LC[1]}"></i><span>淺藍 ${lv(1)}（官方綠線）</span><i style="background:${LC[2]}"></i><span>藍 ${lv(2)}（官方紅線）</span><i style="background:${LC[3]}"></i><span>深藍 ${lv(3)}（官方黑線）</span><i style="background:#d9292f44;height:14px"></i><span>紅色塊：禁區，不要進去（範圍約略）</span></div>
-<p class="mut">雪道名後面的數字是平均坡度和長度，點雪道看最陡幾度。</p><h3>出門前</h3><div class="note">風大時上層纜車常停。地圖有網路時會自動讀官方狀態，停駛的纜車會變灰，路線會避開。想自己確認可看 <a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態</a>。<span class="shortcut">${"更多功能"} → ${"上層停駛"}</span></div>
-${bigNote()}${phNote()}<h3>資料來源</h3><p class="mut">纜車、雪道、道路位置：© OpenStreetMap 貢獻者（ODbL）。雪道名稱、難度、設施：Niseko United 2026-27 官方雪道圖。接駁車：官方 2026-11-28 修訂時刻表。纜車時間：官網 12/25 公告（標「約」的沒有公布）。地形：AWS Terrain Tiles。氣溫：Open-Meteo。影像：各雪場官方 YouTube 直播。樹木和小房子是示意。山上一律以現場標誌和巡邏隊指示為準。</p><p class="mut"><a href="https://github.com/marcourageous/ski" target="_blank" rel="noopener">GitHub · AGPL-3.0</a></p>`,{mini:true});draw()}
+function home(){PM.ex=0;if(RZ){if(st.sel){rPage();return rFit()}return rPage()}NV.s=[];NV.p=null;navZ="";st.pws=null;st.route=null;st.sel=null;st.ftp=null;st.fd=0;sheet(`<section data-peek><div class="dash"><time id="japanClock">${stamp(Date.now())}</time><a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態<span aria-hidden="true">↗</span></a></div><div id="ll">${statusSummary()}</div></section>
+ <div class="acts">${MD=="plan"?hBtn():""}<a class="chip" href="${/^zh/.test(LG.c)?"guide.html":"guide-en.html"}" target="_blank" rel="noopener">${"使用說明"}</a></div>
+ <p><b style="font-size:16px">點纜車、雪道或小房子看介紹</b></p>
+<details class="fo" data-k="how"><summary>${"怎麼看"}</summary><h3>單手操作</h3><p class="mut">長按地圖：標「我在這裡」。點兩下、第二下按住上下拖：放大縮小。點兩下：放大。兩指：縮放和轉動。</p><h3>怎麼看</h3><div class="legend">${["OPERATING","OPERATION_SLOWED","STANDBY","OPERATION_TEMPORARILY_SUSPENDED","SUSPENDED"].map(k=>`<i class="lz ${k}"></i><span>${k=="SUSPENDED"?"停駛":LST[k]}</span>`).join("")}<i style="background:#e4650f;height:7px"></i><span>粗線：車廂纜車</span><i style="background:#e4650f;height:4px"></i><span>細線：吊椅</span><i style="background:${LC[1]}"></i><span>淺藍 ${lv(1)}（官方綠線）</span><i style="background:${LC[2]}"></i><span>藍 ${lv(2)}（官方紅線）</span><i style="background:${LC[3]}"></i><span>深藍 ${lv(3)}（官方黑線）</span><i style="background:#d9292f44;height:14px"></i><span>紅色塊：禁區，不要進去（範圍約略）</span></div>
+<p class="mut">雪道名後面的數字是平均坡度和長度，點雪道看最陡幾度。</p></details><h3>出門前</h3><div class="note">風大時上層纜車常停。地圖有網路時會自動讀官方狀態，停駛的纜車會變灰，路線會避開。想自己確認可看 <a href="https://www.niseko.ne.jp/en/niseko-lift-status/" target="_blank" rel="noopener">官方即時狀態</a>。<span class="shortcut">${"在雪場"} → ${"更多功能"} → ${"上層停駛"}</span></div>
+${bigNote()}${phNote()}<p>${"山上以現場標誌和巡邏隊指示為準。"}</p><details class="fo" data-k="home"><summary>${"說明和資料來源"}</summary><p class="mut">纜車、雪道、道路位置：© OpenStreetMap 貢獻者（ODbL）。雪道名稱、難度、設施：Niseko United 2026-27 官方雪道圖。接駁車：官方 2026-11-28 修訂時刻表。纜車時間：官網 12/25 公告（標「約」的沒有公布）。地形：AWS Terrain Tiles。氣溫：Open-Meteo。影像：各雪場官方 YouTube 直播。樹木和小房子是示意。山上一律以現場標誌和巡邏隊指示為準。</p><p class="mut"><a href="https://github.com/marcourageous/ski" target="_blank" rel="noopener">GitHub · AGPL-3.0</a></p></details>`,{mini:true});draw()}
 // Colours of the resort's own status map, so both read the same.
 const LCOL={OPERATING:["#e4650f","#ffc08c"],OPERATION_SLOWED:["#00683a","#d9e021"],STANDBY:["#fbb03b"],OPERATION_TEMPORARILY_SUSPENDED:["#662d91"],TODAY_CLOSED:["#808080"],SUSPENDED:["#808080"]};
 function mapState(l,i,areas){
@@ -516,7 +537,7 @@ const node=v=>{if(BYV[v]&&BYV[v].nd!=null)return BYV[v].nd;const[t,...r]=v.split
 const resOf=v=>{const x=BYV[v];return!x?null:x.i?x.i.r:x.g?x.g.r:D.lifts[x.li].r};
 const nm=v=>v=="me"?(st.pin?"我標的位置":"我的位置"):BYV[v].n;
 function results(q,cb){q=q.toLowerCase().replace(/\s/g,"");const a=IDX.filter(x=>!q||x.q.toLowerCase().replace(/\s/g,"").includes(q)).slice(0,q?40:200);return a.map(x=>`<button class="row" data-a="${cb}" data-v="${esc(x.v)}"><span class="ic">${x.i?art(x.i):x.g?`<span class="lv l${x.g.l}"><i style="width:17px;height:17px"></i></span>`:`<span class="tag" style="background:${D.lifts[x.li].t=="g"?"#6d3f9c":"#c9540b"}">${x.top?"上":"下"}</span>`}</span><span><b>${esc(x.n)}</b><span class="mut">${x.s}</span></span></button>`).join("")||'<p>雪場裡找不到這個名字。</p>'}
-$("q").addEventListener("input",e=>{const q=e.target.value.trim();if(!q)return home();sheet(RZ?`<div data-peek class="mut">搜尋結果</div>${rSearch(q)||"<p>這個雪場沒有這個名字的雪道。</p>"}`:`<div data-peek class="mut">搜尋結果</div>${results(q,"open")}<button class="row" data-a="hq" data-v="${esc(q)}"><span class="ic"><span class="tag" style="background:#1565d8">地址</span></span><span><b>找地址或飯店「${esc(q)}」</b><span class="mut">設成我的地點，算到各雪場的車程</span></span></button>`)});
+$("q").addEventListener("input",e=>{const q=e.target.value.trim();if(!q){const p=NV.s.at(-1);return p&&!p.q?navBack():home()}if(navIn("data-sq"))NV.p=null;else{const v=$("q").value;$("q").value="";navGo("btn");$("q").value=v}const top=qTop(q),pl=RZ?"":qPlace(q),none=h=>(top||pl)&&!h.includes("<button")?"":h;sheet(RZ?`<div data-peek data-sq="1" class="mut">搜尋結果</div>${top}${rSearch(q)||none("<p>這個雪場沒有這個名字的雪道。</p>")}`:`<div data-peek data-sq="1" class="mut">搜尋結果</div>${top}${none(results(q,"open"))}${pl}<button class="row" data-a="hq" data-v="${esc(q)}"><span class="ic"><span class="tag" style="background:#1565d8">地址</span></span><span><b>找地址或飯店「${esc(q)}」</b><span class="mut">設成我的地點，算到各雪場的車程</span></span></button>`)});
 /* ---------- routing : time dependent ---------- */
 // Approximate exclusion polygons. Do not snap a lost skier through one.
 function zoneAt([x,y]){
@@ -577,7 +598,7 @@ function runRoute(){const q=st.rq;if(q.a=="me"&&!q.back){const why=routeRisk(st.
  <h3>條件</h3><label class="tm">出發時間 <input type="time" id="tm" value="${fm(t).padStart(5,"0")}"></label><div class="seg">${[[1,"只走綠線"],[2,"避開黑線"],[3,"都可以"]].map(([v,n])=>`<button data-a="mx" data-v="${v}" aria-pressed="${q.max==v}">${n}</button>`).join("")}</div><div class="seg">${[["any","最快"],["bus","搭接駁車"],["ski","滑過去"]].map(([v,n])=>`<button data-a="md" data-v="${v}" aria-pressed="${q.mode==v}">${n}</button>`).join("")}</div>
  <p class="mut">時間都是日本時間。滑行和步行時間是估算，抱板走路約每小時 3.8 公里。接駁車依官方時刻表，大雪會停開。</p>`);
  $("tm").addEventListener("change",e=>{if(!e.target.value)return;q[q.back?"bt":"t"]=hm(e.target.value);if(!q.back)q.bt=null;runRoute()});if(r&&r.legs.length)fit(boundsOf([].concat(...r.legs.map(g=>g.p))),{max:1.1,m:26});else draw()}
-function picker(w){sheet(`<div data-peek><div class="hd"><div><h2>${w!="b"?"從哪裡出發":"要去哪裡"}</h2></div>${X}</div><div class="sb" style="box-shadow:none;background:#eef3f8;margin:8px 0"><input id="pq" type="search" placeholder="輸入名稱" autocomplete="off"></div></div>${w!="b"?`<button class="row" data-a="set" data-v="me"><span class="ic"><span class="tag" style="background:#1565d8">GPS</span></span><span><b>我的位置</b><span class="mut">用定位或手動標記</span></span></button>`:""}<div id="pr">${results("","set")}</div>`);picker.w=w;$("pq").addEventListener("input",e=>$("pr").innerHTML=results(e.target.value.trim(),"set"))}
+function picker(w){sheet(`<div data-peek><div class="hd"><div><h2>${w!="b"?"從哪裡出發":"要去哪裡"}</h2></div>${X}</div><div class="sb" style="box-shadow:none;background:#eef3f8;margin:8px 0"><input id="pq" type="search" placeholder="輸入名稱" autocomplete="off"></div><div class="mut tip">也可以直接點地圖上的位置。</div></div>${w!="b"?`<button class="row" data-a="set" data-v="me"><span class="ic"><span class="tag" style="background:#1565d8">GPS</span></span><span><b>我的位置</b><span class="mut">用定位或手動標記</span></span></button>`:""}<div id="pr">${results("","set")}</div>`);picker.w=w;fwAsk="pick";if(st.route){st.route=null;draw()}$("pq").addEventListener("input",e=>$("pr").innerHTML=results(e.target.value.trim(),"set"))}
 /*FLAT*/
 /*CAM*/
 /*GO*/
@@ -598,7 +619,7 @@ let watch=null,first=false,trail=[];
 function gps(){st.sos=false;if(st.pin){st.pin=null}if(!navigator.geolocation||!isSecureContext)return gpsFail("這個開啟方式不能定位。請用 https 連結開，不要從「檔案」App 開。");if(watch!=null){if(st.me){if(RZ)return rLoc();focus(st.me.x,st.me.y,.5);whereCard(st.me)}else say("還在找你的位置…");return}first=true;$("bGps").classList.add("on");say("正在找你的位置…");
  watch=navigator.geolocation.watchPosition(p=>{const c=p.coords,[x,y]=toXY(c.latitude,c.longitude);trail.push({x,y,t:Date.now(),z:c.altitude});if(trail.length>12)trail.shift();st.me={x,y,at:p.timestamp,acc:c.accuracy,z:c.altitude,hd:c.speed>.8&&c.heading!=null&&!isNaN(c.heading)?c.heading:null,sp:c.speed||0,lat:c.latitude,lon:c.longitude};
  if(st.sos){first=false;$("hint").classList.remove("on");return draw()}
- checkRouteFix();if(first){first=false;$("hint").classList.remove("on");if(![x,y].every(Number.isFinite))return gpsFail("定位沒成功");if(RZ){rLoc();return draw()}const i=x>D.b[0]&&x<D.b[2]&&y>D.b[1]&&y<D.b[3];if(i)focus(x,y,.5);whereCard(st.me)}else if(st.sel&&st.sel.t=="me"&&!mini)whereCard(st.me,1);draw()},e=>{navigator.geolocation.clearWatch(watch);watch=null;$("bGps").classList.remove("on");if(st.sos)return;gpsFail(e.code==1?"你還沒允許定位。到手機設定打開這個瀏覽器的定位權限。":"收不到衛星訊號。走到空曠的地方再按一次。")},{enableHighAccuracy:true,maximumAge:3000,timeout:25000})}
+ checkRouteFix();if(first){first=false;$("hint").classList.remove("on");if(![x,y].every(Number.isFinite))return gpsFail("定位沒成功");if(RZ){rLoc();return draw()}const i=x>D.b[0]&&x<D.b[2]&&y>D.b[1]&&y<D.b[3];if(mdOn(c))mdSet("slope");if(i)focus(x,y,.5);whereCard(st.me)}else if(st.sel&&st.sel.t=="me"&&!mini)whereCard(st.me,1);draw()},e=>{navigator.geolocation.clearWatch(watch);watch=null;$("bGps").classList.remove("on");if(st.sos)return;gpsFail(e.code==1?"你還沒允許定位。到手機設定打開這個瀏覽器的定位權限。":"收不到衛星訊號。走到空曠的地方再按一次。")},{enableHighAccuracy:true,maximumAge:3000,timeout:25000})}
 function gpsFail(t){$("hint").classList.remove("on");
  const msg=$("body").querySelector("#fixMsg");
  if(msg){st.sos=true;msg.textContent="定位沒成功";return}
@@ -615,25 +636,33 @@ function whereCard(m,keep){const risk=routeRisk(m);if(risk)return holdRoute(risk
 function mark(){rOut();st.mark=true;st.route=null;st.sel=null;sheet(`<div data-peek><b>拖動地圖，把紅色準星對到你的位置</b><div class="acts"><button class="bt p" data-a="markok">就是這裡</button><button class="bt" data-a="close">取消</button></div></div>`,{mini:true});mid0=mid();const c=$("cross");c.style.display="block";c.style.left=mid0[0]+"px";c.style.top=mid0[1]+"px";if(V.s<.25)fly({s:.25});draw()}
 function endMark(){st.mark=false;$("cross").style.display="none"}
 let sayT;function say(t){const h=$("hint");h.textContent=t;h.classList.add("on");clearTimeout(sayT);sayT=setTimeout(()=>h.classList.remove("on"),3500)}
+/*FOLLOW*/
+/*NAV2*/
 /*RESCUE*/
+/*HANDJS*/
 /* ---------- wiring ---------- */
 const navIcon=path=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="${path}"/></svg>`;
+// 地圖轉了才出現指北針
+function ndl(){$("ndl").style.transform=`rotate(${V.r*180/Math.PI}deg)`;$("bN").classList[Math.abs(Math.sin(V.r/2))>.01?"remove":"add"]("up0")}
+const upd={on:0};
 function chips(){
- const main=[["go","去哪滑","M2 19 10 4l5 9 3-5 5 11ZM7 10l3 2 3-2"],["plan","行程表","M4 5h16v16H4zM4 10h16M8 3v4m8-4v4M8 15l2 2 5-4"]];
- const before=[["new","第一次滑雪"],["flat","找平花"],["pow","找粉雪"],["coach","找教練"],["tick","雪票"]];
- const here=[["maps","各雪場"],["cam","影像"],["wc","廁所"],["food","美食"],["rest","休息逛逛"],["bus","接駁車"],["up","上層停駛"]];
+ // 出門前、在雪場各一組，同一個功能只放一邊；地點的分頁和搜尋兩邊都找得到
+ const I={go:"M2 19 10 4l5 9 3-5 5 11ZM7 10l3 2 3-2",plan:"M4 5h16v16H4zM4 10h16M8 3v4m8-4v4M8 15l2 2 5-4",maps:"M3 8 21 3M12 5.500v5M7 11h10v8H7zM7 15h10",wc:"M7 3a2 2 0 1 0 .01 0M17 3a2 2 0 1 0 .01 0M5 9h4v6H8v6H6v-6H5zM17 9l3 7h-2v5h-2v-5h-2z"};
+ const M=MDF[MD].map(k=>[k,MDN()[k],I[k]]),main=M.slice(0,2),before=M.slice(2),here=Object.entries(MDN()).filter(([k])=>!MDF[MD].includes(k));
  const pressed=k=>k=="up"?st.up:st.flt==k||!st.flt&&st.tab==k;
  const button=([k,n,icon])=>`<button class="chip${k=="up"?" warn":""}" data-f="${k}" aria-pressed="${pressed(k)}">${icon?navIcon(icon):""}<span>${n}</span></button>`;
- const state=st.up?"warn":[...before,...here].some(([k])=>pressed(k))?"active":"";
- $("chips").innerHTML=main.map(button).join("")+`<details id="more"><summary class="${state}">${navIcon("M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z")}<span>更多功能</span></summary>
-  <div class="tools"><h3>出門前</h3><div>${before.map(button).join("")}</div><h3>在雪場</h3><div>${here.map(button).join("")}</div></div></details>`;
+ const act=[...before,...here].find(([k])=>!["up","go","plan"].includes(k)&&pressed(k)),state=act?"active":st.up?"warn":"";
+ $("chips").innerHTML=main.map(button).join("")+`<details id="more"><summary class="${state}"${act?` aria-label="${"更多功能"} · ${act[1]}"`:""}>${navIcon("M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z")}<span>${act?act[1]+" ▾":"更多功能"}</span></summary>
+  <div class="tools"><div>${before.map(button).join("")}</div><button class="mdo" data-m="${MD=="plan"?"slope":"plan"}">${MD=="plan"?"在雪場":"出門前"} ›</button></div></details>`;
+ $("md").innerHTML=[["plan","出門前"],["slope","在雪場"]].map(([m,n])=>`<button data-m="${m}" aria-pressed="${m==MD}">${n}</button>`).join("");
+ document.documentElement.dataset.md=MD;
 }
 function openPoiFilter(f){
  st.flt=st.flt==f?"":f;chips();
  if(st.flt){
   rOut();st.route=null;st.sel=null;
-  const l=f=="bus"?null:D.poi.filter(p=>f=="wc"?p.f.includes("wc"):f=="rest"?p.f.some(x=>["onsen","cafe","kids","shop"].includes(x)):p.f.includes("food")||p.f.includes("cafe"));
-  sheet(f=="bus"?`<div data-peek><h2>接駁車</h2><div class="mut">點車站看接下來的班次</div></div>${Object.entries(D.stops).filter(([k])=>k!="ir").map(([k,[n]])=>{const b=nextBus(k,2);return`<button class="row" data-a="stop" data-v="${k}"><span class="ic"><span class="tag" style="background:#1e6fc0">BUS</span></span><span><b>${n}</b><span class="mut">${b.map(x=>x.n.slice(15)+" "+(x.f.map(fm).join("、")||"沒車了")).join("｜")}</span></span></button>`}).join("")}`:`<div data-peek><h2>${f=="wc"?"有廁所的地方":f=="rest"?"休息、泡湯、逛逛":"吃東西、喝咖啡"}</h2><div class="mut">${l.length} 處，來自官方雪道圖</div></div>${l.map(p=>`<button class="row" data-a="open" data-v="poi:${p.id}"><span class="ic">${art(p)}</span><span><b>${esc(p.n)}</b><span class="mut">${RN[p.r]}${p.mtn?"・山上":"・山下"}</span></span></button>`).join("")}`,{mini:true});
+  const l=f=="bus"?null:D.poi.filter(p=>f=="wc"?p.f.includes("wc"):f=="rest"?p.f.some(x=>["onsen","cafe","kids","shop"].includes(x)):p.f.includes("food")||p.f.includes("cafe")),or=fdOrigin(),far=p=>dist([p.x,p.y],or.p),own=or.hasOwn&&l&&l.some(p=>far(p)<12e3);if(own)l.sort((a,b)=>far(a)-far(b));
+  sheet(f=="bus"?`<div data-peek><h2>接駁車</h2><div class="mut">點車站看接下來的班次</div></div>${Object.entries(D.stops).filter(([k])=>k!="ir").map(([k,[n]])=>{const b=nextBus(k,2);return`<button class="row" data-a="stop" data-v="${k}"><span class="ic"><span class="tag" style="background:#1e6fc0">BUS</span></span><span><b>${n}</b><span class="mut">${b.map(x=>x.n.slice(15)+" "+(x.f.map(fm).join("、")||"沒車了")).join("｜")}</span></span></button>`}).join("")}`:`<div data-peek><h2>${f=="wc"?"有廁所的地方":f=="rest"?"休息、泡湯、逛逛":"吃東西、喝咖啡"}</h2><div class="mut">${l.length} 處，來自官方雪道圖</div></div>${foldList(l.map(p=>`<button class="row" data-a="open" data-v="poi:${p.id}"><span class="ic">${art(p)}</span><span><b>${esc(p.n)}</b><span class="mut">${RN[p.r]}${p.mtn?"・山上":"・山下"}${own?" · "+dtx(far(p)):""}</span></span></button>`),18,"poiL")}`,{mini:true});
   fit(ALL,{m:6,up:1});
  }else home();
  draw();
@@ -645,14 +674,21 @@ function closeTools(){
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#more,#bLost"))closeTools()},true);
 document.addEventListener("focusin",e=>{if(!e.target.closest("#more,#bLost"))closeTools()});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&$("more")?.open){closeTools();$("more").querySelector("summary").focus()}});
-$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;closeTools();cancelZoomLoad();PM.ex=0;const f=b.dataset.f;track("feature",f);if(["flat","go","pow","coach","tick"].includes(f)){ctx();rS=rTk}else{rTk++;rP=null}if(f=="new"){st.flt="";chips();return newbie()}if(f=="flat"){st.flt="";chips();return fOpen()}if(f=="go"){st.flt="";chips();return go()}if(f=="pow"){st.flt="";chips();return powder()}if(f=="coach"){st.flt="";return coShow()}if(f=="tick"){st.flt="";return tkShow()}if(f=="plan"){st.flt="";return plOpen()}if(f=="maps"){st.flt="";return mPage()}if(f=="food"){if(st.flt=="food"&&!RZ){st.flt="";chips();home();draw();return}return fdOpen()}st.ftp=null;st.fd=0;if(f=="cam"){st.flt="";st.route=null;st.sel=null;chips();live();camSheet("all","");tab("cam");return draw()}if(f=="up"){st.up=!st.up;save();chips();if(st.route||st.rq&&!st.sel&&$("tm"))runRoute();say(st.up?"上層纜車改成停駛，路線會避開":"上層纜車恢復");draw();return}return openPoiFilter(f)});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;navGo("btn");if(b.dataset.m)return mdGo(b.dataset.m);chipGo(b.dataset.f)});
+$("md").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.m==MD)return;navGo("btn");mdGo(b.dataset.m)});
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.nb)navBack();else if(b.getAttribute("aria-pressed")!="true"||st.sel)navTab(b.dataset.nt)});
+function chipGo(f){if(!MDF[MD].includes(f))mdSet(MD=="plan"?"slope":"plan");closeTools();cancelZoomLoad();PM.ex=0;$("q").value="";navZ="";track("feature",f);if(["flat","go","pow","coach","tick"].includes(f)){ctx();rS=rTk}else{rTk++;rP=null}plPick=fxPick="";st.co.k=RZ?RZ.k:"";if(RZ&&FWF.includes(f)){if(st.flt==f){st.flt="";return rPage()}return rFac(f)}if(f=="wb"){st.flt="";return wbPage()}if(f=="new"){st.flt="";chips();return newbie()}if(f=="flat"){st.flt="";chips();return fOpen()}if(f=="go"){st.flt="";chips();return go()}if(f=="pow"){st.flt="";chips();return powder()}if(f=="coach"){st.flt="";return coShow()}if(f=="tick"){st.flt="";return RZ&&TKK[RZ.k]?tkCard(RZ.k):tkShow()}if(f=="plan"){st.flt="";plPick=RZ?RZ.k:"";return plOpen()}if(f=="maps"){st.flt="";return mdLifts()}if(f=="food"){if(st.flt=="food"&&!RZ){st.flt="";chips();home();draw();return}return fdOpen()}st.ftp=null;st.fd=0;if(f=="cam"){st.flt="";st.route=null;st.sel=null;chips();if(RZ)return fwCam(RZ.k);live();camSheet("all","");tab("cam");fit(ALL,{m:6,up:1});return draw()}if(f=="up"){if(RZ)rAct("rx");st.up=!st.up;save();chips();if(st.route||st.rq&&!st.sel&&$("tm"))runRoute();say(st.up?"上層纜車改成停駛，路線會避開":"上層纜車恢復");draw();return}return openPoiFilter(f)}
 $("body").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v;
+ if(NVS.has(a)||a=="close")NV.p=null;else navGo("btn");if(["open","hq"].includes(a))$("q").value="";
+ WB.auto=0;if(a=="qs")return qGo(v);if(a=="nz")return nsPage(v);if(a=="hp"){const x=hL[+v];if(!x)return;$("q").value="";hPage();return hUse(x.n,x.la,x.lo)}if(a=="qf")return chipGo(v);if(a=="wbk")return wbPage(v);if(a=="wbg"){ctx();rS=rTk;return go()}
+ if(a=="fwn"){rAct("rx");st.flt="";return v=="food"?fdShow():openPoiFilter(v)}
+ if(["open","lift","stop","to","set"].includes(a))PM.ex=0;
  if(a.startsWith("j"))return jAct(a,v);
- if(a=="close"){cancelZoomLoad();endMark();if(PM.ex){PM.ex=0;PM.in=0;PM.sh=0;PM.k="";pmStop();home();fit(ALL,{now:1,m:6,up:1});return}if(RZ&&!st.sel&&st.tab=="maps"){rOut();fit(ALL,{now:1,m:6,up:1})}if($("pq")&&picker.w=="f")return fShow();if(st.rq&&$("pq"))return runRoute();$("q").value="";st.flt="";chips();home()}else if(a=="open"){const x=BYV[v];x.i?poiCard(x.i):x.g?runCard(x.g):liftCard(x.li)}else if(a=="lift")liftCard(+b.dataset.i);else if(a=="stop")stopCard(v);
+ if(a=="close"){cancelZoomLoad();endMark();if(PM.ex){PM.ex=0;PM.in=0;PM.sh=0;PM.k="";pmStop();home();fit(ALL,{now:1,m:6,up:1});return}if(RZ&&!st.sel&&!st.flt&&st.tab=="maps"){rOut();fit(ALL,{now:1,m:6,up:1})}if($("pq")&&picker.w=="f")return fShow();if(st.rq&&$("pq"))return runRoute();$("q").value="";st.flt="";chips();home()}else if(a=="open"){const x=BYV[v];x.i?poiCard(x.i):x.g?runCard(x.g):liftCard(x.li)}else if(a=="lift")liftCard(+b.dataset.i);else if(a=="stop")stopCard(v);
  else if(a=="to")openRoute(null,v);else if(a=="back"){openRoute(v,baseV())}else if(a=="cls"){const i=+b.dataset.i;st.closed.has(i)?st.closed.delete(i):st.closed.add(i);save();liftCard(i);draw()}
  else if(a=="bk"){st.rq.back=v=="1";runRoute()}else if(a=="mx"){st.rq.max=+v;runRoute()}else if(a=="md"){st.rq.mode=v;runRoute()}else if(a=="pk")picker(b.dataset.w);
  else if(a=="set"){if(picker.w=="f"){if(v=="me"&&!st.me&&!st.pin){st.fq.a=null;return gps()}st.fq.a=v=="me"?null:v;return flat(false)}if(v=="me"&&!st.me&&!st.pin){st.rq.a=baseV();return gps()}st.rq[picker.w]=v;st.rq.back=false;st.rq.bt=null;runRoute()}
- else if(a=="nb")nbAct(v);else if(a=="big")bigAct();else if(a=="cam"){live().then(()=>{});camSheet(v,b.dataset.r)}else if(a=="camsel")camSheet(CB.v,CB.ret,b.dataset.k);else if(a=="camback")camBack();else if(["gd","gm","gt","gr","gb"].includes(a))gAct(a,v);else if(["pm","cw","pwl","pws"].includes(a))pmAct(a,v);else if(a.startsWith("fd"))fdAct(a,v);else if(a[0]=="f")fAct(a,v,b);else if(["ya","yd","yp","ys","yx"].includes(a))plAct(a,v);else if(a=="zz")phAct();else if(["tk","tb","tw"].includes(a))tkAct(a,v);else if(a=="kf")coAct(v,b);else if(["rz","rr","rl","ro","rf","rp","rx","rv"].includes(a))rAct(a,v);else if(a=="kt"){st.co.t=1;coShow()}else if(a=="lg"){try{localStorage.setItem("nskLang",v)}catch(e){}location.reload()}else if(["hm","hq","hf","hs","hx","hg"].includes(a))hAct(a,v);else if(a=="tre")Promise.all([temp(1),live()]).then(([k])=>{if($("body").querySelector(".t2,[data-a=tre]"))tCard();say(k?"氣溫更新了":"讀不到，等有網路再試")});else if(a=="flat")flat();else if(a=="onl"){st.onl=v=="1"?true:false;runRoute()}else if(a=="unpin"){st.pin=null;st.onl=null;home()}else if(a=="sos")sosLocate();
+ else if(a=="nb")nbAct(v);else if(a=="big")bigAct();else if(a=="cam"){live().then(()=>{});camSheet(v,b.dataset.r)}else if(a=="camsel"){const t=st.tab=="cam";camSheet(CB.v,CB.ret,b.dataset.k);if(t)tab("cam")}else if(a=="camback")camBack();else if(["gd","gm","gt","gr","gb"].includes(a))gAct(a,v);else if(["pm","cw","pwl","pws"].includes(a))pmAct(a,v);else if(a.startsWith("fd"))fdAct(a,v);else if(a[0]=="f")fAct(a,v,b);else if(["ya","yd","yp","ys","yx"].includes(a))plAct(a,v);else if(a=="zz")phAct();else if(["tk","tb","tw"].includes(a))tkAct(a,v);else if(a=="kf")coAct(v,b);else if(["rz","rr","rl","ro","rf","rp","rx","rv"].includes(a))rAct(a,v);else if(a=="kt"){st.co.t=1;coShow()}else if(a=="lg"){try{localStorage.setItem("nskLang",v)}catch(e){}location.reload()}else if(["hm","hq","hf","hs","hx","hg"].includes(a))hAct(a,v);else if(a=="tre")Promise.all([temp(1),live()]).then(([k])=>{if($("body").querySelector(".t2,[data-a=tre]"))tCard();say(k?"氣溫更新了":"讀不到，等有網路再試")});else if(a=="flat")flat();else if(a=="onl"){st.onl=v=="1"?true:false;runRoute()}else if(a=="unpin"){st.pin=null;st.onl=null;home()}else if(a=="sos")sosLocate();
  else if(a=="help")lost();
  else if(a=="retryFix"){if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null}st.me=null;gps()}
  else if(a=="sosMode")chooseHelp(+v);
@@ -695,10 +731,14 @@ setInterval(()=>{
   }
  }
 },15000);
-function weatherReady(){if(pmOn())pmExEval();draw()}
+function weatherReady(){wbPaint();if(pmOn())pmExEval();draw()}
 const refresh=()=>{applyLive();updateHome();if(navigator.onLine!==false){pollLifts();gOff().then(weatherReady);temp();gLoad().then(weatherReady);pJma().then(weatherReady)}tPill();if(!recent(LV.t,3e5)&&navigator.onLine!==false)live().then(()=>{updateHome();jRefresh();weatherReady()})};
-for(const[i,t]of[["bRoute","路線"],["bLost","求助 SOS"]])$(i).textContent=t;for(const[i,t]of[["map","二世谷四個雪場地圖"],["q","搜尋"],["bN","轉回正北"],["bAll","回到全圖"],["bGps","我在哪裡"],["grab","展開或收合"],["bLang","語言"]])$(i).setAttribute("aria-label",t);$("q").placeholder="找纜車、雪道、地標";document.title="二世谷雪場地圖";document.documentElement.lang=LG.c;if(LG.c=="ar"){$("body").dir="rtl";$("chips").dir="rtl";$("q").dir="auto"}try{if(localStorage.getItem("nskBig")=="1"){BIG=true;document.documentElement.classList.add("big")}}catch(e){}$("bLang").addEventListener("click",lgPage);
-$("shot").addEventListener("click",e=>{if(e.target.closest("[data-a=yx]"))plAct("yx")});if(LG.c=="ar")$("shot").dir="rtl";track("open");chips();home();if(lgBad)say("Language file did not load. Reload to try again.");size();refresh();fit(ALL,{now:1,r:0,m:6,up:1});
-if("serviceWorker"in navigator&&isSecureContext){navigator.serviceWorker.register("sw.js").catch(()=>{});if(LG.c!="zh-Hant")navigator.serviceWorker.ready.then(()=>setTimeout(()=>fetch("lang/"+LG.c+".js?v=/*LV*/").catch(()=>{}),1500))}
-window.__t={hHours,hPlan,hLine,gNight,HR,nsNight,rBoard,rTop,rBox,rLifts,rLive,rRefresh,RB,RLK,gBoard,gLift,gRows,rNoBoard,wxOf,wxAmp,wxNsRuns,wxRzRuns,wxMapPaint,pmAnim,pmStop,pmEnterEx,pmExitToNiseko,pmExSheet,newbie,nbAct,bigAct,bigOn:()=>BIG,FOOD,FCAT,foodIcon,fdShow,fdCard,fdOpen,rFood,fdOff,fdSteam,fdList,fdPaint,sosLocate,fixText,updateHome,rPoi,rPois,RPT,rPaint,clamp,zoomAt,PL:()=>PL,plShow,plRow,plAct,plSet,plShot,plUp,plNav,plOpen,plMin,PH,track,phAct,phNote,PK,pkLoad,pkHtml,TK,TKK,tkShow,tkCard,tkLine,tkS,tkI,DEAL,lgN,dot,PM,pmOn,pmSet,pmShow,pmDec,pmPaint,pmCard,pmTap,pmAct,cEst,cPage,pwRuns,pwsPaint,pwsPts,pmSpPts,pmSh,pmFit,S,RD,HOL,bbOf,bzOf,rnOf,ctx,fx,fxShow,fxRank,FX,G0:()=>rG0,RM,rSet,rR,rNm,RZ:()=>RZ,rOpen,rPage,rRun,rLift,rSearch,rOut,mPage,rAct,RS,rInfo,LG,_n,_j,_t,nSub,CO,coList,coShow,coAct,lgPage,GT,GTK,isRec,fOth,fAct,NAV,HM:()=>HM,hSet,hFind,hPar,hNorm,plFind,hFind,hType,hSearch,hPage,hAct,hFar,hNear,fOpen,early,off,tab,chips,AM,pEval,pRank,pBest,pShow,powder,GO,OS,gR,gOs,gTake,gLiftSummary,gOff,gAct,RGS,gEval,gRank,gDecide,gShow,go,TP,temp,tCard,tPill,FI,hrt,fInfo,CAMS,camsFor,camSheet,camBack,meEdges,onLift,home,poiCard,liftCard,runCard,stopCard,zoneCard,lost,picker,runRoute,fShow,LV,FL,rank,live,liveOff,flat,FR:()=>FR,st,V:()=>V,solve,best,latest,where,whereCard,IDX,node,D,openRoute,RG,hits:()=>hits,PO};
+for(const[i,t]of[["bRoute","路線"],["bLost","求助 SOS"]])$(i).textContent=t;for(const[i,t]of[["map","二世谷四個雪場地圖"],["q","搜尋"],["bN","轉回正北"],["bAll","回到全圖"],["bGps","我在哪裡"],["grab","展開或收合"],["bLang","語言"]])$(i).setAttribute("aria-label",t);$("q").placeholder="找雪場、纜車、雪道、地標";document.title="二世谷雪場地圖";document.documentElement.lang=LG.c;if(LG.c=="ar"){$("body").dir="rtl";$("chips").dir="rtl";$("nav").dir="rtl";$("md").dir="rtl";$("q").dir="auto"}try{if(localStorage.getItem("nskBig")=="1"){BIG=true;document.documentElement.classList.add("big")}}catch(e){}$("bLang").addEventListener("click",lgPage);
+$("shot").addEventListener("click",e=>{if(e.target.closest("[data-a=yx]"))plAct("yx")});if(LG.c=="ar")$("shot").dir="rtl";track("open");chips();home();if(lgBad)say("Language file did not load. Reload to try again.");size();refresh();fit(ALL,{now:1,r:0,m:6,up:1});mdStart();
+if("serviceWorker"in navigator&&isSecureContext){
+ // 新版在背景抓好了：還沒開始用就直接換，已經在用就問一聲
+ const had=!!navigator.serviceWorker.controller;let used=0;for(const n of["pointerdown","keydown"])addEventListener(n,()=>used=1,{capture:true,once:true});
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!had||upd.on)return;upd.on=1;if(!used)return location.reload();const b=$("upd");b.hidden=false;b.textContent="有新版，點一下更新";b.onclick=()=>location.reload()});
+ navigator.serviceWorker.register("sw.js").catch(()=>{});if(LG.c!="zh-Hant")navigator.serviceWorker.ready.then(()=>setTimeout(()=>fetch("lang/"+LG.c+".js?v=/*LV*/").catch(()=>{}),1500))}
+window.__t={geoBackdrop,GT0,V0:v=>Object.assign(V,v),MD:()=>MD,MDF,MDN,mdSet,mdGo,mdLifts,mdOn,NV,navGo,navBack,navState,navTab,navPlace,navBar,chipGo,nsPage,qFind,qTop,qGo,tap,follow,fwMode,fwPlace,fwMap,hitAt,rFac,fwSel,PLP:()=>plPick,WB,WBX,takeWx,wbHome,wbPage,wbHtml,wbData,wbWind,wbSnow,wbSky,wbLift,wbStart,wbOnSlope,wbFs,hHours,hPlan,hLine,gNight,HR,nsNight,rBoard,rTop,rBox,rLifts,rLive,rRefresh,RB,RLK,gBoard,gLift,gRows,rNoBoard,wxOf,wxAmp,wxNsRuns,wxRzRuns,wxMapPaint,pmAnim,pmStop,pmEnterEx,pmExitToNiseko,pmExSheet,newbie,nbAct,bigAct,bigOn:()=>BIG,FOOD,FCAT,foodIcon,fdShow,fdCard,fdOpen,rFood:()=>rFac("food"),fdOff,fdSteam,fdList,fdPaint,sosLocate,fixText,updateHome,rPoi,rPois,RPT,rPaint,clamp,zoomAt,PL:()=>PL,plShow,plRow,plAct,plSet,plShot,plUp,plNav,plOpen,plMin,PH,track,phAct,phNote,PK,pkLoad,pkHtml,TK,TKK,tkShow,tkCard,tkLine,tkS,tkI,DEAL,lgN,dot,PM,pmOn,pmSet,pmShow,pmDec,pmPaint,pmCard,pmTap,pmAct,cEst,cPage,pwRuns,pwsPaint,pwsPts,pmSpPts,pmSh,pmFit,S,RD,HOL,bbOf,bzOf,rnOf,ctx,fx,fxShow,fxRank,FX,G0:()=>rG0,RM,rSet,rR,rNm,RZ:()=>RZ,rOpen,rPage,rRun,rLift,rSearch,rOut,mPage,rAct,RS,rInfo,LG,_n,_j,_t,nSub,CO,coList,coShow,coAct,lgPage,GT,GTK,isRec,fOth,fAct,NAV,HM:()=>HM,hSet,hFind,hPar,hNorm,plFind,hFind,hType,hSearch,hPage,hAct,hFar,hNear,fOpen,early,off,tab,chips,AM,pEval,pRank,pBest,pShow,powder,GO,OS,gR,gOs,gTake,gLiftSummary,gOff,gAct,RGS,gEval,gRank,gDecide,gShow,go,TP,temp,tCard,tPill,FI,hrt,fInfo,CAMS,camsFor,camSheet,camBack,meEdges,onLift,home,poiCard,liftCard,runCard,stopCard,zoneCard,lost,picker,runRoute,fShow,LV,FL,rank,live,liveOff,flat,FR:()=>FR,st,V:()=>V,solve,best,latest,where,whereCard,IDX,node,D,openRoute,RG,hits:()=>hits,PO};
 </script></body></html>

@@ -171,7 +171,7 @@ function jRefresh(){
 function jAct(a,v){
  if(a==="jreload")return jReload();
  if(a=="jhome"){if(navigator.onLine!==false)pollLifts(true);if(!gR().some(r=>r.k=="ns")){st.g.r="yotei";st.g.b="hf"}st.g.t="ns";localBase=null;return go()}
- if(a=="jlist")return $("jall")?.scrollIntoView({block:"start"});
+ if(a=="jlist"){const e=$("body").querySelector?.("[data-k=goL]");if(e)e.open=true;return $("jall")?.scrollIntoView({block:"start"})}
  if(a=="jzone")JY.zone=v;
  if(a=="jmode"){JY.mode=v;if(v=="car"){JY.seq++;JY.error=""}}
  if(a=="jgps"){
