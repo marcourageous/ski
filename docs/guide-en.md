@@ -91,6 +91,6 @@ At the bottom you can send your position to a friend. **That is not a rescue req
 
 **Another language?** The globe button on the right. There are 24.
 
-**Do you know where I'm staying?** No. Your place and plan stay on your phone. Looking up an address or driving time sends that location to map services; the details are in the [README](https://github.com/marcourageous/ski#隱私).
+**Do you know where I'm staying?** No. Your place and plan stay on your phone. Looking up an address or driving time sends that location to map services; the details are in the [README](https://github.com/marcourageous/yukiban#隱私).
 
-**Found a mistake?** [Tell us](https://github.com/marcourageous/ski/issues/new/choose).
+**Found a mistake?** [Tell us](https://github.com/marcourageous/yukiban/issues/new/choose).
