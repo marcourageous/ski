@@ -1,4 +1,4 @@
-# 北海道滑雪地圖 Hokkaido Ski Map
+# 雪場看板 Yukiban — 北海道滑雪地圖
 
 ![cover](src/cover.png)
 
