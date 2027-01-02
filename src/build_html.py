@@ -69,7 +69,7 @@ self.addEventListener("fetch",e=>{
  }));
 });
 """%v)
-json.dump(dict(name="二世谷雪場地圖",short_name="二世谷地圖",start_url="./",display="standalone",background_color="#dfeaf5",theme_color="#0e2338",icons=[dict(src="icon.png",sizes="512x512",type="image/png")]),open("dist/manifest.json","w",encoding="utf8"),ensure_ascii=False)
+json.dump(dict(name="雪場看板 Yukiban",short_name="Yukiban",start_url="./",display="standalone",background_color="#dfeaf5",theme_color="#0e2338",icons=[dict(src="icon.png",sizes="512x512",type="image/png")]),open("dist/manifest.json","w",encoding="utf8"),ensure_ascii=False)
 from PIL import Image,ImageDraw
 i=Image.new("RGB",(512,512),"#0f5ea8"); d=ImageDraw.Draw(i); d.polygon([(40,430),(256,90),(472,430)],fill="#fff"); d.polygon([(256,90),(300,160),(262,190),(228,150),(205,170)],fill="#bcd8f2"); d.line([(300,430),(250,340),(310,270),(262,190)],fill="#1457c8",width=22,joint="curve"); d.line([(90,400),(256,110)],fill="#ea6a1a",width=12); i.save("dist/icon.png",optimize=True)
 import shutil;shutil.copyfile("src/cover.png","dist/cover.png")

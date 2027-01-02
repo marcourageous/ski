@@ -1,4 +1,4 @@
-# Hokkaido Ski Map: how to use it
+# Yukiban, the Hokkaido ski map: how to use it
 
 Three steps and you're set. Come back for the rest when you need it.
 

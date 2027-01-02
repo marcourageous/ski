@@ -41,7 +41,7 @@ Set "My place" and the app opens on the board of your nearest ski area. Without 
 
 ### 到了雪場，看現在的狀況
 
-- **纜車和雪道**：23 個雪場的官方逐條纜車狀態，顏色跟官網一樣；雪道有難度、平均坡度和最陡坡度，禁區會標出來。旭之丘和 Canmore 的官網沒有逐條狀態。
+- **纜車和雪道**：23 個雪場的官方逐條纜車狀態，顏色跟官網一樣；雪道有難度、平均坡度和最陡坡度。禁區目前只標了二世谷的兩處，範圍是約略的，其他雪場看現場標示。旭之丘和 Canmore 的官網沒有逐條狀態。
 - **狀態有多新**：二世谷在雪場時每分鐘直接讀官方看板；超過 15 分鐘沒讀到，就寫「未確認」，不拿舊資料裝即時。
 - **怎麼回去**：二世谷四區的滑行、步行和接駁車路線，也會寫最晚幾點要出發。
 - **現場需要的**：廁所、美食、休息逛逛、接駁車、即時影像，還有找平花適合的雪道。
@@ -49,7 +49,7 @@ Set "My place" and the app opens on the board of your nearest ski area. Without 
 
 ### 萬一走丟或出事
 
-- **緊急電話**：受傷打 119，迷路或受困打 110，也可以直接打雪場巡邏隊。只列官方公布的號碼，找不到官方號碼的雪場會老實說。
+- **緊急電話**：受傷打 119，迷路或受困打 110，有官方電話的雪場也可以直接打巡邏隊。只列官方公布的號碼，找不到的雪場會老實說，並請你打 119。
 - **傳座標給朋友**：緊急頁面會顯示你的座標和定位時間，可以把位置傳給朋友，讓朋友知道你在哪裡；打電話求助時，也可以把座標唸給對方聽。
 - **先講清楚**：這個地圖不會通知任何人，也不能救人。傳位置給朋友不是求救，真的出事請先打 119 或 110。
 
@@ -57,7 +57,13 @@ Set "My place" and the app opens on the board of your nearest ski area. Without 
 
 This map brings useful Hokkaido ski information together in one place, so it's easier to prepare before a trip and easier to check conditions when you arrive.
 
-It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and who to call in an emergency. It runs on GitHub alone. No server or home computer is involved.
+It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and who to call in an emergency. It runs on GitHub, with no server of our own.
+
+- **Before you go**: which areas are open today and until when, where the fresh snow is, ticket prices, and a simple plan you can screenshot. When gusts of 50 km/h or more are forecast, it suggests other areas nearby.
+- **At the resort**: lifts in the same colours as the official site, run steepness, toilets, food, shuttles and live cameras. If a status hasn't been read for over 15 minutes, it says so instead of showing old news as live.
+- **If something goes wrong**: call 119 if you're injured, 110 if you're lost or stranded. The page lists ski patrol numbers only where the resort publishes one, and shows your coordinates so you can read them out. **The map does not alert anyone. Sending your location to a friend is not a call for help.**
+
+Spotted a wrong time, status or phone number? [Open an issue](https://github.com/marcourageous/ski/issues/new/choose) and we'll fix it together.
 
 ## 怎麼運作
 
