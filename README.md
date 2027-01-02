@@ -6,9 +6,9 @@
 
 **[使用說明](docs/guide.md) / [How to use it](docs/guide-en.md)**
 
-我是 Marcus。這東西一開始只是做給我自己用的。
+我是 Marcus。這個地圖是我整理來分享給大家用的。
 
-我在二世谷滑雪的時候，常常搞不清楚今天哪條纜車有開、夜滑到幾點、錯過接駁車要怎麼辦。官網不是沒有寫，是我站在雪地裡、戴著手套，真的找不到。後來乾脆自己做一個，打開就看得到，不用登入，也不用先研究半天。
+北海道雪場的資訊散在各個官網，出發前要查今天哪裡有開、纜車狀態、夜滑時間、接駁車和天氣，常常要開很多頁面慢慢對。我把這些有用的資訊整理在同一個地方，希望大家行前準備的時候輕鬆一點，到了雪場也比較安心。
 
 免費、可以離線、24 種語言。Free, no login, works offline, 24 languages.
 
@@ -18,26 +18,28 @@
 
 靈感來自二世谷一家滑雪旅館的白板。上面沒有人填數字，住客就自己寫上「龍捲風等級」和「最高！！」。
 
-我很喜歡那種感覺，所以數字補回來了，塗鴉也留著：風越大，圈圈越多；接近 0 度，雪花裡會多一滴水。
+我很喜歡那種感覺，所以把數字補回來，塗鴉也留著：風越大，圈圈越多；接近 0 度，雪花裡會多一滴水。
 
 *Inspired by a whiteboard in a Niseko ski lodge. Nobody had filled in the numbers, so guests filled it with "tornado level" and 最高!! We brought the numbers back, and kept the doodles.*
 
-設好「我的地點」，打開就先看到離你最近的雪場看板；沒設就先看地圖。數字只用雪場官方回報，官方沒寫的地方，我就老實寫「?」，不幫它編。
+設好「我的地點」，打開就先看到離你最近的雪場看板；沒設就先看地圖。數字只用雪場官方回報，官方沒寫的地方，就寫「?」，不自己猜。
 
 目前有 19 個看板：二世谷四區、留壽都、Kiroro、札幌國際、手稻、Onze、盤溪、藻岩山、富良野、Tomamu、Sahoro、神居、旭岳、黑岳、Mt. Racey 和函館七飯，左右滑就能換。
 
 Set "My place" and the app opens on the board of your nearest ski area. Without it, the map comes first. Numbers come only from the official report; a blank stays a "?".
 
-## 它到底能幹嘛
+## 可以查什麼
 
-- **今天去哪滑**：哪個雪場有開、日場和夜滑到幾點。陣風 50 km/h 以上，我就不推薦你硬上，會改列附近比較有機會的雪場。
-- **纜車有沒有開**：23 個雪場的官方逐條狀態，顏色和斑馬紋跟官網一樣。旭之丘和 Canmore 的官網沒有逐條狀態，我也沒辦法變出來。
-- **怎麼回去**：二世谷四區的滑行、步行和接駁車路線，連最晚幾點要出發都寫給你。滑太開心忘記時間，至少不要回不了飯店。
-- **其他會用到的**：找平花、找粉雪、雪票、教練、美食、緊急電話。站在雪地裡需要什麼，就按什麼。
+- **今天去哪滑**：哪個雪場有開、日場和夜滑到幾點。遇到暴風雪或陣風 50 km/h 以上的天氣，會提醒你，並列出附近可以考慮的替代雪場，方便行前先準備、調整計畫。
+- **纜車有沒有開**：23 個雪場的官方逐條狀態，顏色和斑馬紋跟官網一樣。旭之丘和 Canmore 的官網沒有逐條狀態。
+- **怎麼回去**：二世谷四區的滑行、步行和接駁車路線，也會寫最晚幾點要出發。
+- **天氣和粉雪預報**：風、雪和粉雪的預報，幫助大家出發前判斷要帶什麼、去哪裡比較合適。
+- **走丟的時候**：緊急頁面會顯示你的座標和定位時間，可以把位置傳給朋友，讓朋友知道你在哪裡；打電話求助時，也可以把座標唸給對方聽。
+- **其他資訊**：找平花、雪票、教練、美食和緊急電話。
 
 ## English
 
-I'm Marcus. I first made this for myself, because standing in the snow with gloves on, trying to work out which lifts were running and when the last shuttle left, was not working for me.
+I'm Marcus. I put this map together to share useful Hokkaido ski information in one place, so it's easier to prepare before a trip and easier to check conditions when you arrive.
 
 It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and who to call in an emergency. It runs on GitHub alone. No server or home computer is involved.
 
@@ -50,9 +52,9 @@ It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23
 
 - 二世谷四區：在雪場時，手機每分鐘直接讀官方看板；在家看的是 GitHub 代讀的共用檔，人再多也不會塞爆雪場的看板。
 - Kiroro、Sahoro、Mt. Racey、盤溪：共用檔太舊時，手機會直接讀官方看板。
-- 超過 15 分鐘沒讀到的狀態不算數，我會寫「未確認」。不知道就是不知道，不要裝知道。
+- 超過 15 分鐘沒讀到的狀態不算數，會寫「未確認」。
 - 其他雪場的官網不允許別的網頁讀取，所以由 [`lift status`](.github/workflows/status.yml) 代讀。
-- 風和雪的預報是 Open-Meteo，不是實測。預報說有粉雪，不代表你下去一定有。
+- 風和雪的預報是 Open-Meteo，不是實測，出發前可以參考，到了現場還是要看實際天氣。
 
 ## 自己跑
 
@@ -68,23 +70,23 @@ python -m http.server -d dist 8000
 
 Fork 之後要自己開 Pages 和狀態代讀，步驟在 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 發現我寫錯了
+## 一起把資訊補好
 
-時間、狀態、電話不對，拜託直接[開一張 issue](https://github.com/marcourageous/ski/issues/new/choose)告訴我。雪場的資訊會變，我一個人盯不完所有官網。
+如果發現時間、狀態或電話不對，歡迎[開一張 issue](https://github.com/marcourageous/ski/issues/new/choose)告訴我。雪場資訊會變，大家一起更新，這個地圖才會一直有用。
 
 要改程式，先看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 隱私
 
-這個專案沒有自己的伺服器，也不收集你的名字、位置、住處或行程。那些東西留在你自己的手機就好，不用交給我。
+這個專案沒有自己的伺服器，也不收集你的名字、位置、住處或行程，這些只存在你自己的手機。把座標傳給朋友，是你自己按下分享時才會傳出去。
 
 有三種情況，手機會直接問外部服務，內容不經過我們：搜尋地址時，把輸入的字送到國土地理院和 Photon；設了「我的地點」時，把座標送到 OSRM 算開車路線、送到 Open-Meteo 查當地預報。不設就不會送。
 
 正式網站有匿名統計：開啟、功能、看了哪個雪場、語言、地區、版本、分享代號。可以在 App 裡關掉；瀏覽器要求不追蹤時預設不送。原始碼不含統計金鑰，fork 不會送出任何資料。
 
-## 安全，先講清楚
+## 安全
 
-這不是官方 App，也不是雪場或救難單位的產品。**山上一律以現場標誌和巡邏隊指示為準。** App 寫有開，現場拉繩就是沒開，不要跟繩子吵架。
+這不是官方 App，也不是雪場或救難單位的產品。**山上一律以現場標誌和巡邏隊指示為準。**
 
 禁區範圍、行走時間、坡度都是約略值。緊急電話只是告訴你打給誰，這個 App 不會通知任何人，也不能救人。
 
