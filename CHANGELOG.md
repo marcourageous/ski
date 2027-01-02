@@ -3,6 +3,7 @@
 ## v1.20.4（2027-01-02）
 
 - 網址改成 https://marcourageous.github.io/yukiban/ ，原始碼搬到 github.com/marcourageous/yukiban。舊網址會自動轉過去。
+- Ground Tricks 1001 是另一個專案，從這裡移除。
 
 ## v1.20.3（2027-01-02）
 
