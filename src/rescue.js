@@ -28,20 +28,23 @@ function powderSafety(k){
 // Shown on the home page and the emergency page, never folded away.
 const unofficial=()=>`<div class="note"><b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。<a href="https://github.com/marcourageous/ski/issues/new/choose" target="_blank" rel="noopener">回報錯誤 ↗</a></div>`;
 // This page must never look like help is on the way. The app alerts nobody: calling, or asking someone on the spot, does.
-// Numbers and places only from each resort's own site, map or safety sheet. Checked 2027-01-01; recheck every season.
+// Numbers and places only from each resort's own site, map or safety sheet. Checked 2027-01-02; recheck every season.
 // p patrol room or direct patrol line. e the number the resort itself prints for accidents. o main line, which is not patrol.
 // st patrol or first-aid stations, as written on the resort's map. Numbers seen only on travel sites are left out.
+// Teine, Racey, Greenpia, Asarigawa: marks on the course map. Kokusai: 2026-27 map. Sahoro: /winter/ski "スキーパトロール室・救護室".
 // Moiwa: Niseko Rules 2026-27. Kamui: "パトロール直通", /today/. Kiroro: Ski Guide 2026-27 "緊急連絡番号 … パトロール室".
-// Furano: 2026-27 map "Ski Patrol (direct)". Tomamu: 2026-27 map "非常時の緊急連絡". Pippu: course guide "スキー場内での事故の際は".
+// Furano: both 2026-27 maps print the ski area office (f), but the patrol line differs: pj on the Japanese map (file.jsp?id=530420),
+// pe on the English one (en/ski/furano/mountain_map.jpg). Until the resort says which is right, show the office first and both lines.
+// Asahidake (lost): the resort's "tasukaru map" says to call 110 when lost or in distress. Tomamu: 2026-27 map "非常時の緊急連絡". Pippu: course guide "スキー場内での事故の際は".
 // Kurodake: 2025 map, "スキー場管理区域外での緊急通報先は警察へ 110".
 const PATROL={
- mo:{p:"0136-59-2511"},km:{p:"0166-72-2311"},ki:{p:"0135-34-7175"},fu:{p:"080-8299-1223",o:"0167-22-1119"},
+ mo:{p:"0136-59-2511"},km:{p:"0166-72-2311"},ki:{p:"0135-34-7175"},fu:{f:"0167-22-1119",pj:"090-3391-3340",pe:"080-8299-1223"},
  tm:{e:"0167-58-1220",o:"0167-58-1111"},pp:{e:"0166-85-3056",st:"Center House"},
  ru:{o:"0136-46-3331",st:"Mt. Isola (top) · Isola No.4 Quad (base) · Steamboat · Isola 2000 · Lone Pine · Highland Lodge"},
  te:{o:"011-682-6000",st:"Mt. Teine (top) · Highland Patrol Center · Olympia Patrol Station"},
  ko:{o:"011-598-4511",st:"Ski Center"},sa:{o:"0156-64-4121",st:"Gondola Station 1F"},ra:{o:"0123-57-7766",st:"Center House"},
- ar:{o:"0134-54-0101",st:"Rental House"},gp:{o:"01374-5-2277",st:"Lift ticket building"},kd:{o:"01658-5-3031",out:1},
- on:{o:"0134-62-2228"},ba:{o:"011-641-0071"},mw:{o:"050-3662-8715"},tg:{o:"0134-33-7381"},cm:{o:"0166-82-5001"},ad:{o:"0166-68-9111"},
+ ar:{o:"0134-54-0101",st:"Next to Rental House"},gp:{o:"01374-5-2277",st:"Lift ticket building"},kd:{o:"01658-5-3031",out:1},
+ on:{o:"0134-62-2228"},ba:{o:"011-641-0071"},mw:{o:"050-3662-8715"},tg:{o:"0134-33-7381"},cm:{o:"0166-82-5001"},ad:{o:"0166-68-9111",lost:1},
  nn:{o:"0138-67-3355"},pr:{o:"0137-83-7111"},ny:{o:"01654-2-1180"},as:{o:"0136-23-2743"}
 };
 const callA=(n,t)=>`<a class="call" href="tel:${n.replace(/-/g,"")}">${t}<span>${n}</span></a>`;
@@ -66,7 +69,9 @@ function sosText(r){
  const parts=[sosJapanese[r.kind]];
  if(note)parts.push(note);
  // A friend may be able to call. 119 only works from inside Japan.
- if(r.kind<2)parts.push(String.raw`日本にいる方は119番に通報してください。 / If you are in Japan, please call 119 for me.`);
+ // Lost: police (110) or fire (119) both send rescue. Hurt: 119.
+ if(r.kind===0)parts.push(String.raw`日本にいる方は110番か119番に通報してください。 / If you are in Japan, please call 110 or 119 for me.`);
+ if(r.kind===1)parts.push(String.raw`日本にいる方は119番に通報してください。 / If you are in Japan, please call 119 for me.`);
  if(sosTimeOK(m)){
   const a=m.lat.toFixed(5),b=m.lon.toFixed(5);
   parts.push(`GPS ±${Math.ceil(m.acc)} m · ${stamp(m.at)}`,`${a}, ${b}`);
@@ -81,7 +86,7 @@ function sosLocals(k){
  if(k==="ns")return `<div class="patrols">${callA("0136-22-3760","比羅夫 Grand Hirafu")}${callA("0136-23-0104","花園 Hanazono")}${callA("0136-44-2211","Niseko Village")}${callA("0136-58-2080","安努普利")}</div><p class="mut"><a target="_blank" rel="noopener noreferrer" href="https://www.town.niseko.lg.jp/resources/output/contents/image/release/3161/60219/nisekorules2026-2027%28J-E%29ura.jpg">Niseko Rules 2026–27</a></p>`;
  const r=rR(k);if(!r)return "";
  const x=PATROL[k]||{},own=x.p||x.e,n=esc(r.n),web=`<a target="_blank" rel="noopener noreferrer" href="${esc(r.u)}">雪場官網 ↗</a>`;
- return `${own?`<div class="patrols">${callA(own,x.p?`${n} 巡邏隊`:`${n} 緊急聯絡電話`)}</div>`:`<p>${n}：這裡沒有官方的巡邏隊電話，請打 119。${web}</p>`}${x.out?`<p>${"雪場範圍外出事：打 110 報警。"}</p>`:""}${x.st?`<p><b>${"巡邏站、救護室："}</b><bdi dir="ltr">${x.st}</bdi></p>`:""}${x.o?`<div class="mainLine">${callA(x.o,"雪場總機，不是巡邏隊")}</div>`:""}`;
+ return `${x.lost?`<p><b>${"官方寫明：迷路或山難請打 110（警察）。"}</b></p>`:""}${x.f?`<div class="patrols">${callA(x.f,`${n} 雪場事務所`)}${callA(x.pj,"巡邏隊直通（日文版官方地圖）")}${callA(x.pe,"巡邏隊直通（英文版官方地圖）")}</div><p>${"兩份官方地圖的巡邏隊電話不同，我們無法確認哪支對。先打事務所；沒人接就打 119。"}</p>`:own?`<div class="patrols">${callA(own,x.p?`${n} 巡邏隊`:`${n} 緊急聯絡電話`)}</div>`:`<p>${n}：我們沒找到官方公開的巡邏隊電話，請打 119。${web}</p>`}${x.out?`<p>${"雪場範圍外出事：打 110 報警。"}</p>`:""}${x.st?`<p><b>${"巡邏站、救護室："}</b><bdi dir="ltr">${x.st}</bdi></p>`:""}${x.o?`<div class="mainLine">${callA(x.o,"雪場總機，不是巡邏隊")}</div>`:""}`;
 }
 // Standing in a resort: show that resort's patrol first.
 function sosHere(){
@@ -93,10 +98,10 @@ function sosPanel(k){
  const m=st.pin;
  const fix=m&&!RZ&&[m.x,m.y].every(Number.isFinite)?`<div class="meta">手動標記</div><bdi class="xy" dir="ltr">${(D.o[0]-m.y/D.o[3]).toFixed(5)}, ${(D.o[1]+m.x/D.o[2]).toFixed(5)}</bdi>`:fixText(st.me);
  return `<div class="sosTop">這個 App 不會通知任何人。請現在打電話。</div>
- <div class="quickCall"><a class="call" href="tel:119">救護車・消防<span>119</span></a><a class="call" href="tel:110">警察・事故<span>110</span></a></div>
+ <div class="quickCall"><a class="call" href="tel:119">受傷・救護車、消防<span>119</span></a><a class="call" href="tel:110">迷路、受困・警察<span>110</span></a></div>
  <div id="snowHelp"><label>雪場巡邏隊<select id="resortHelp">${pmAllR().map(r=>`<option value="${r.k}" ${r.k===k?"selected":""}>${esc(r.n)}</option>`).join("")}</select></label><div id="localHelp">${sosLocals(k)}</div></div>
- <h3>打不通，或不能打？</h3><ul class="sosNo"><li><b>請纜車人員或附近任何人幫你打。</b>有些旅遊用 eSIM 只能上網，打不了 119。</li><li><b>完全沒有訊號：</b>iPhone 14 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。<a href="https://support.apple.com/101573" target="_blank" rel="noopener noreferrer">Apple ↗</a></li></ul>
- <h3>告訴救援人員你在哪</h3><p>先打電話，不用等定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。</p>
+ <h3>打不通，或不能打？</h3><ul class="sosNo"><li><b>請纜車人員或附近任何人幫你打。</b>有些旅遊用 eSIM 只能上網，打不了 119。</li><li><b>完全沒有訊號：</b>iPhone 14 (iOS 17.6+) 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。<a href="https://support.apple.com/101573" target="_blank" rel="noopener noreferrer">Apple ↗</a></li></ul>
+ <h3>告訴救援人員你在哪</h3><p>先打電話，不用等手機定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。</p>
  <div class="fix"><div id="fix">${fix}</div><div class="mut" id="fixMsg" role="status"></div></div>
  <div class="acts sosBtns"><button class="bt" data-a="sos">重新定位</button></div>
  <details class="fo" data-k="jaf"><summary>車子拋錨，沒有人受傷</summary><div id="roadHelp">${callA("0570-00-8139","JAF")}<a href="https://jaf.or.jp/common/call-road-service/web" target="_blank" rel="noopener noreferrer">JAF 線上請求道路救援 ↗</a><p class="mut">通話及救援可能收費。有人受傷請先打 119。</p></div></details>`;

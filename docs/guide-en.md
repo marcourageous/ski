@@ -56,12 +56,12 @@ In the “At the resort” view, Niseko's status comes straight from the resort 
 
 The red button on the left, in both views. **The app alerts nobody and can't rescue anyone.** It only shows who to call.
 
-1. **Call.** Ambulance and fire 119, police 110, or the resort's ski patrol. Don't wait for a GPS fix.
+1. **Call.** Injured: 119 (ambulance, fire). Lost or stranded: 110 (police). Or the resort's ski patrol. Don't wait for a GPS fix.
 2. **No answer, or can't call?** Ask lift staff or anyone nearby to call for you. Some travel eSIMs are data-only and can't call 119, so check before your trip.
 3. **No signal at all?** In Japan, iPhone 14 or later can text emergency services by satellite, outdoors with a clear view of the sky.
 4. The page shows your position and when it was taken, so you can read it out on the phone.
 
-Only numbers published by the resorts are listed: Niseko's four areas, Moiwa, Kiroro, Furano, Tomamu, Kamui and Pippu. Everywhere else, call 119. The page also gives the resort's main line, which is not ski patrol, and patrol station locations where the official map shows them.
+Only numbers published by the resorts are listed: Niseko's four areas, Moiwa, Kiroro, Furano, Tomamu, Kamui and Pippu. Furano's two official maps print different patrol numbers, so its office comes first and both are shown. Everywhere else we found none, so call 119; Asahidake officially says to call 110 if lost or in distress. The page also gives the resort's main line, which is not ski patrol, and patrol station locations where the official map shows them.
 
 At the bottom you can send your position to a friend. **That is not a rescue request.** They may not see it, and nobody will be sent to help you.
 
