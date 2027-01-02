@@ -571,7 +571,6 @@ hdnree|<b>Go toward lights and lift lines.</b> Follow a groomed run downhill and
 1ecxpa9|Call (dial directly within Japan)
 18b3lf8|Hirafu, Grand Hirafu
 va7gek|Hanazono
-1sdxu80|Ambulance and fire
 rs0piq|Police
 1c0grm4|The numbers for the four resorts are from their official sites. Hanazono lessons and guides 0136-21-6688, rental 0136-23-0911.
 1wtavv7|Where to ski
@@ -1078,7 +1077,6 @@ ry7v3v|Snow SOS
 1pohua5|In Niseko? Emergency numbers for the four areas
 13rrzop|{0} · Patrol number unverified.
 8cm1ho|Official resort site ↗
-h3z9mn|Police / accident
 mgpxl5|Request JAF road service online ↗
 12srjma|Charges may apply for calls and service. For injuries call 119 first.
 c80tx4|Preview SOS text
@@ -1186,14 +1184,11 @@ mlje1|<b>An unofficial personal project, not an app by any resort or rescue serv
 y463w7|Position from {0}. You may have moved.
 g7nu1k|Hurt or trapped
 dgzmwr|{0} ski patrol
-1u8zzdr|{0}: no official ski patrol number here. Call 119. {1}
 19xggoj|This app does not alert anyone. Call now.
 m8vb7v|Ski patrol
 948u7n|No answer, or can't call?
 15tuieg|<b>Ask lift staff or anyone nearby to call for you.</b> Some travel eSIMs are data-only and cannot call 119.
-11ubmu9|<b>No signal at all:</b> in Japan, iPhone 14 or later can text emergency services by satellite. You must be outdoors with a clear view of the sky. Not available on iPhones bought in mainland China and some other countries. Those bought in Hong Kong or Macao need iPhone 16e or later.
 11eserr|Tell rescuers where you are
-rn1s4s|Call first. Do not wait for your location. Say the run name or lift tower number you can see. Do not duck under ropes or cut into trees or valleys.
 1iv99wb|Car broken down, nobody hurt
 17d6wd2|Tell a friend where I am
 yd8mdw|<b>This is not a rescue request.</b> Your friend may not see it, and nobody will be sent to help you.
@@ -1204,3 +1199,13 @@ tih3pe|Phone numbers for use in Japan
 j8345j|Accident outside the ski area boundary: call 110 (police).
 1um5ib1|Patrol or first-aid stations: 
 tylk39|Resort main line, not ski patrol
+17hkfsr|Injured: ambulance, fire
+wa9vit|Lost or stranded: police
+1sli50h|{0}: we found no public ski patrol number. Call 119. {1}
+1woxkzb|Official advice: if lost or in distress on the mountain, call 110 (police).
+1qshm3f|{0} ski area office
+1dft5sl|Ski patrol direct (Japanese official map)
+ah4j3d|Ski patrol direct (English official map)
+1l2hqoy|The two official maps give different patrol numbers, and we cannot confirm which is right. Call the office first. No answer? Call 119.
+uijdiq|Call first. Don't wait for GPS. Say the run name or lift tower number you can see. Do not duck under ropes or cut into trees or valleys.
+1yy6ilc|<b>No signal at all:</b> in Japan, iPhone 14 (iOS 17.6+) or later can text emergency services by satellite. You must be outdoors with a clear view of the sky. Not available on iPhones bought in mainland China and some other countries. Those bought in Hong Kong or Macao need iPhone 16e or later.

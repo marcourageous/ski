@@ -6312,6 +6312,36 @@
 "t": "ui"
 },
 {
+"id": "1woxkzb",
+"zh": "官方寫明：迷路或山難請打 110（警察）。",
+"en": "Official advice: if lost or in distress on the mountain, call 110 (police).",
+"t": "ui"
+},
+{
+"id": "1qshm3f",
+"zh": "{0} 雪場事務所",
+"en": "{0} ski area office",
+"t": "ui"
+},
+{
+"id": "1dft5sl",
+"zh": "巡邏隊直通（日文版官方地圖）",
+"en": "Ski patrol direct (Japanese official map)",
+"t": "ui"
+},
+{
+"id": "ah4j3d",
+"zh": "巡邏隊直通（英文版官方地圖）",
+"en": "Ski patrol direct (English official map)",
+"t": "ui"
+},
+{
+"id": "1l2hqoy",
+"zh": "兩份官方地圖的巡邏隊電話不同，我們無法確認哪支對。先打事務所；沒人接就打 119。",
+"en": "The two official maps give different patrol numbers, and we cannot confirm which is right. Call the office first. No answer? Call 119.",
+"t": "ui"
+},
+{
 "id": "dgzmwr",
 "zh": "{0} 巡邏隊",
 "en": "{0} ski patrol",
@@ -6324,9 +6354,9 @@
 "t": "ui"
 },
 {
-"id": "1u8zzdr",
-"zh": "{0}：這裡沒有官方的巡邏隊電話，請打 119。{1}",
-"en": "{0}: no official ski patrol number here. Call 119. {1}",
+"id": "1sli50h",
+"zh": "{0}：我們沒找到官方公開的巡邏隊電話，請打 119。{1}",
+"en": "{0}: we found no public ski patrol number. Call 119. {1}",
 "t": "ui"
 },
 {
@@ -6354,15 +6384,15 @@
 "t": "ui"
 },
 {
-"id": "1sdxu80",
-"zh": "救護車・消防",
-"en": "Ambulance and fire",
+"id": "17hkfsr",
+"zh": "受傷・救護車、消防",
+"en": "Injured: ambulance, fire",
 "t": "ui"
 },
 {
-"id": "h3z9mn",
-"zh": "警察・事故",
-"en": "Police / accident",
+"id": "wa9vit",
+"zh": "迷路、受困・警察",
+"en": "Lost or stranded: police",
 "t": "ui"
 },
 {
@@ -6384,9 +6414,9 @@
 "t": "ui"
 },
 {
-"id": "11ubmu9",
-"zh": "<b>完全沒有訊號：</b>iPhone 14 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。",
-"en": "<b>No signal at all:</b> in Japan, iPhone 14 or later can text emergency services by satellite. You must be outdoors with a clear view of the sky. Not available on iPhones bought in mainland China and some other countries. Those bought in Hong Kong or Macao need iPhone 16e or later.",
+"id": "1yy6ilc",
+"zh": "<b>完全沒有訊號：</b>iPhone 14 (iOS 17.6+) 以上在日本可以用衛星傳訊給緊急單位，要在戶外、看得到天空。在中國大陸等地買的不能用，在香港、澳門買的要 iPhone 16e 以上。",
+"en": "<b>No signal at all:</b> in Japan, iPhone 14 (iOS 17.6+) or later can text emergency services by satellite. You must be outdoors with a clear view of the sky. Not available on iPhones bought in mainland China and some other countries. Those bought in Hong Kong or Macao need iPhone 16e or later.",
 "t": "ui"
 },
 {
@@ -6396,9 +6426,9 @@
 "t": "ui"
 },
 {
-"id": "rn1s4s",
-"zh": "先打電話，不用等定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。",
-"en": "Call first. Do not wait for your location. Say the run name or lift tower number you can see. Do not duck under ropes or cut into trees or valleys.",
+"id": "uijdiq",
+"zh": "先打電話，不用等手機定位。說出看得到的雪道名稱或纜車塔號碼。不要鑽繩子，不要往樹林或山谷切。",
+"en": "Call first. Don't wait for GPS. Say the run name or lift tower number you can see. Do not duck under ropes or cut into trees or valleys.",
 "t": "ui"
 },
 {

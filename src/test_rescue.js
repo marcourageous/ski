@@ -26,20 +26,25 @@ async function test(){
   const h=html(),at=s=>{const i=h.indexOf(s);assert(i>=0,s);return i};
   assert(at("不會通知任何人")<at('tel:119')&&at('tel:119')<at('id="localHelp"')&&at('id="localHelp"')<at("請纜車人員或附近任何人幫你打")&&at("請纜車人員或附近任何人幫你打")<at("這不是求救"));
   assert(at("這不是求救")<at('data-a="sosShare"')&&h.includes("非官方")&&!/SOS|已通知|求救信號/.test(h));
-  const x=run("PATROL")[k],own=x&&(x.p||x.e),tel=n=>`href="tel:${n.replace(/-/g,"")}"`;
+  const x=run("PATROL")[k],own=x&&(x.p||x.e||x.f),tel=n=>`href="tel:${n.replace(/-/g,"")}"`;
   // Every open resort has something official. A main line is never shown as patrol.
   assert(k==="ns"||k==="nv"||x,k);
   if(k!=="ns"){
-   assert.equal(h.includes("沒有官方的巡邏隊電話，請打 119"),!own,k);if(own)assert(h.includes(tel(own)),k);
+   assert.equal(h.includes("我們沒找到官方公開的巡邏隊電話，請打 119"),!own,k);if(own)assert(h.includes(tel(own)),k);
    assert.equal(h.includes("雪場總機，不是巡邏隊"),!!x?.o,k);if(x?.o)assert(h.includes(tel(x.o)+">雪場總機，不是巡邏隊<"),k);
    if(x?.st)assert(h.includes(x.st),k);
+   assert.equal(h.includes("迷路或山難請打 110"),k==="ad",k);
+   // Two official numbers that disagree: the office both maps print comes first, and the page says so.
+   assert.equal(h.includes("兩份官方地圖的巡邏隊電話不同"),k==="fu",k);
+   if(k==="fu")assert(at(tel(x.f))<at(tel(x.pj))&&at(tel(x.pj))<at(tel(x.pe))&&at(tel(x.pe))<at("先打事務所；沒人接就打 119"));
   }
   seenOpen+=seen;
  }
  assert.equal(seenOpen+seen+copies.length+sent.length,0);
  // The numbers themselves, so a typing slip cannot go out.
- const P=run("PATROL");assert.deepEqual(Object.fromEntries(Object.keys(P).filter(k=>P[k].p||P[k].e).sort().map(k=>[k,P[k].p||P[k].e])),{fu:"080-8299-1223",ki:"0135-34-7175",km:"0166-72-2311",mo:"0136-59-2511",pp:"0166-85-3056",tm:"0167-58-1220"});
- assert(Object.values(P).flatMap(x=>[x.p,x.e,x.o]).filter(Boolean).every(n=>/^0\d{1,4}-\d{1,4}-\d{4}$/.test(n)&&[10,11].includes(n.replace(/-/g,"").length)));
+ const P=run("PATROL");assert.deepEqual(Object.fromEntries(Object.keys(P).filter(k=>P[k].p||P[k].e).sort().map(k=>[k,P[k].p||P[k].e])),{ki:"0135-34-7175",km:"0166-72-2311",mo:"0136-59-2511",pp:"0166-85-3056",tm:"0167-58-1220"});
+ assert.deepEqual([P.fu.f,P.fu.pj,P.fu.pe],["0167-22-1119","090-3391-3340","080-8299-1223"]);
+ assert(Object.values(P).flatMap(x=>[x.p,x.e,x.o,x.f,x.pj,x.pe]).filter(Boolean).every(n=>/^0\d{1,4}-\d{1,4}-\d{4}$/.test(n)&&[10,11].includes(n.replace(/-/g,"").length)));
  console.log(all.length,"cards,",maps,"local maps, silent open");
  reset();st.pin=null;
  const blocked=m=>{
@@ -68,6 +73,7 @@ async function test(){
  assert.equal(sent[0],copies[0]);assert.equal(sent[0],el("helpText").textContent);
  assert.match(sent[0],/雪山.*\nTEST A\n日本にいる方は119番.*call 119 for me\.\nGPS ±9 m.*\n42.86000, 140.68000/);
  assert(!/已送達|已送出/.test(el("helpStatus").textContent));
+ mode(0);assert.match(el("helpText").textContent,/110番か119番.*call 110 or 119 for me/);
  mode(2);await share();assert.match(sent[1],/ロードサービス/);assert(!/119番/.test(sent[1]));
  // An old position stays, says when it is from, and says the person may have moved.
  assert(!/Last known/.test(sent[1]));
