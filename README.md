@@ -6,7 +6,7 @@
 
 **[使用說明](docs/guide.md) / [How to use it](docs/guide-en.md)**
 
-我是 Marcus。這個地圖是我整理來分享給大家用的。
+這個地圖是整理來分享給大家用的。
 
 北海道雪場的資訊散在各個官網，出發前要查今天哪裡有開、纜車狀態、夜滑時間、接駁車和天氣，常常要開很多頁面慢慢對。我把這些有用的資訊整理在同一個地方，希望大家行前準備的時候輕鬆一點，到了雪場也比較安心。
 
@@ -39,7 +39,7 @@ Set "My place" and the app opens on the board of your nearest ski area. Without 
 
 ## English
 
-I'm Marcus. I put this map together to share useful Hokkaido ski information in one place, so it's easier to prepare before a trip and easier to check conditions when you arrive.
+This map brings useful Hokkaido ski information together in one place, so it's easier to prepare before a trip and easier to check conditions when you arrive.
 
 It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23 of them, day and night closing times, run slopes, shuttle routes in Niseko, a powder forecast and who to call in an emergency. It runs on GitHub alone. No server or home computer is involved.
 
