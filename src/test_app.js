@@ -503,7 +503,7 @@ async function reviewTests(){
    t("手稻重新整理：沒變、變了幾條都說清楚",()=>same&&text(r.after).includes("1 條狀態有變")&&text(r.after).includes("開 0／1 條"));
    file=0;r=await press("te");t("手稻重新整理：讀不到就說讀不到，剛讀到的仍在",()=>text(r.after).includes("讀不到官網")&&text(r.after).includes("開 0／1 條"));
    state="OPERATING";a.OS.r={};r=await press("ki");t("Kiroro：代讀檔讀不到，手機直接讀官方看板",()=>/已更新/.test(text(r.after))&&text(r.after).includes("開 1／1 條"));
-   t("雪場狀態只從 GitHub 和官方看板讀，不靠任何家用電腦",()=>urls.length>0&&urls.every(u=>u.startsWith("https://raw.githubusercontent.com/marcourageous/ski/status/status.js?")||u.startsWith("https://web-api.yukiyama.biz/")||u.startsWith("https://www.kiroro")||u.startsWith("https://api.open-meteo.com/"))||(console.log(urls),false));
+   t("雪場狀態只從 GitHub 和官方看板讀，不靠任何家用電腦",()=>urls.length>0&&urls.every(u=>u.startsWith("https://raw.githubusercontent.com/marcourageous/yukiban/status/status.js?")||u.startsWith("https://web-api.yukiyama.biz/")||u.startsWith("https://www.kiroro")||u.startsWith("https://api.open-meteo.com/"))||(console.log(urls),false));
    env.navigator={onLine:false};r=await press("te");t("手稻重新整理：沒網路直說",()=>text(r.after).includes("沒有網路"));
    env.navigator={onLine:true};file=1;calls=0;a.RB.at=0;a.OS.r={};await a.rLive("te");const c1=calls;await a.rLive("te");t("自動讀取：一分鐘內不重複讀",()=>c1===1&&calls===1);
   }finally{env.navigator=nav;env.fetch=f;doc2.createElement=ce;doc2.head=head;a.OS.r={};Object.assign(a.RB,{k:"",load:0,at:0,msg:null});FD.t=NOW}

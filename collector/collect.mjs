@@ -5,7 +5,7 @@
 // 官網有些狀態只畫在動畫線條上（class），沒有文字，所以要讀 class。沒看過的狀態一律報錯，不猜。
 import fs from"node:fs";import path from"node:path";import{fileURLToPath,pathToFileURL}from"node:url";
 // Says who is asking, so a resort can contact the project instead of guessing.
-const UA={"User-Agent":`Mozilla/5.0 (compatible; ski-map status reader; +https://github.com/${process.env.GITHUB_REPOSITORY||"marcourageous/ski"})`};
+const UA={"User-Agent":`Mozilla/5.0 (compatible; ski-map status reader; +https://github.com/${process.env.GITHUB_REPOSITORY||"marcourageous/yukiban"})`};
 // One short hiccup should not turn a resort into "unknown", so try twice.
 const grab=async u=>{for(let i=0;;i++)try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(14000)});if(!r.ok)throw Error("HTTP "+r.status);return await r.text()}catch(e){if(i)throw e;await new Promise(r=>setTimeout(r,2500))}};
 export const jst=(t=Date.now())=>new Date(t+324e5).toISOString().slice(0,16).replace("T"," ");

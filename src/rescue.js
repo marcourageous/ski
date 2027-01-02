@@ -26,7 +26,7 @@ function powderSafety(k){
  return `<div class="snowSafety">只滑開放雪道，勿跨繩。${k==="ns"?'<a target="_blank" rel="noopener noreferrer" href="https://www.niseko.ne.jp/en/niseko-avalanche-report/">官方雪崩公告與 Gate ↗</a>':"新雪評分不代表安全。"}</div>`;
 }
 // Shown on the home page and the emergency page, never folded away.
-const unofficial=()=>`<div class="note"><b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。<a href="https://github.com/marcourageous/ski/issues/new/choose" target="_blank" rel="noopener">回報錯誤 ↗</a></div>`;
+const unofficial=()=>`<div class="note"><b>非官方的個人專案，不是雪場或救難單位的 App。</b>資料可能有錯或過期，一律以現場標誌、工作人員和巡邏隊為準。<a href="https://github.com/marcourageous/yukiban/issues/new/choose" target="_blank" rel="noopener">回報錯誤 ↗</a></div>`;
 // This page must never look like help is on the way. The app alerts nobody: calling, or asking someone on the spot, does.
 // Numbers and places only from each resort's own site, map or safety sheet. Checked 2027-01-02; recheck every season.
 // p patrol room or direct patrol line. e the number the resort itself prints for accidents. o main line, which is not patrol.

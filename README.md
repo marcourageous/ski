@@ -2,7 +2,7 @@
 
 ![cover](src/cover.png)
 
-**打開就能用 / Open the map: https://marcourageous.github.io/ski/**
+**打開就能用 / Open the map: https://marcourageous.github.io/yukiban/**
 
 **[使用說明](docs/guide.md) / [How to use it](docs/guide-en.md)**
 
@@ -63,7 +63,7 @@ It's a single-page map of 26 Hokkaido ski areas: official per-lift status for 23
 - **At the resort**: lifts in the same colours as the official site, run steepness, toilets, food, shuttles and live cameras. If a status hasn't been read for over 15 minutes, it says so instead of showing old news as live.
 - **If something goes wrong**: call 119 if you're injured, 110 if you're lost or stranded. The page lists ski patrol numbers only where the resort publishes one, and shows your coordinates so you can read them out. **The map does not alert anyone. Sending your location to a friend is not a call for help.**
 
-Spotted a wrong time, status or phone number? [Open an issue](https://github.com/marcourageous/ski/issues/new/choose) and we'll fix it together.
+Spotted a wrong time, status or phone number? [Open an issue](https://github.com/marcourageous/yukiban/issues/new/choose) and we'll fix it together.
 
 ## 怎麼運作
 
@@ -94,7 +94,7 @@ Fork 之後要自己開 Pages 和狀態代讀，步驟在 [CONTRIBUTING.md](CONT
 
 ## 一起把資訊補好
 
-如果發現時間、狀態或電話不對，歡迎[開一張 issue](https://github.com/marcourageous/ski/issues/new/choose)告訴我。雪場資訊會變，大家一起更新，這個地圖才會一直有用。
+如果發現時間、狀態或電話不對，歡迎[開一張 issue](https://github.com/marcourageous/yukiban/issues/new/choose)告訴我。雪場資訊會變，大家一起更新，這個地圖才會一直有用。
 
 要改程式，先看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

@@ -91,6 +91,6 @@
 
 **換語言？** 右邊的地球按鈕，有 24 種。
 
-**你們會知道我住哪嗎？** 不會。住處和行程只存在你的手機。查地址和算車程時，會把那個地點送到地圖服務去查，詳細寫在 [README](https://github.com/marcourageous/ski#隱私)。
+**你們會知道我住哪嗎？** 不會。住處和行程只存在你的手機。查地址和算車程時，會把那個地點送到地圖服務去查，詳細寫在 [README](https://github.com/marcourageous/yukiban#隱私)。
 
-**發現寫錯了？** [告訴我們](https://github.com/marcourageous/ski/issues/new/choose)。
+**發現寫錯了？** [告訴我們](https://github.com/marcourageous/yukiban/issues/new/choose)。

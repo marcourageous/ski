@@ -123,7 +123,7 @@ async function gOff(){
  try{await(gOff.pending=Promise.allSettled([kiroroSnow(),readStatus()]))}finally{gOff.pending=null}
 }
 // GitHub reads the resorts' pages (.github/workflows/status.yml). A fork on GitHub Pages reads its own copy.
-const SU=(()=>{const l=globalThis.location,m=/^([\w-]+)\.github\.io$/.exec(l?.hostname||""),p=(l?.pathname||"").split("/")[1];return`https://raw.githubusercontent.com/${m&&p?m[1]+"/"+p:"marcourageous/ski"}/status/status.js`})();
+const SU=(()=>{const l=globalThis.location,m=/^([\w-]+)\.github\.io$/.exec(l?.hostname||""),p=(l?.pathname||"").split("/")[1];return`https://raw.githubusercontent.com/${m&&p?m[1]+"/"+p:"marcourageous/yukiban"}/status/status.js`})();
 const statusFile=()=>statusFile.p||(statusFile.p=statusRead().finally(()=>statusFile.p=null));
 async function statusRead(){
  const c=new AbortController(),k=setTimeout(()=>c.abort(),7000);

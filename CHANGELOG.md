@@ -1,5 +1,9 @@
 # 更新紀錄
 
+## v1.20.4（2027-01-02）
+
+- 網址改成 https://marcourageous.github.io/yukiban/ ，原始碼搬到 github.com/marcourageous/yukiban。舊網址會自動轉過去。
+
 ## v1.20.3（2027-01-02）
 
 - 名字定為「雪場看板 Yukiban」。網頁標題、手機桌面名稱、分享預覽圖和使用說明一起換，網址不變。
