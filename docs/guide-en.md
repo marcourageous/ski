@@ -1,4 +1,4 @@
-# Hokkaido Ski Map: how to use it
+# Yukiban, the Hokkaido ski map: how to use it
 
 Three steps and you're set. Come back for the rest when you need it.
 
@@ -50,7 +50,7 @@ Go back one step with "‹ Back" or your phone's back gesture. The × closes eve
 
 In the “At the resort” view, Niseko's status comes straight from the resort every minute. The “Before you go” view uses a shared copy read every 5 minutes, so it can be about 10 minutes behind. Tap ↻ to ask the resort directly. After 15 minutes without a reading, the app says it doesn't know.
 
-**Run colours:** light blue is easy, blue is intermediate, dark blue is advanced. The number after a name is the average slope. Tap a run to see its steepest part. Red areas are off limits. Keep out.
+**Run colours:** light blue is easy, blue is intermediate, dark blue is advanced. The number after a name is the average slope. Tap a run to see its steepest part. Red areas are off limits. Keep out. Only two in Niseko are marked so far, and their edges are approximate. No red at another resort doesn't mean it's open: follow the signs there.
 
 ## Emergency
 
